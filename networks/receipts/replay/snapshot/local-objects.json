@@ -1,0 +1,47 @@
+{
+  "Capacity.Halting": {
+    "identical_object": true,
+    "object_sha256": "548a20edef42b4eed0c829134dbbd50437beb59cf28d2b3a80823c3fc5f589b3",
+    "source_sha256": "fa6da6fbe636305909575e54cc01ec84a28e98ddcf311772f8e17f86f89bb4bc"
+  },
+  "Letters.Empirical": {
+    "identical_object": true,
+    "object_sha256": "68634f46fa8260578302e5b54c64292d6caac365fc381cf6d07c3184704f109a",
+    "source_sha256": "03cc12133a15ff7f810da2953396c60b189db592efbd5c93f772b633f47209e2"
+  },
+  "Letters.Entropy": {
+    "identical_object": true,
+    "object_sha256": "928a0545ad8dd72874ac89d677bcdc8a798f8245cc02d4018590e2a8146e83f2",
+    "source_sha256": "355addc3e2ef30713175a8bf0b2cb9f00fe26e1169b3b03f12b486234f496d76"
+  },
+  "Letters.GaussianList": {
+    "identical_object": true,
+    "object_sha256": "131f075691a35e78f8604c1a028674044f944925643f52c6de7e3720e282e480",
+    "source_sha256": "bf8978a4795c6347354e088bff6c18a89b7cd1d039a8f4757767c784b73293f4"
+  },
+  "Letters.Quantize": {
+    "identical_object": true,
+    "object_sha256": "f5fafa33c64f772d692ffc4d22bd3d97cf59ded018e1c1cdd0f00e0aeec4f50e",
+    "source_sha256": "8a375982a96a84c43acb5b3e29771598824c52f0c76faf5f386f376d5da3ca91"
+  },
+  "Letters.Score": {
+    "identical_object": true,
+    "object_sha256": "4becda2605cd1fad9ede0e8d0e9e9e258297bd97bfbff359697b16a29c25cf85",
+    "source_sha256": "00aa9cc67f4b28e468df4bba30a84178fa8d54c30b308a1f1e42f53e9375734e"
+  },
+  "Letters.Standard": {
+    "identical_object": true,
+    "object_sha256": "7f0ed2e8caa6acb46eb54ec88600a72a0d6211a7ecd320400804a99b2d5e1388",
+    "source_sha256": "82456ff9b12bcc7f30bf4f5f842f77836485008278b05bd78c7ab572eada2111"
+  },
+  "Networks.Accounting": {
+    "identical_object": true,
+    "object_sha256": "1615542ec270e14fd24a7d575ea43bd09457b154effdd4f6b909470adf25b618",
+    "source_sha256": "b451e4524c7bf3cb5d75762bf0e7adcfdab5af8c68239ce310c4843791dd2565"
+  },
+  "Networks.Digits": {
+    "identical_object": true,
+    "object_sha256": "371d206b0055217cebf589c177fd755617442729993234f7db356d18c4ae5f3a",
+    "source_sha256": "913cda238b34d342ddfa7b25e0ec14d8910046023f63de761ea4040e0e53d61b"
+  }
+}

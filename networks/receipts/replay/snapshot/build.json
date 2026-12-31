@@ -1,0 +1,3615 @@
+{
+  "Capacity.Achieve": {
+    "dependencies": [
+      "Capacity.GaussianEntropy",
+      "Capacity.Approx",
+      "Capacity.Extract",
+      "Capacity.Operational",
+      "Capacity.Gaussian",
+      "Letters.PackingCode"
+    ],
+    "key": "16886e9a11fe8864ebac8c5c1e23477f152f04661838dd17863a08ab573be7ac",
+    "object_sha256": "65d18197b8da202a50e2f8278545d3bf367549f8a5fc9fda6b0927d2f968bd50",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.19,
+    "sha256": "63964b804a0bf898a7360cfa17c97283c709fd08b8fd5bce27691036467e9911",
+    "source": "computability/lean/Capacity/Achieve.lean",
+    "status": "ok"
+  },
+  "Capacity.Approx": {
+    "dependencies": [
+      "Letters.Channel",
+      "Letters.ShiftLaw"
+    ],
+    "key": "5174a4259e567f7d5e28b665780aafe9e081f326c43c1c873968e68d214cf4c6",
+    "object_sha256": "ca8bda3f8b77ac67bde38268d4c8ef47772f6433717459152dc9b0777d8460b8",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.38,
+    "sha256": "a62144c1d8a231a212a43b0affe8ede6965999c38b6c7933008201b1c55e21bd",
+    "source": "computability/lean/Capacity/Approx.lean",
+    "status": "ok"
+  },
+  "Capacity.Assembly": {
+    "dependencies": [
+      "Capacity.Paper",
+      "Capacity.Uniform"
+    ],
+    "key": "d3d615700803c385803d5a6daf6486b8417b2f8aaa0a8d3afa90011212a267b5",
+    "object_sha256": "3d6166c2eb2ff93ccc93d73f79bb02d05f7ee878559770abbff692b620d52899",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.26,
+    "sha256": "ed8f62e81525f7bf34bf8e3b7242ed28eda279efa2f9e2f16ac1ca6b8d8fc859",
+    "source": "computability/lean/Capacity/Assembly.lean",
+    "status": "ok"
+  },
+  "Capacity.BlockMatrix": {
+    "dependencies": [
+      "Capacity.PerturbUpper",
+      "Capacity.Edges"
+    ],
+    "key": "96f73467add1a0b155bc7a8fab9fb97efc1726f7ff2d9c4497bbc05bcaa26ed4",
+    "object_sha256": "0ca35bddcc904e5c4f79a1ad6a6066f5e22784bfa03ae271b0e802432551327f",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.54,
+    "sha256": "b5d5e4320c2a3cadeabd89ffba772de969d9b90db47958fa8831eadba2672604",
+    "source": "computability/lean/Capacity/BlockMatrix.lean",
+    "status": "ok"
+  },
+  "Capacity.CapSearch": {
+    "dependencies": [
+      "Capacity.Length",
+      "Capacity.Gaussian",
+      "Capacity.ChannelCode",
+      "Capacity.GaussianEnergy",
+      "Capacity.PerturbUpper"
+    ],
+    "key": "65ac852b43926372cf2c2f23c0cc85ab5f3fa6e57099f5b22ec264ef6d6f4cab",
+    "object_sha256": "4961a374a5684e682bcce8a00bf9274a5c98eec324d68fc76aeb3b238a672a88",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.95,
+    "sha256": "1244b47ce98d864c05c3f257fd27c69d583500338bdc0b1bd875d72e25f30d47",
+    "source": "computability/lean/Capacity/CapSearch.lean",
+    "status": "ok"
+  },
+  "Capacity.Cayley": {
+    "dependencies": [],
+    "key": "64dc3cc77b1bee3fb8ac35b7b8adb765897980440b2e856ff67b9e44a49d4c3e",
+    "object_sha256": "f97ebd1d725259ef17394aa824b6f5cc7da2c2231d31971303aad11afd2a3da9",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.68,
+    "sha256": "b4893a7ee5ef24c1d4225de039009ca54e265035d2c270f05b8482a3d5430242",
+    "source": "computability/lean/Capacity/Cayley.lean",
+    "status": "ok"
+  },
+  "Capacity.ChannelCode": {
+    "dependencies": [
+      "Capacity.Model",
+      "Capacity.Halting"
+    ],
+    "key": "1a864653d8140eccdb5401accce5078a2f0d940dc49d7ca612e6afd262654fa3",
+    "object_sha256": "a0e700c81b7eb020bbd5fe0569480b8774fe60d73c1d9c153a3ca518ff79000b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.58,
+    "sha256": "94e5d7d2f5010bcb6c6455aee1933e4aff7e02ee3d8adae2421d8abe9f2c616e",
+    "source": "computability/lean/Capacity/ChannelCode.lean",
+    "status": "ok"
+  },
+  "Capacity.Color": {
+    "dependencies": [],
+    "key": "31eeaef7ad754729421ac09553473f182fcc6e5e95d17fbb1eced6adfbb8c3b0",
+    "object_sha256": "8e11193d287e60b7b35e4ce50ba94565c49c21b42af4060bef3350575dfe15b2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 1.8,
+    "sha256": "9cec0ff05b482ed261f6d4a61dca996042fe5392b08e736f59349df79c519a21",
+    "source": "computability/lean/Capacity/Color.lean",
+    "status": "ok"
+  },
+  "Capacity.Comparison": {
+    "dependencies": [
+      "Capacity.Halting"
+    ],
+    "key": "a5e0b2e6ba2248f9af520ff97bc14851fd917fca0edaae8fc864802c3a478b77",
+    "object_sha256": "958f79e255e532784ebfaaab9d895bccc04c34592c6fe70064b5e5d079109860",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.47,
+    "sha256": "7ef515c48d9f78d38c88c45ebee40fdf3b558edb4a0156473d4355c7306fe2d2",
+    "source": "computability/lean/Capacity/Comparison.lean",
+    "status": "ok"
+  },
+  "Capacity.Conclusion": {
+    "dependencies": [
+      "Capacity.Reduction",
+      "Capacity.Scale",
+      "Capacity.Perturb"
+    ],
+    "key": "56d95ce777f073509e91131a0b54eed1b67783cd4ae0475b816f0da9c27211f0",
+    "object_sha256": "0f0355206de815eed0d773c7779f0e10bd8901803348b6eb47d5a8ceebd07418",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.48,
+    "sha256": "e241475b7b10e7af35e7cb859d3369c779a555dcf0d199f5a0596df355b355ff",
+    "source": "computability/lean/Capacity/Conclusion.lean",
+    "status": "ok"
+  },
+  "Capacity.Converse": {
+    "dependencies": [
+      "Capacity.Reduction",
+      "Capacity.TraceRound"
+    ],
+    "key": "1a05f451f52612c74f2426920eb09446f558285fb91c87013f52b88dea511e1c",
+    "object_sha256": "67d8c31f78f7060459f87f52e74e9d6c1c2c4a91c67cfaa549cd99f34eec9cf3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.94,
+    "sha256": "dc16e2f940747f3afa66ac5708c4f45b7f2fbdc6df14734f547d871ac9e6584f",
+    "source": "computability/lean/Capacity/Converse.lean",
+    "status": "ok"
+  },
+  "Capacity.Edges": {
+    "dependencies": [],
+    "key": "dcb315318a5aba4a75e27163a5604c92ff5d3d56a0a77542a83d70249c1681a3",
+    "object_sha256": "61c99cc5c4361f0dcc8cdd1256d9d7699099c9980d71d4a59323a53b389af363",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.88,
+    "sha256": "9e2e23a84dda439239bb42b68d61b376feb4ad36bfd407b4e9cbac30ac552ef9",
+    "source": "computability/lean/Capacity/Edges.lean",
+    "status": "ok"
+  },
+  "Capacity.EffectiveData": {
+    "dependencies": [
+      "Capacity.Assembly"
+    ],
+    "key": "154f59ba90ee2b18257f5b2fc93a7ba856c58d2dbf3046d53b1db45989cf43c7",
+    "object_sha256": "515ccb913ebbd157e8bd3f1ce1f069c6ad8050af4b6d7149aa508aed97c60191",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.65,
+    "sha256": "27ab9bdc9575fa8f184491606afbb1a910ce011a80a1e1de8508ce93ad67c57e",
+    "source": "computability/lean/Capacity/EffectiveData.lean",
+    "status": "ok"
+  },
+  "Capacity.EncodeBlocks": {
+    "dependencies": [
+      "Capacity.BlockMatrix",
+      "Capacity.Uniform"
+    ],
+    "key": "49e299bffb1cfc6f53521344e7cf3d531930f49a813011db70cc953191cc214f",
+    "object_sha256": "b6cb72bb464892d0e2638c54dcf1afb35b26e3259fea5d2433b1e1250c26cab2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.12,
+    "sha256": "db739755ed47d5332618e67327dc802afcab6189ca3e8fb183fb7cf9225785ee",
+    "source": "computability/lean/Capacity/EncodeBlocks.lean",
+    "status": "ok"
+  },
+  "Capacity.EncodeSites": {
+    "dependencies": [
+      "Capacity.EncodeBlocks",
+      "Capacity.Ties"
+    ],
+    "key": "2ad63b61bc7b25760fb82ddf4f9be1100dc738a77d6cc36d5d258fee86072e86",
+    "object_sha256": "878e0f6d648f54c2eed13158feb20afe1cfc5df2fdad90574dd9f350edd18544",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.31,
+    "sha256": "c29c45afe5ec2968a26787ebbd3bcef4a1e49e15d52f638514c08aae26587574",
+    "source": "computability/lean/Capacity/EncodeSites.lean",
+    "status": "ok"
+  },
+  "Capacity.Extract": {
+    "dependencies": [
+      "Capacity.Operational",
+      "Capacity.Pack",
+      "Letters.TrialBooks"
+    ],
+    "key": "05337c29507988f763a6dda9e98cbd9dc0b053929f1f8eb16e535e3242a39059",
+    "object_sha256": "53dbb0eb1d301ab16156c26d806269ffd8bec5da6dc702d67f048a375f0ac6fc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.28,
+    "sha256": "627cb2de013bdf0155d6b1931a8031a20c693dceeb7f4ffc20c473abfe068097",
+    "source": "computability/lean/Capacity/Extract.lean",
+    "status": "ok"
+  },
+  "Capacity.Flatten": {
+    "dependencies": [
+      "Capacity.RationalRegister",
+      "Capacity.EncodeSites"
+    ],
+    "key": "2005aaa5b0b131ebca6e08df723274b7edcd3dfc2a67b8a8b2b7bcc05148e767",
+    "object_sha256": "17a0a7a8f8747d91616226547ac4fdb853e1b85726c58a42cd71dcaa2c0a5977",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.11,
+    "sha256": "1f739139474571f5c58a79b209272ba3a104b40eeb0a669c675c6f3876f7264e",
+    "source": "computability/lean/Capacity/Flatten.lean",
+    "status": "ok"
+  },
+  "Capacity.GameBounds": {
+    "dependencies": [
+      "Capacity.GameScore",
+      "Capacity.PortAssign",
+      "Capacity.LossExpansion"
+    ],
+    "key": "a6d03c97938d076f7469f6bd0a50a263746459da67dfc4c2f180508e9ceb68a4",
+    "object_sha256": "d87ee08631d62843a182141d93e80b305d9038e6fc728fde472c4e46ac94c758",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.92,
+    "sha256": "5b92c3ecbf88a078f7dc8bcfcf67771426cf5b8f700bbe0ee1e08f47c351eabc",
+    "source": "computability/lean/Capacity/GameBounds.lean",
+    "status": "ok"
+  },
+  "Capacity.GameFamily": {
+    "dependencies": [
+      "Capacity.GameBounds",
+      "Capacity.Flatten",
+      "Capacity.SingleInput"
+    ],
+    "key": "e9e920e674916cd696aac04d5b83833e79c54047edb878abfefc891d5a8f214f",
+    "object_sha256": "cf3796c1a69eae91efbf24863d0680f3982742575f886423c92a10cf6751a9c1",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.72,
+    "sha256": "c9cd93357e710cac4601afe50a35296925f0d3319822d2826fe1a1cfe5008a65",
+    "source": "computability/lean/Capacity/GameFamily.lean",
+    "status": "ok"
+  },
+  "Capacity.GameGeometry": {
+    "dependencies": [
+      "Capacity.Mixing"
+    ],
+    "key": "9f5f553e64e74795f63910451cada8f4be43c26e32812fbdd9fa521aca697ce9",
+    "object_sha256": "c208fb5c15c7e071db40a6d799abc37647d19ccbcd3c9a6d0052a33bca38560c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.38,
+    "sha256": "75a9ded38182a9753b566a9ec7d78d417158f47dbaa8bc70c4e0ddd77e1ab0c6",
+    "source": "computability/lean/Capacity/GameGeometry.lean",
+    "status": "ok"
+  },
+  "Capacity.GameScore": {
+    "dependencies": [
+      "Capacity.GameGeometry",
+      "Capacity.Matching",
+      "Capacity.RegisterScore",
+      "Capacity.RoundBlocks"
+    ],
+    "key": "963bf2f77f43d2b2e6cb84dacdcf5f3788bb9f670002608cc23621dc9e2e2f03",
+    "object_sha256": "b2bb9f53403abb4f26c4c4234a46c7c61a27b34be901ebf5ac2555f10a7d9d96",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.21,
+    "sha256": "6423c819407f63c7cb2243987f1ff801f28ceace255cd05548300ec79374340e",
+    "source": "computability/lean/Capacity/GameScore.lean",
+    "status": "ok"
+  },
+  "Capacity.Gaussian": {
+    "dependencies": [
+      "Capacity.Model"
+    ],
+    "key": "e3360e7ad0aa33c255b4837bbc2489b3d2994282d104e4ea885463b1554078b8",
+    "object_sha256": "c70daacbb69e9fb9642b077bb81eec1cf4d259b135b3df0a1b728f363f7ab2ed",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.51,
+    "sha256": "0b8fc1c07b99f28edf3ce38090d6907050e5e0b6b3360a0ef15869c2b550099b",
+    "source": "computability/lean/Capacity/Gaussian.lean",
+    "status": "ok"
+  },
+  "Capacity.GaussianEnergy": {
+    "dependencies": [
+      "Letters.Channel"
+    ],
+    "key": "580d99d594e418e25cbb32ad10d00dc23b5ed6cafdf7084e7cd54b579750584c",
+    "object_sha256": "6fb5bf7ca7bab9a9838c1ae9b3c77d114e0af802e855f5e6b275693d95652c1a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.37,
+    "sha256": "37506509847ccc06405d2081fdae45e4b61cf394d929f6e72d14f2833cb6b55c",
+    "source": "computability/lean/Capacity/GaussianEnergy.lean",
+    "status": "ok"
+  },
+  "Capacity.GaussianEntropy": {
+    "dependencies": [
+      "Capacity.Gaussian",
+      "Capacity.GaussianEnergy",
+      "Letters.GaussianInputs"
+    ],
+    "key": "79fb5a0d8644fdd4d0dfc8cdbedbca06d9afd8590655746320a3f0659191f689",
+    "object_sha256": "40dedf2bc29183136143a3e50ace9a1346aab20f95b8b84ff83397493b98332f",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.75,
+    "sha256": "97c6af4ff6b8add57743d7176258034985d8a71792536291d0c59a85e645c0a1",
+    "source": "computability/lean/Capacity/GaussianEntropy.lean",
+    "status": "ok"
+  },
+  "Capacity.GaussianLower": {
+    "dependencies": [
+      "Capacity.LogDet",
+      "Capacity.Reduction"
+    ],
+    "key": "627752919d5e995289eeb3713a03f1502bc5e5e7d10e80d4d2a7ae54384f798b",
+    "object_sha256": "62f43fe0fb8124eb4bb7a440bded4fc8000fdb9430d163e5269df53934428b61",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.68,
+    "sha256": "97cd7370fcc86414f04fb4e54e3ad7a398c20357a0ae39157eed9043c2b0c04e",
+    "source": "computability/lean/Capacity/GaussianLower.lean",
+    "status": "ok"
+  },
+  "Capacity.Halting": {
+    "dependencies": [],
+    "key": "44619b5b87b1a0ee73237d3038ae81a9fe8d5be1843ec6000dc04aa5bdbf4a49",
+    "object_sha256": "548a20edef42b4eed0c829134dbbd50437beb59cf28d2b3a80823c3fc5f589b3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.75,
+    "sha256": "fa6da6fbe636305909575e54cc01ec84a28e98ddcf311772f8e17f86f89bb4bc",
+    "source": "computability/lean/Capacity/Halting.lean",
+    "status": "ok"
+  },
+  "Capacity.Length": {
+    "dependencies": [
+      "Capacity.Halting"
+    ],
+    "key": "e14e8e760f1fe22b679860c64d9ccc8d2bd44dec12974a27b51aa1741279a5e4",
+    "object_sha256": "2a01853a9b8879586377e5d2e3a50f853e3af8a20d69c2880517564dd2d5e9de",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.32,
+    "sha256": "5896a4f1ca6fd659f0ebd6faab0e6ecdd57a7a147b07d1d2616c52b353d85c50",
+    "source": "computability/lean/Capacity/Length.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthDefs": {
+    "dependencies": [
+      "Capacity.ChannelCode",
+      "Capacity.Gaussian"
+    ],
+    "key": "7b0be442f7b5a0f9cc5296fa5c0fe6a4933c060b5b57a5ef967ca88e95536b4d",
+    "object_sha256": "8945f1a8b230f248a94a7dcbbcdae09c31f6c921e13f3e1677ae83a5fc44ce20",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.2,
+    "sha256": "ecb738268eca249c41d193dd0ca7465b642a4061e2a8e36604f53e408309fd04",
+    "source": "computability/lean/Capacity/LengthDefs.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthDet": {
+    "dependencies": [
+      "Capacity.LengthMat"
+    ],
+    "key": "3dd57a6d736f59ea19a38de32e11603d25ecc280006219addb80e7020739b60c",
+    "object_sha256": "c00c72933ab20bbbf3371bf775ede9bd9ee32c84e58bec8182428f06a4bd5e24",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.14,
+    "sha256": "0a3dbaffd417162fcb5db8d2af588e4dca6fa056c1a267a571bf833fa6533b4e",
+    "source": "computability/lean/Capacity/LengthDet.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthEnum": {
+    "dependencies": [
+      "Capacity.LengthDefs"
+    ],
+    "key": "4b1172141cf8aea11ee308b7efce9b259f90f86f5cbe5ecececc339503df8892",
+    "object_sha256": "59187b20e26753ac5a81e2e5cf14aeb91d6249b42f74f3d642c3133418b8784a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.41,
+    "sha256": "a583c04889227f4883d7104e59013e8888b37c7132cf80146a4c474f94daa513",
+    "source": "computability/lean/Capacity/LengthEnum.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthMat": {
+    "dependencies": [
+      "Capacity.LengthDefs"
+    ],
+    "key": "acde57412c4d2a85da68d582d1c0544bc518934805f4b406c429fe71df2e8120",
+    "object_sha256": "491812dbf20701bb625104ee140b646d000e56d7bf6defef88643ea7fadf4618",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.56,
+    "sha256": "234136b0190030d72b95435b5bf5600711a761b198f09551e921d1410cc09532",
+    "source": "computability/lean/Capacity/LengthMat.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthObjective": {
+    "dependencies": [
+      "Capacity.LengthMat",
+      "Capacity.LengthDet"
+    ],
+    "key": "40c33b08c2016f37db8e532dc776a061fa427fb1fed27a1278222ff5683ebea7",
+    "object_sha256": "4dd246fcc7be62a20316baf2a74a05ba10d0769d45c8cc0f928c9085530c511f",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.87,
+    "sha256": "6dfa97e83608659a37bd280c6e1f7456a479a6beea51b365df5fda13809138fa",
+    "source": "computability/lean/Capacity/LengthObjective.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthPerturb": {
+    "dependencies": [
+      "Capacity.LengthDefs",
+      "Capacity.LogDet",
+      "Capacity.Operational"
+    ],
+    "key": "7e588eb447f1a217d472cb9134445bf2c73b2a227c98778549b10c1557259eef",
+    "object_sha256": "808e56364f0c7dfb667c890fb4cb33b18eb40a972566f950d1b676adc5381d9d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.66,
+    "sha256": "16d077b86dcbfa7c2a0c0b0b72817f1ab94ec608d5cecb0894b7b46c4cc30457",
+    "source": "computability/lean/Capacity/LengthPerturb.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthProof": {
+    "dependencies": [
+      "Capacity.CapSearch",
+      "Capacity.LengthRound",
+      "Capacity.LengthEnum",
+      "Capacity.LengthPerturb",
+      "Capacity.LengthObjective"
+    ],
+    "key": "e002b577f8f216039550405861e7cbf3c203e25c22b34eb0eef851eec0d194bf",
+    "object_sha256": "3dd147bdadf6d9c2cbdca77ce1ad49e7e895f373cbff6f4fc2151d4f1dc7ef2e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.03,
+    "sha256": "056a147aa4e7aeaf3aebc977552741b97624da2286f80a6cb51557ff8ab1ac36",
+    "source": "computability/lean/Capacity/LengthProof.lean",
+    "status": "ok"
+  },
+  "Capacity.LengthRound": {
+    "dependencies": [
+      "Capacity.LengthDefs",
+      "Capacity.GaussianEnergy",
+      "Capacity.Uniform"
+    ],
+    "key": "d8b8e46bf8ba9342e71576d9334f77046732a718894772ac4d652443a86ab4cd",
+    "object_sha256": "8c1ab4202aef22f5bc0258589e8f1f2b856e6e7a23ea57e12da3c0ec0fd48be4",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.79,
+    "sha256": "41719b5002a3a724e033c3d36900c3425b3590b2af8bab209d8ee033d834efdc",
+    "source": "computability/lean/Capacity/LengthRound.lean",
+    "status": "ok"
+  },
+  "Capacity.LogDet": {
+    "dependencies": [],
+    "key": "df9b1f7e7cf01038862be572254a3ce1c8927f44d34aabd04d73a922b32c0ba3",
+    "object_sha256": "e51a663c10646516d19b6aa5c0c1c1e6b0622a33c1cacfd4d475bef1b904ee3e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.81,
+    "sha256": "51d63380086b3641e31c0c79d87858c16d00f71184c0fdf190dbc71f7d0dfef1",
+    "source": "computability/lean/Capacity/LogDet.lean",
+    "status": "ok"
+  },
+  "Capacity.LossExpansion": {
+    "dependencies": [
+      "Capacity.Ports",
+      "Capacity.Ties"
+    ],
+    "key": "b8a0ed310b8ab35091c456f7900218f622f7167ff42956e10ba9c18f62562536",
+    "object_sha256": "c7e763368a390b7658ccee0fb22383b821d1fbd441e34cb37f669452dd2fa4a7",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.39,
+    "sha256": "e0fbcfea3d03f380eb53159522e486dca2e49fc5dd6c4264ebdf064406cb0d93",
+    "source": "computability/lean/Capacity/LossExpansion.lean",
+    "status": "ok"
+  },
+  "Capacity.Lower": {
+    "dependencies": [
+      "Capacity.Cayley",
+      "Capacity.Tangent"
+    ],
+    "key": "6476d9b885744ef474cb4846ebb1fe0cf0ac69b188ba67eff6316c7dc48d9e31",
+    "object_sha256": "83a3c109e217e2ab0c1c6a77f11438181474ff4a8eaad9d437dd1c7fb46b00c2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.63,
+    "sha256": "4929447f02279e5a5db1da36538eda1db08ea146df0b8bb81ab3b0536bb3fd6f",
+    "source": "computability/lean/Capacity/Lower.lean",
+    "status": "ok"
+  },
+  "Capacity.Main": {
+    "dependencies": [
+      "Capacity.Assembly",
+      "Capacity.Converse",
+      "Capacity.GaussianLower"
+    ],
+    "key": "412389ef8c1d3f67320e6bdfcaa84365cf19fe1eff0a7ef8020ef07dadd458eb",
+    "object_sha256": "6ffe61f1b074a467259f882c24cc475e280cc829ea25edf7828f90c47070f33b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.4,
+    "sha256": "a7989931b3419e72dc54bf7b6b2b6cc0b25f1777b83784010d76013f829826a0",
+    "source": "computability/lean/Capacity/Main.lean",
+    "status": "ok"
+  },
+  "Capacity.Matching": {
+    "dependencies": [
+      "Capacity.Color",
+      "Capacity.Ties"
+    ],
+    "key": "81a395807e10bd5c9bf504199145a35c133360f76c7eb09f740656edb32ef404",
+    "object_sha256": "8c7e5396e0d7e53c16968c046c5b605bdc049b83795229cd7fc176f064b4885e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.56,
+    "sha256": "fa2ef62e348ace5c0c57187ade66ebd42d27604ecdf7af8882cc741bc654a383",
+    "source": "computability/lean/Capacity/Matching.lean",
+    "status": "ok"
+  },
+  "Capacity.Measurement": {
+    "dependencies": [],
+    "key": "8ff4f27b2889a79a2b249cefc72d849022631dde0a9f961511b15b8cf434c10a",
+    "object_sha256": "a96d491f83063af3a3cb26df1e9a4e66fd96383e8392d3a6f449f73b02173caa",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.94,
+    "sha256": "66d1439ad561a5c000aba0f28b47e064a79ebf5fac6c06fb98b901cc2f920392",
+    "source": "computability/lean/Capacity/Measurement.lean",
+    "status": "ok"
+  },
+  "Capacity.Mixing": {
+    "dependencies": [
+      "Capacity.Ties",
+      "Capacity.TwirlDistance"
+    ],
+    "key": "df7ee5029534ff93898f6a2923e813c3efa6a9ed6438d8374a6199ac49643fb5",
+    "object_sha256": "568dbcfaa817edff8b51dee12619a799877207b8e581c4d0a42882fad23017fc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.3,
+    "sha256": "2881140268d8c6f6d9657f57b8c861c62d683d8ef701b7f20074ec1612daa740",
+    "source": "computability/lean/Capacity/Mixing.lean",
+    "status": "ok"
+  },
+  "Capacity.Model": {
+    "dependencies": [],
+    "key": "841ef94692bfa9ef318d749a4a67592b3c79251804f0920284bc221783f406e2",
+    "object_sha256": "319bd235f3a6e3d9cffb6f58facf25555aee2f77492e346e3c663e26cdc92dfc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 1.6,
+    "sha256": "795d7ea52d7f971ab9f6af7e80633104701e77a3f6236d9266a54fc0b781c580",
+    "source": "computability/lean/Capacity/Model.lean",
+    "status": "ok"
+  },
+  "Capacity.Operational": {
+    "dependencies": [
+      "Capacity.Model",
+      "Letters.CodeFano"
+    ],
+    "key": "c052b9195fc6c08ee1c056079c528045d339fd88137208031d69f4ea023056ec",
+    "object_sha256": "26835706ab7f0038ad45fd3374e0e5bac1e7142257dd93ab8b465028af446e2d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.4,
+    "sha256": "b678de88fc54b807e177747311766234cbd393b1ef0010c52c2be33a9718cd15",
+    "source": "computability/lean/Capacity/Operational.lean",
+    "status": "ok"
+  },
+  "Capacity.Pack": {
+    "dependencies": [
+      "Capacity.Operational",
+      "Letters.Flatten"
+    ],
+    "key": "ec0bef9e97f23a72cb37d6412be196efd6d8ad3f9704efb20c911200856696d5",
+    "object_sha256": "20d2eb44be40576b41f0c0a8833d676dae24a269201a1b344b370b87e68270c1",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.68,
+    "sha256": "0aca5de6749992cecd8bb56838662c32a400652a4d49cc41d6af37290378f015",
+    "source": "computability/lean/Capacity/Pack.lean",
+    "status": "ok"
+  },
+  "Capacity.Paper": {
+    "dependencies": [
+      "Capacity.Conclusion",
+      "Capacity.Achieve",
+      "Capacity.LengthProof"
+    ],
+    "key": "423cbbfdef4a937dd30669b50bf31c5f56c915c6bea007acfafe434e48aca804",
+    "object_sha256": "0de20b5078c860e1a1f42781323f5178829884151bcfc2706707a7d2d52c2a4e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.16,
+    "sha256": "178881018810983e8c00fd2feffed7c2f5d59b308d5049dafe3650909087f9f7",
+    "source": "computability/lean/Capacity/Paper.lean",
+    "status": "ok"
+  },
+  "Capacity.Perturb": {
+    "dependencies": [
+      "Capacity.PerturbUpper",
+      "Capacity.Lower"
+    ],
+    "key": "4af4f161166ea5dda17426735afa2e7d3d32c86ef0a1555ee6dfdc36ffc1ae7d",
+    "object_sha256": "ef8c10911c382d4e0a7f7a184e1382c7ee68e25b10fa0e23eeb7df3e83e86892",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.98,
+    "sha256": "22c978485b1c186624700f86dbcc592d3fbb6cca0020849b5969b820010a9ecd",
+    "source": "computability/lean/Capacity/Perturb.lean",
+    "status": "ok"
+  },
+  "Capacity.PerturbUpper": {
+    "dependencies": [
+      "Capacity.Reduction"
+    ],
+    "key": "a17298e3f7f6ea52efc6cba8146b7ff0859babffdf14e06576027fb4e311e337",
+    "object_sha256": "d3cd6bcbf3b1002d21a0ffd0600f2ac500615db288d9ef33ee79172296cf8883",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.79,
+    "sha256": "77a303d3c77aa78fca9688a597ac9b54d2224f1b440834617fe99cc38ad2f8ba",
+    "source": "computability/lean/Capacity/PerturbUpper.lean",
+    "status": "ok"
+  },
+  "Capacity.Physical": {
+    "dependencies": [
+      "Capacity.Model",
+      "Capacity.Tangent"
+    ],
+    "key": "3dfdd75d4d10e62fbc12de42e5e4b6bdfa3597a8bcda3d78d193f8441a752f79",
+    "object_sha256": "1cd89588bbcb0ff1446b7eb5b5e5dc10c1ca44bb0cbaf2ea4c787df971f3568e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.18,
+    "sha256": "731b691db4c82aef7c8567a1a31bbe189cca8e4b60b6ca01d33072ae5c54e45a",
+    "source": "computability/lean/Capacity/Physical.lean",
+    "status": "ok"
+  },
+  "Capacity.PortAssign": {
+    "dependencies": [
+      "Capacity.Ports"
+    ],
+    "key": "98b4559cdb585c39ee95794fbdae60b9f21db1cf4c03779aa90b4112fac7428e",
+    "object_sha256": "ecb22592f7e9913a23ade0dd88993f108a435a942b8446a03dab40b001a6648d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.17,
+    "sha256": "b6d6442467146b606d1a8a8e61cdf88b17b4fad6b73b4a06f10180fec0feee79",
+    "source": "computability/lean/Capacity/PortAssign.lean",
+    "status": "ok"
+  },
+  "Capacity.Ports": {
+    "dependencies": [
+      "Capacity.Edges",
+      "Capacity.Measurement"
+    ],
+    "key": "e5917f18d36608a30774f3815c36cbbef34bad9abb886d822c4b0a666afb7ade",
+    "object_sha256": "4dfe7e066d1b58c1619ad3c91f311442cf40ea56c8920bdce29d95fb9d594ff7",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.36,
+    "sha256": "1e0a8c0bcc72d872cfc821406f5ac96899c53d6948a1529498a9e0ad74b08367",
+    "source": "computability/lean/Capacity/Ports.lean",
+    "status": "ok"
+  },
+  "Capacity.Promise": {
+    "dependencies": [
+      "Capacity.Perturb"
+    ],
+    "key": "5aabd2415c58804afff19d357cd7f9eb61681cf165a5cb3ced6fc015b4094093",
+    "object_sha256": "e795529fe24c2d3745a47db2a3e8bf45bb20ec4d383260509626966e6c1d7501",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.84,
+    "sha256": "b53266a1f2e1f9f6c95b2d54b50ff78aeb5c70533f0bbc2f5a416657c3da79e8",
+    "source": "computability/lean/Capacity/Promise.lean",
+    "status": "ok"
+  },
+  "Capacity.RationalRegister": {
+    "dependencies": [
+      "Capacity.Mixing",
+      "Capacity.EncodeBlocks"
+    ],
+    "key": "9ac22f66fea06d46cda71bec500606dbb5f9d6333312a2305847608ef45d7bf6",
+    "object_sha256": "3118c01b8a357e6446ecd2e43335c9244f27b409b44fbc2bbff4546fd59363c1",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.36,
+    "sha256": "eaf70070adc73163a4a4e87c1a609aa8169e98baea18b6e5f4f4972241ecc1cd",
+    "source": "computability/lean/Capacity/RationalRegister.lean",
+    "status": "ok"
+  },
+  "Capacity.Reduction": {
+    "dependencies": [
+      "Capacity.ChannelCode",
+      "Capacity.Physical",
+      "Capacity.Gaussian",
+      "Capacity.Operational",
+      "Capacity.Comparison",
+      "Capacity.Length"
+    ],
+    "key": "44c0d78a0cd122a0f378025b53fc164bc40f19e520a9a24c181960451da03b9d",
+    "object_sha256": "754448d3314230024e78bd81be150e2e2a08d5d75d51f78fa8d7433c8db58302",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.58,
+    "sha256": "f1ab4852da07bcc9f3f82c47466f79f2c14b2b1ecc1db7a610f6be36e4a882f1",
+    "source": "computability/lean/Capacity/Reduction.lean",
+    "status": "ok"
+  },
+  "Capacity.Register": {
+    "dependencies": [],
+    "key": "27b7d97a204d006f02b7e1af3eecebf2915c56c8a65eb3439276f57a5246b587",
+    "object_sha256": "92e619d780eb02e545f2b138fe4ebfb60fab5aa6ef797d7d266838f2efd664b6",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.11,
+    "sha256": "b24d411049e66def036ff6e406e4281bd552a36c5a01f2c5ff0854900bc1ee69",
+    "source": "computability/lean/Capacity/Register.lean",
+    "status": "ok"
+  },
+  "Capacity.RegisterScore": {
+    "dependencies": [
+      "Capacity.Mixing"
+    ],
+    "key": "5a1838cda0edfccd8c767f7a3dcd43eb78a8d373eaa1e5fdba91f74a9f4c72e3",
+    "object_sha256": "11bb896e5c487ea686a6daa4fb416a6c3e70cf4e6d2c24a5855b0d60f8f5bc1a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.17,
+    "sha256": "5b96617f974e031299e4dcded3a3ed0e519aba64d6dda61a8322e76bc0ab677d",
+    "source": "computability/lean/Capacity/RegisterScore.lean",
+    "status": "ok"
+  },
+  "Capacity.RoundBlocks": {
+    "dependencies": [
+      "Capacity.Ties"
+    ],
+    "key": "9c2b70472372617ea51fec6b433b104e9abe61df36098d8068b8c76897a632a3",
+    "object_sha256": "7a57b6c40cdd2961d8e10167b618eb8d4008816e5f9e41a8772dd9fd1d0ca9d3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.18,
+    "sha256": "0d02c2756de231e69d401ec00afd34d0855bfd6042fcdc25a320eb5a224bd769",
+    "source": "computability/lean/Capacity/RoundBlocks.lean",
+    "status": "ok"
+  },
+  "Capacity.Scale": {
+    "dependencies": [],
+    "key": "c6c9493b8f1f311634d0cd02e9038016bbcdd520cc574c968e57e5687ddece1f",
+    "object_sha256": "6bba9a8b50bd52d5f63721567a743fd8e3a8bd81ced345482f53c6f1fdd320bf",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 1.94,
+    "sha256": "03f1deb60b32c062f5d59801c5a3509ef15305c0ce8cd219f27d742fdbacd1d4",
+    "source": "computability/lean/Capacity/Scale.lean",
+    "status": "ok"
+  },
+  "Capacity.SingleInput": {
+    "dependencies": [
+      "Capacity.EncodeSites",
+      "Capacity.EffectiveData",
+      "Capacity.SiteInput"
+    ],
+    "key": "d863357ba062721b43e07ae14917cd51b2c3c512aa94b6d3a00cde524c227ebc",
+    "object_sha256": "7631803685ac9f6c800aec15872363a5a4c4a58e140fc61e69904ca3ce400fef",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.16,
+    "sha256": "a40097df118613ace6d5d020da4f08f0409fbef9b4be21419133f71d508b7042",
+    "source": "computability/lean/Capacity/SingleInput.lean",
+    "status": "ok"
+  },
+  "Capacity.SiteInput": {
+    "dependencies": [
+      "Capacity.EncodeBlocks",
+      "Capacity.Main"
+    ],
+    "key": "10e920687b129704af3775023bfd7edbd7944fb7d74a730b8a3c8e4de0c72cb9",
+    "object_sha256": "36ecd545cec893fd0943000c58d5a2f11e33b136537a38e5658e150370f19f7f",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.39,
+    "sha256": "ba3003532d766718694a85f57eb2a32bfc683cbd344e9352084ddc7c9c2baf8f",
+    "source": "computability/lean/Capacity/SiteInput.lean",
+    "status": "ok"
+  },
+  "Capacity.Tangent": {
+    "dependencies": [],
+    "key": "047e939f6f0de9673224c46270dd46dded4c9be70d07aae2a371f44caef83aa6",
+    "object_sha256": "5ca08b4a79a645c4dde628ab0501a1f141e8e2dddedae5d571c16e78fa5c843d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.33,
+    "sha256": "322e951850e36e2c3262b2f394ac468f655d5dd252f7efe8cbf1f86faaa39653",
+    "source": "computability/lean/Capacity/Tangent.lean",
+    "status": "ok"
+  },
+  "Capacity.Threshold": {
+    "dependencies": [],
+    "key": "724c3e112c4cb1d44a087d274a69c70dbf959ee940c816958649e8cf6385b1b1",
+    "object_sha256": "3d965b4eca823856b99c04fb1101239f888d60c819ca95700d34d931e81bd7b3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.76,
+    "sha256": "cb429efad833fae301f85abcfc4d27f83e79afb4919a0f8a438bb1731c3bf363",
+    "source": "computability/lean/Capacity/Threshold.lean",
+    "status": "ok"
+  },
+  "Capacity.Ties": {
+    "dependencies": [
+      "Capacity.Edges",
+      "Capacity.Tangent"
+    ],
+    "key": "598e4c65e48c2b830cec2a480b3a6537e48351452de3365132eea03fa169292d",
+    "object_sha256": "b84b515ea7461f1b8d141d8f244f0754daafc8354351f2b9103034a0edaeadc5",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.74,
+    "sha256": "b008e8f974ab97fb661435e376bd3185b75657197ee150856c9045e6f8188071",
+    "source": "computability/lean/Capacity/Ties.lean",
+    "status": "ok"
+  },
+  "Capacity.TraceRound": {
+    "dependencies": [
+      "Capacity.Threshold",
+      "Capacity.Tangent"
+    ],
+    "key": "db2d9d113f4ec99585b88055966242b6a0017a99afb8e3bb764cea3c08ffa031",
+    "object_sha256": "14d317b75abdf3c9885db9865856040773b4a4445c83f1f7ffc6129fe5061a01",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.08,
+    "sha256": "618e93d4c4380fc4c37e1227d56d5ccbbceea601209cb47f4befa40c8e14db79",
+    "source": "computability/lean/Capacity/TraceRound.lean",
+    "status": "ok"
+  },
+  "Capacity.Twirl": {
+    "dependencies": [
+      "Capacity.Register"
+    ],
+    "key": "28428592dd28c25eb099fda67b02c544c7ed6aaca08f2ac71e128154ae381dc1",
+    "object_sha256": "297f594a36e8401c41fdca20dcdd7ed1fefcdf907814bc8c6308ce91cf4e8ff1",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.78,
+    "sha256": "2d8a5c0ace5595b3d80fb8ac0a325fa897a019df6e37812ccab18ded995f08b8",
+    "source": "computability/lean/Capacity/Twirl.lean",
+    "status": "ok"
+  },
+  "Capacity.TwirlDistance": {
+    "dependencies": [
+      "Capacity.Walsh",
+      "Capacity.Twirl"
+    ],
+    "key": "b57b603269a02cef061cc457f85ca5af37581d21b8822c1d343010355341175b",
+    "object_sha256": "1f97fbaa40097ad1574f550560964630765e30b613b2dd40c53bb7c58613e020",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.12,
+    "sha256": "66cdbae2ed252379a2fe49866e6ec51f41170891713da912852068e6d6dafb37",
+    "source": "computability/lean/Capacity/TwirlDistance.lean",
+    "status": "ok"
+  },
+  "Capacity.Uniform": {
+    "dependencies": [
+      "Capacity.Perturb",
+      "Capacity.Promise"
+    ],
+    "key": "bda1dc4ae64affb19f8d14bc31f3a712282fe8ed5945131873f6dd6117ff97b8",
+    "object_sha256": "951aa61b3a75e20d099a91baef54b3636307b3d40173cfb28ecc3dbf7c2db9be",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.76,
+    "sha256": "fe7c43a52e70d34da8c3b3d66f92ddb27fafa32ecea84cabaa71291025a16465",
+    "source": "computability/lean/Capacity/Uniform.lean",
+    "status": "ok"
+  },
+  "Capacity.Walsh": {
+    "dependencies": [
+      "Capacity.Register"
+    ],
+    "key": "a975023ddb0a6f9b7720146764fbc99615d23a1c99b1167157e34eaaabfbac25",
+    "object_sha256": "fa18625889559250b012ee5bded5ec1adc90e7432a68f9bf15a8140317f807c3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.63,
+    "sha256": "cb90a0d902a5c5c48fada73ec8ae1fc4280c3c46060b7274472d469a013c6898",
+    "source": "computability/lean/Capacity/Walsh.lean",
+    "status": "ok"
+  },
+  "Letters.Approximation": {
+    "dependencies": [
+      "Letters.Rows"
+    ],
+    "key": "407b53d0a33cc2e04e145cc19215abb4ef094d0fe5f15f17115da4d85ba9f7ba",
+    "object_sha256": "a8da65366e5b36f73fe6c11105713f713036298c16074f0b081720d135972444",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.96,
+    "sha256": "69cc509b9057c25c892588e51413261cd2ceb25e50fc5270f6bc0c25a113a53c",
+    "source": "lean/Letters/Approximation.lean",
+    "status": "ok"
+  },
+  "Letters.AtomCost": {
+    "dependencies": [
+      "Letters.ClippedChannel",
+      "Letters.ShiftLaw"
+    ],
+    "key": "e978876eebed4cdde884330f84a4deaf7625d364d27988b72bfcdbab7e6b45ee",
+    "object_sha256": "d6f7b93656fc68192e43a54a4dc5f42121f6f7952537bf4f575eb652c9f08540",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.7,
+    "sha256": "6a04178261fa4b1e65ad2899e4b7ca9e776184ab44498eb261b67e70db7d65f6",
+    "source": "lean/Letters/AtomCost.lean",
+    "status": "ok"
+  },
+  "Letters.Averaging": {
+    "dependencies": [
+      "Letters.Price",
+      "Letters.Rows"
+    ],
+    "key": "83768862f89b3c7180c8b325400380a72b6e500729eb8f344a727a036c61297d",
+    "object_sha256": "476d8c9553506c8c52808948190f5d0eece30d2d1594454b9ee1ef2e2438d25d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.21,
+    "sha256": "64bbf5d5181ee656cdc78b4efeb3df0efb7d3fb548fadc2036ccf155dc59fcb9",
+    "source": "lean/Letters/Averaging.lean",
+    "status": "ok"
+  },
+  "Letters.ChangeRows": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "3de00ac0e1e7c8097420462bf861cb67b50d471f8e252d6a8caedd48f8a68194",
+    "object_sha256": "c8152ffb6e7871cd8e7535cbe493677f5e081d38df908e4cdccb8d9f6cb511c1",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.03,
+    "sha256": "742d19c9d3f2280f3e0cb0cead7b305476338e731ea919d8c7e3cc6505d88b39",
+    "source": "lean/Letters/ChangeRows.lean",
+    "status": "ok"
+  },
+  "Letters.Channel": {
+    "dependencies": [
+      "Letters.Separation",
+      "Letters.Smoothed"
+    ],
+    "key": "5a841fa120c671f198fa45c4993c8a2581033cab5468bdc8e4a36c03d0d18065",
+    "object_sha256": "bad90e23ea8660e40eb7b1eb6696b128d0d56c4c83016e13709d9339c81a8140",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.93,
+    "sha256": "5afd189fafc57ad98125645ff2f37d7bf0a131ffd8420e388e4751af23979c97",
+    "source": "lean/Letters/Channel.lean",
+    "status": "ok"
+  },
+  "Letters.ChannelInfo": {
+    "dependencies": [
+      "Letters.ChannelResidual",
+      "Letters.LabelBalance"
+    ],
+    "key": "a5de8ea75e8860f4248a2110be90d8f10c25c59ff00622b383adfd5cd9475dde",
+    "object_sha256": "901b83fc4de6e4399ad82a15a428eae3dbf23fa33410eb3db99954e26c3090d8",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.0,
+    "sha256": "293deb36f775f70ac7bfd51e332af988d180b53f692f768e9092e4213a1db7a8",
+    "source": "lean/Letters/ChannelInfo.lean",
+    "status": "ok"
+  },
+  "Letters.ChannelResidual": {
+    "dependencies": [
+      "Letters.Channel"
+    ],
+    "key": "4b4efdd301cf40d8d287725354f9e809e671771c414a442351e2e23428e6d3e1",
+    "object_sha256": "90d1f0fbbc25f0989d3dbaae1e50fcdbbfde8c36c2db4236a1c3bd8c940591cb",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.72,
+    "sha256": "9dce05a6be9f53dc008d2e3dd33d658f7d0a18b6501908d80d4cb523d403afe0",
+    "source": "lean/Letters/ChannelResidual.lean",
+    "status": "ok"
+  },
+  "Letters.Clip": {
+    "dependencies": [
+      "Letters.Standard",
+      "Letters.Comparison"
+    ],
+    "key": "9c5bb6474100cbd6531d5dc5693dd9c25425461b6416ab305392f124cb7085e6",
+    "object_sha256": "14128e464d6801148bdf404a88eadad881ec856185c0da72ee35858ab539269c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.07,
+    "sha256": "3b53124278384789c96728f3585d1629f2a49706ed37b083d475fc1ea1c8d020",
+    "source": "lean/Letters/Clip.lean",
+    "status": "ok"
+  },
+  "Letters.ClippedChannel": {
+    "dependencies": [
+      "Letters.WeakSignal",
+      "Letters.Clip"
+    ],
+    "key": "0e9401be88943811ab4a81a87d9958fc0eb4e1bf216166dfa9057a47f6b280c1",
+    "object_sha256": "01804ec0a6aec9c7628c70938bbfbb9a684d2aa2bfab15d9d0272de8b567dd13",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 8.09,
+    "sha256": "5c4cf7d7d306f380e1a5a80dbc5fab9e49feddf26051114ab4b1c866e1760ffe",
+    "source": "lean/Letters/ClippedChannel.lean",
+    "status": "ok"
+  },
+  "Letters.CodeFano": {
+    "dependencies": [
+      "Letters.OperationalFano"
+    ],
+    "key": "31f95e0acbaf506949c16532de136b3ebef74ff5a676131029e570aa1f66c6f7",
+    "object_sha256": "2db61bc9f4e82c7f9a735abdc88913b38bc9287fe9c49dcd3f7ec0ee33cce783",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.28,
+    "sha256": "c56e14479308afa8b5d366ab43165d7751035eb71448bf0636266feaa388d60c",
+    "source": "lean/Letters/CodeFano.lean",
+    "status": "ok"
+  },
+  "Letters.Comparison": {
+    "dependencies": [
+      "Letters.Price"
+    ],
+    "key": "8ff206e8bdae31b8996b5e83f443e594e68bf78359fe3bb890be5c14fb427a7f",
+    "object_sha256": "cce0c2dd0c2fd3b313db46820c5b4d4678c4b11dd39149d66568ffc72a4defce",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.04,
+    "sha256": "fd7bc1822d8758e07e676c1d5dc8d618722f634e316aeb828c6e5c556c9c14f0",
+    "source": "lean/Letters/Comparison.lean",
+    "status": "ok"
+  },
+  "Letters.ConditionalShift": {
+    "dependencies": [
+      "Letters.RestoreShift"
+    ],
+    "key": "62249a8eb4abc3729015da60c7c6dbba9c7710f6c9ccb7982df570b1b7a75212",
+    "object_sha256": "dd90e77c5f1337e4ad2e39fc7cf1b01d79eac28bcf87c52d39b99714f8f9f90f",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 11.72,
+    "sha256": "a341ef7953ee5f5986dded27ecb63be5cd1f1f080f64ef9743faa3267072ddff",
+    "source": "lean/Letters/ConditionalShift.lean",
+    "status": "ok"
+  },
+  "Letters.Construction": {
+    "dependencies": [
+      "Letters.Rows",
+      "Letters.Phases"
+    ],
+    "key": "d67f188d5b241b9717c9535a1c6e632669bd7ab2bf9fbbd4a64c39896786f059",
+    "object_sha256": "4fcb3dafeab1027d7502228f2abcefb3f1400f1f8bac1c8633bfd390fcfdb2a8",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.35,
+    "sha256": "404e89763d5241dc8f618caa050f77ece828e41d7831f74ad2cd1d077a2946ae",
+    "source": "lean/Letters/Construction.lean",
+    "status": "ok"
+  },
+  "Letters.Detection": {
+    "dependencies": [
+      "Letters.Marks"
+    ],
+    "key": "ffe19fdbab9a4231063f75b9068f9170be86f1f1fbe6e808700f48e38f17564e",
+    "object_sha256": "03cdbc6420e8642d895ecd7a4df0cd1c9b42a97ffe98e3449f12eaa370400cc2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.02,
+    "sha256": "0286912e27d2c484ec87c5f14c4c29b469991317d032a52c1b8250a4acb4ec0c",
+    "source": "lean/Letters/Detection.lean",
+    "status": "ok"
+  },
+  "Letters.Empirical": {
+    "dependencies": [],
+    "key": "6cbfebdae1e58001114ea4ccb436156c7ba8830c1add2c4b26dd3296c919f525",
+    "object_sha256": "68634f46fa8260578302e5b54c64292d6caac365fc381cf6d07c3184704f109a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.96,
+    "sha256": "03cc12133a15ff7f810da2953396c60b189db592efbd5c93f772b633f47209e2",
+    "source": "lean/Letters/Empirical.lean",
+    "status": "ok"
+  },
+  "Letters.Ensemble": {
+    "dependencies": [],
+    "key": "f7f30a433f8f8b8aa49279ff372a6a9432e48f9306c6431dd75dae663b4b53ec",
+    "object_sha256": "2899eadc794bb83a4be1dae2b4d9a65d566cbb241f0dc6fc7d4ba7ef64f99294",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.01,
+    "sha256": "9f3111b4480911c7962f8898767856160c3082c6050c8a39dfe141bc001c622a",
+    "source": "lean/Letters/Ensemble.lean",
+    "status": "ok"
+  },
+  "Letters.Entropy": {
+    "dependencies": [
+      "Letters.Score"
+    ],
+    "key": "1cd147f6c9909e96feb011c8bd3fb464032bc34a4297737f18e53a2c1def9968",
+    "object_sha256": "928a0545ad8dd72874ac89d677bcdc8a798f8245cc02d4018590e2a8146e83f2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.96,
+    "sha256": "355addc3e2ef30713175a8bf0b2cb9f00fe26e1169b3b03f12b486234f496d76",
+    "source": "lean/Letters/Entropy.lean",
+    "status": "ok"
+  },
+  "Letters.ExtractCode": {
+    "dependencies": [
+      "Letters.TrialBooks",
+      "Letters.Flatten",
+      "Letters.Operational"
+    ],
+    "key": "7f7499e8bc740eaecfaa41ce96105f64f36c21f82502f8165f941a2d6ba4a465",
+    "object_sha256": "9d0eb81e431c76986591ac8705a7d10cecebc8979520083e073f8263e6a84b73",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.8,
+    "sha256": "8bcc20f8e91d33eddaaf33c2914553c2b1622225525503307e7cef0313649429",
+    "source": "lean/Letters/ExtractCode.lean",
+    "status": "ok"
+  },
+  "Letters.Fano": {
+    "dependencies": [],
+    "key": "bd5a8bbc05be88a67e16e1947a8869a8ccf2bc6ef1a573efe5386dcc62be5163",
+    "object_sha256": "508fb167540a85ecbdd9a935dca285a0a018a94cb9f56dc67b7936da673637a3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.69,
+    "sha256": "0b7cd3c023182dfb5c6b3e03261c677e5c3204b3d71d9dbc8bc015ba5e606d19",
+    "source": "lean/Letters/Fano.lean",
+    "status": "ok"
+  },
+  "Letters.FiniteChannel": {
+    "dependencies": [
+      "Letters.Channel",
+      "Letters.FiniteLabels"
+    ],
+    "key": "4e9d39cca3366bc407a8641c79cc522c6a2645244d83e6efb4877b570ad0fc4d",
+    "object_sha256": "2d4eb6df7a9143c28962bccdbbf7187aa4ddfdfbf376628c40d56c6644ee2e60",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.4,
+    "sha256": "ecd7d1997ad93e70d2a4948618c5bf4fb1891209473d606e03c51556c17b2b8e",
+    "source": "lean/Letters/FiniteChannel.lean",
+    "status": "ok"
+  },
+  "Letters.FiniteLabels": {
+    "dependencies": [
+      "Letters.Entropy",
+      "Letters.Quantize"
+    ],
+    "key": "ff9801410044c19172042d672ff360834710762d484ca1e045d890fff514ee65",
+    "object_sha256": "a58712d9b9b45673c84c94ef4004266a00996893c82d26985857232b5fb3edb3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.94,
+    "sha256": "e1bfc66d45ec0062f7a55432f6befdd7dfcb4471d19d72ed28e6bba8244737e9",
+    "source": "lean/Letters/FiniteLabels.lean",
+    "status": "ok"
+  },
+  "Letters.Flatten": {
+    "dependencies": [
+      "Letters.Channel"
+    ],
+    "key": "bf7a8de68a27175d300cb6e935de4056378f1212ec629ba8074170f6026315ef",
+    "object_sha256": "29a55bf56ad21b68a600cdcdf5f6dae4ec970433b5066357c6464237259564ea",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.48,
+    "sha256": "a9c5fec6b4817f61b68a6b144a9a1dbdd2e8c0038209e57a84ca8882d284ff26",
+    "source": "lean/Letters/Flatten.lean",
+    "status": "ok"
+  },
+  "Letters.GaussianBlock": {
+    "dependencies": [
+      "Letters.InformationDerivative",
+      "Letters.Standard"
+    ],
+    "key": "b728a0b5101c8970404f09693ddc1da832fd2464acfa5c7dc8ec0644109bd33f",
+    "object_sha256": "9d64ee08852f6d489ea69c69c83b9997587fc596dd6eb82aacdddcd85dcc74f4",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.27,
+    "sha256": "9e8302838866a4aab49d7631519b9f4e2638e4e0d404ef974abb2871983c149c",
+    "source": "lean/Letters/GaussianBlock.lean",
+    "status": "ok"
+  },
+  "Letters.GaussianChannel": {
+    "dependencies": [
+      "Letters.Smoothed",
+      "Letters.MarkFisher"
+    ],
+    "key": "d2aff757a8420e4bb9c52b6dea9ad3f0ee91a542c42136d9924d9b66cd906a5f",
+    "object_sha256": "6a6d169434e5be51d37867b4960c034d88f9d612f5c32db2cc5cc20493969aed",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.23,
+    "sha256": "dbaf21147503bbaa4c23cdde1d83b71f99cf6a8bdce26519c055ed9b5c2e31a4",
+    "source": "lean/Letters/GaussianChannel.lean",
+    "status": "ok"
+  },
+  "Letters.GaussianInputs": {
+    "dependencies": [
+      "Letters.Channel",
+      "Letters.GaussianRows",
+      "Letters.GaussianChannel"
+    ],
+    "key": "d231228e8041efa7bb0f07e5b0563a556877c72c91c2e7cbd35e853f644ebddc",
+    "object_sha256": "9934c6565c127b540ef04909fc175c4de710f288ec197446bc30a4ae87d4336e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 17.52,
+    "sha256": "625b032ad5381e8f5e00d5c44c547492b8be26e5b7b461c1646e6e31727df6aa",
+    "source": "lean/Letters/GaussianInputs.lean",
+    "status": "ok"
+  },
+  "Letters.GaussianList": {
+    "dependencies": [
+      "Letters.Empirical"
+    ],
+    "key": "e45b29c32ab99af97a0ec9b3a17d5b40d8b5ea7350ab56ab00c7bdb45244f141",
+    "object_sha256": "131f075691a35e78f8604c1a028674044f944925643f52c6de7e3720e282e480",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.93,
+    "sha256": "bf8978a4795c6347354e088bff6c18a89b7cd1d039a8f4757767c784b73293f4",
+    "source": "lean/Letters/GaussianList.lean",
+    "status": "ok"
+  },
+  "Letters.GaussianMoments": {
+    "dependencies": [
+      "Letters.Truncation",
+      "Letters.ScalarMoments"
+    ],
+    "key": "82ce9b7c3596598842ea2274cbafa9255976ba4fe21d9d33da087cafa060c50a",
+    "object_sha256": "7216278228f45df00f47301513f709adbf3dbd5e5d5342e9056f3e1d2beff22d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.92,
+    "sha256": "e201ab25e1a5b2e1eea61ee42a41e4e37550db7d5d6e0012a7baf01dd0f519c0",
+    "source": "lean/Letters/GaussianMoments.lean",
+    "status": "ok"
+  },
+  "Letters.GaussianRows": {
+    "dependencies": [
+      "Letters.Construction",
+      "Letters.Comparison",
+      "Letters.Sharp"
+    ],
+    "key": "179a606008d2243a6473a006cdc5cb3f72168f7d3960142e9556322fe0dd30da",
+    "object_sha256": "38c5982ca2f43fa5905ac74212634b5b15c661aedac9bf9f50c9622489bddb32",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.43,
+    "sha256": "c3d517b00933dfb4d516de7c5167cef5f9ae24331577e1a6a0d913046e22bcd0",
+    "source": "lean/Letters/GaussianRows.lean",
+    "status": "ok"
+  },
+  "Letters.Hellinger": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "d14e9603cbb58dd7b29a3707ee2a7be95fefb7967b1bd4d4f955a01f6cd32e03",
+    "object_sha256": "95e17cde9a1c32f305c9ba3cf52040842beaca97e9a370254a99a6caee8d74db",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.97,
+    "sha256": "29b3253fa965eeffb65f8153dd949b64aa0748041f8a6b37ef4a20b51eeb3f3e",
+    "source": "lean/Letters/Hellinger.lean",
+    "status": "ok"
+  },
+  "Letters.InformationDerivative": {
+    "dependencies": [
+      "Letters.Empirical",
+      "Letters.MixtureFisher",
+      "Letters.TwoObservations"
+    ],
+    "key": "ef0c9a19068f6158b762abeb4caf8df41ad4a1f60a3ebb10465487105eca0b2e",
+    "object_sha256": "27362e28c58942a3c4f7312925410d461e72e60cb211acaa165d44b56ff4e857",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 13.57,
+    "sha256": "980e49aab017f17e92f03920358aee46adcee43b07dbee593eabeeb66c913f32",
+    "source": "lean/Letters/InformationDerivative.lean",
+    "status": "ok"
+  },
+  "Letters.LabelBalance": {
+    "dependencies": [
+      "Letters.Smoothed"
+    ],
+    "key": "6703d082ec7b072e47411dbefa2613e4e6a88b14513c564530fb546b35857d2e",
+    "object_sha256": "b5de55bdabba83da21d2886a1e63d0f4d4dd3d8f3c32a40e1bf1913a478c5904",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.69,
+    "sha256": "6d4a34e5572e0026bc322397f43ec569241b66b5668f2e2f0a82ac2eb594247b",
+    "source": "lean/Letters/LabelBalance.lean",
+    "status": "ok"
+  },
+  "Letters.ListIndex": {
+    "dependencies": [
+      "Letters.ListObservation"
+    ],
+    "key": "8a671716dddc1a76ca1e342a44f9be9c906fcd7bc5ebe71d03086772845f45ed",
+    "object_sha256": "33df7cbe5cc0743bb93cadd29fde6d56f62f5defa74a7870e05d137bebf89b73",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.07,
+    "sha256": "9b1596e265c59f85b5ac2536ab8e98360039611f55df99c53cc07dca07cfdc05",
+    "source": "lean/Letters/ListIndex.lean",
+    "status": "ok"
+  },
+  "Letters.ListObservation": {
+    "dependencies": [
+      "Letters.Standard",
+      "Letters.Fano"
+    ],
+    "key": "fe4367b1a8ccfd23119c330021e37c65d4b1a48464c41e11633a18c8c11fb217",
+    "object_sha256": "a5807760020422400c9df3431eb6ea2e3e2170311bc42b1022f941f5fa19a995",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.6,
+    "sha256": "c53bf641028f54195c1294a15fdc03fd14371310dc589dd7499437dee8c565d2",
+    "source": "lean/Letters/ListObservation.lean",
+    "status": "ok"
+  },
+  "Letters.Localization": {
+    "dependencies": [
+      "Letters.Comparison",
+      "Letters.Projection",
+      "Letters.Sharp",
+      "Letters.Standard"
+    ],
+    "key": "5a094745bd5112480abda2c6ce8b204c04f335e5b10af2576783eebf7126c3e6",
+    "object_sha256": "b96f14dde4b37d3ed2e397d0a77a17cbfa249827600002adc3ceb322846bf9ba",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.68,
+    "sha256": "f2ed5a92f249f25b8706ee4af87c2718c706962514341668ae1b533fd1ad4d9d",
+    "source": "lean/Letters/Localization.lean",
+    "status": "ok"
+  },
+  "Letters.MarkEnergy": {
+    "dependencies": [
+      "Letters.MarkLaw",
+      "Letters.Ensemble",
+      "Letters.Projection"
+    ],
+    "key": "ca9ffb3045b533cb200344ef607a1e6a08731f65a33a24a0e4b2c4a15e694634",
+    "object_sha256": "f0fba512109e7af36adb756e9155ef658bbd0be7b524b46e3cb151003b7c1580",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.55,
+    "sha256": "6b0211fb421ccce7e04a48f67c2042d5b411eff47731fa70f26f3b823361e5c3",
+    "source": "lean/Letters/MarkEnergy.lean",
+    "status": "ok"
+  },
+  "Letters.MarkFisher": {
+    "dependencies": [
+      "Letters.MarkGradient",
+      "Letters.MarkEnergy",
+      "Letters.Standard",
+      "Letters.Scaling"
+    ],
+    "key": "6230d526f97c3e082c08cf486441d86f055f32486ad8a08b658117b6317d2c01",
+    "object_sha256": "b698ca84e75e90deb68419651627097d790f0d421aa08cff5044916beee915f2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.0,
+    "sha256": "ef0ea97c308f6e793e3568a434d7d4feb0874761ef55ce1d3e5c22c3cc25c685",
+    "source": "lean/Letters/MarkFisher.lean",
+    "status": "ok"
+  },
+  "Letters.MarkGradient": {
+    "dependencies": [
+      "Letters.Marks"
+    ],
+    "key": "ac1bc9baf1e8c92c1962c5bc05f1a2c0f106aad576806fb07c7c5ce5ed4bcb48",
+    "object_sha256": "30fe2f2091d9fdc1ce528584633056f7aa22450cc88aaa23f6789604b85e2993",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.54,
+    "sha256": "5b5b1723ac7a0d8b3da27aa3b80c276c8faff02a071b5c50d19a01e6b305f89f",
+    "source": "lean/Letters/MarkGradient.lean",
+    "status": "ok"
+  },
+  "Letters.MarkLaw": {
+    "dependencies": [
+      "Letters.Marks"
+    ],
+    "key": "51739ebc88806510b3219449579df5d8b59b491f1037624d8821b6eac6125be1",
+    "object_sha256": "0d94a21d26bbe39bc249320b2e3aac6616e0366a3388529b8ffd596c024ad1ca",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.95,
+    "sha256": "fe658b898117ee9c376c7321c4a66ed11da5ebe7d4d69488b0acf6c7c009eb77",
+    "source": "lean/Letters/MarkLaw.lean",
+    "status": "ok"
+  },
+  "Letters.Marks": {
+    "dependencies": [],
+    "key": "8739c13387ae179e5bffaa596960d74b0d37dd83ce551a8be8fb6df97ae6135a",
+    "object_sha256": "392ab31b1f6e467b215f3c79e6664d09e3e74fd7545508a7e30cd9b629cad100",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.02,
+    "sha256": "1daeb52b61c95f29f4a2504578ec14bef8a7eaa6d8333d7174c332693ea5c9a7",
+    "source": "lean/Letters/Marks.lean",
+    "status": "ok"
+  },
+  "Letters.MessageCounts": {
+    "dependencies": [
+      "Letters.Channel"
+    ],
+    "key": "a420e1e6f95c6c14d4a748c484d970387d12a059878648f3c9efca7b52c68a3e",
+    "object_sha256": "c1994cb5cc0019252865001601a16a05b344ba93fbc254c72b5e837880de609b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.74,
+    "sha256": "68d546a9f1850cfede95aeda88a5bb9ba246f211bf56c064079b9b6256723ef8",
+    "source": "lean/Letters/MessageCounts.lean",
+    "status": "ok"
+  },
+  "Letters.MixtureFisher": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "5c5f87b07242c9152d75fb3f052f70cd53e6fe8873d47fadb6158fd64e2bf6ec",
+    "object_sha256": "f502d5d7a8c844be25f9dc5baee93b070886c04c04628ad3691561f0a691918b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.33,
+    "sha256": "0d0abf3b1571c88b9058944c0ad6eae07afaee242d77944880acb3f123d96083",
+    "source": "lean/Letters/MixtureFisher.lean",
+    "status": "ok"
+  },
+  "Letters.MomentRecovery": {
+    "dependencies": [],
+    "key": "39561b22ad9136057a728cd8f74b99c7eda08ff2b7032ddaa8e28bc782c0b75d",
+    "object_sha256": "93dcc158e7540d06f602d32e38d9dabc26aa7ee7040758b74c71a039040167d1",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.49,
+    "sha256": "8bebf2245a0fcb201235c340a78ecfa05380dcd39fc1ece6181f0dc36cd109d2",
+    "source": "lean/Letters/MomentRecovery.lean",
+    "status": "ok"
+  },
+  "Letters.Operational": {
+    "dependencies": [
+      "Letters.Channel",
+      "Letters.Fano"
+    ],
+    "key": "0c5c4baf8e061b717c4e8f52f02e7f4825de7b50ad11bc18bdd43027e68a7434",
+    "object_sha256": "999c3193f6553333e8e4cff56cb2441cf5ffee6a6360357b4d1ddb4d0544f2e6",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.82,
+    "sha256": "5f15a530d9d4843d83f2148c91e3fd5fca28a13279a02f1d33e28d402fb4085b",
+    "source": "lean/Letters/Operational.lean",
+    "status": "ok"
+  },
+  "Letters.OperationalFano": {
+    "dependencies": [
+      "Letters.Operational",
+      "Letters.ScoreTest",
+      "Letters.ChannelInfo",
+      "Letters.GaussianChannel"
+    ],
+    "key": "1ae96e3d8d013764897cceed7472916c6483e2d77b5db4bec6e9cbc4298048b7",
+    "object_sha256": "7aa7a11b6ba58d234c39981e05d923016fb8b5bcec9fd8917d7d1fbae122c00b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.35,
+    "sha256": "2aa36fd6e957ce50f55f549bee061859db841e5179c269e2bafd39577746e5e1",
+    "source": "lean/Letters/OperationalFano.lean",
+    "status": "ok"
+  },
+  "Letters.OutputDivergence": {
+    "dependencies": [
+      "Letters.Channel",
+      "Letters.GaussianChannel",
+      "Letters.Localization"
+    ],
+    "key": "1a6791c67d290d0996340d7a7c7995f8241927a1bfeb00c53fb4ae464dacd204",
+    "object_sha256": "4b9dc994d3bde5963a197f89642302577f7ba4fb1249cc0793964f9067161ac5",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 13.79,
+    "sha256": "2a83460d2eb762700f08b890a3618bf49ed380017710383c36d7e88c199dbf67",
+    "source": "lean/Letters/OutputDivergence.lean",
+    "status": "ok"
+  },
+  "Letters.OutputMoments": {
+    "dependencies": [
+      "Letters.ScalarMoments",
+      "Letters.Projection",
+      "Letters.Standard"
+    ],
+    "key": "aed91e884f12151d97c559e50d84a62b1e1f8cea8afe5f7e02b346ce93a1f13e",
+    "object_sha256": "fa4fee96000691c0afccefd41cf9b97a3f709a002ce966f3360e58ae4a489af7",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.46,
+    "sha256": "bb3b20fb1371849d02358db9e9ffd8b95f852cef3adb0baeb4518d75ae4927b0",
+    "source": "lean/Letters/OutputMoments.lean",
+    "status": "ok"
+  },
+  "Letters.PackingAverage": {
+    "dependencies": [
+      "Letters.PackingLaw",
+      "Letters.MixtureFisher"
+    ],
+    "key": "ba38dbbb96b7ace5ead3e6a9890e1f3a8590efc719b153ab795803a82878380c",
+    "object_sha256": "fb91fb3e284790ee5c081ffd6bf81ffb381e458a0e6c96bdf70e07b58a0f4fbf",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.7,
+    "sha256": "5d036a336415395c7f4378639452da21a6091352f47df9f90f2ef4d37150fd3d",
+    "source": "lean/Letters/PackingAverage.lean",
+    "status": "ok"
+  },
+  "Letters.PackingChoice": {
+    "dependencies": [
+      "Letters.MessageCounts"
+    ],
+    "key": "f2b7b09320c7b50ae2084fcd267e538c6e12cfc762787ea9cb65bf301d91d192",
+    "object_sha256": "b95cdc741088e7f5d75d42088f64a345639dc149b4ec0e896db8c1590a59e5b3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.56,
+    "sha256": "37c813a9a98e62b1ce8b2d838670038551e85401295635ff1e28bf3538573e88",
+    "source": "lean/Letters/PackingChoice.lean",
+    "status": "ok"
+  },
+  "Letters.PackingCode": {
+    "dependencies": [
+      "Letters.ExtractCode",
+      "Letters.PackingDecoder",
+      "Letters.StrictRates"
+    ],
+    "key": "48f6fee145211cdea75eb90f83c2708f6533b7c5d85fab2e6565f26a430dafe8",
+    "object_sha256": "d4412ce1f8df4d18095d979fbfb589ed4c7b81af27614aa7a6fe7e2e684b8237",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.68,
+    "sha256": "32fd0fa3ef59f8179e5f21b9772ebc7b7d990d68439f12197b91162a2bcb73d4",
+    "source": "lean/Letters/PackingCode.lean",
+    "status": "ok"
+  },
+  "Letters.PackingDecoder": {
+    "dependencies": [
+      "Letters.PackingChoice",
+      "Letters.TrialBlocks",
+      "Letters.PackingTests"
+    ],
+    "key": "d68ebd7dbd4cafb78eba74724c1b31516bef6d7b4e5d48236cf91c6e564059a0",
+    "object_sha256": "9ffe107a95eb4057ec3d6a5ca38c43271a573cb1e0945843741c0a94cd5bfaa2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.75,
+    "sha256": "73d8a1bd11cb2695865a531431412c33ed08ff169c01af8ceb529f1296a0c367",
+    "source": "lean/Letters/PackingDecoder.lean",
+    "status": "ok"
+  },
+  "Letters.PackingDensity": {
+    "dependencies": [
+      "Letters.PackingAverage",
+      "Letters.PackingFormula"
+    ],
+    "key": "e4e3bb6242148a2c8c87a29914ad5a8b997b3960244f59d3c99feca54532f42e",
+    "object_sha256": "95d82ba6ffd1d805fdd5d5c0a346cbba75a0db50b5408e23b89cdc2ca4db7ccb",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.54,
+    "sha256": "63d83a379fac0718b68a91c276f2c9c2356a0c4627451bf676944732486ee2be",
+    "source": "lean/Letters/PackingDensity.lean",
+    "status": "ok"
+  },
+  "Letters.PackingFormula": {
+    "dependencies": [
+      "Letters.PackingLaw"
+    ],
+    "key": "3a1586bafb6d9dcdeac0626c81d4f64bea7f3e6fd0242587deac8af1337b9290",
+    "object_sha256": "04ffcc7603e52cf3580c3bd4cc805e65b24c4fba1c3bd516ac059e3fffda2614",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.67,
+    "sha256": "9dccf075c6a53659892bdf590e321a4052ac16215d69d1a782b46c186edc81fb",
+    "source": "lean/Letters/PackingFormula.lean",
+    "status": "ok"
+  },
+  "Letters.PackingLLN": {
+    "dependencies": [],
+    "key": "cd557a2868aeb21e888b5d9e659719c1d9b9835ff3a87a8e61bd9383698b796e",
+    "object_sha256": "842523192dbc3506191cfa49ac60da95cea30dc5dadc9bb2666fd9e2a498ddf3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.86,
+    "sha256": "ce2171d39cfcb006e4d23a70543b841cfd5148c98d1db6a54dfd21a922970135",
+    "source": "lean/Letters/PackingLLN.lean",
+    "status": "ok"
+  },
+  "Letters.PackingLaw": {
+    "dependencies": [
+      "Letters.SenderChannel"
+    ],
+    "key": "998e460d9562265268b9445ea087755e12a043e021c5b566839d5af0937af7e1",
+    "object_sha256": "9663c43fb668344e36fe11f8587ed433ca1aa9ecfb1eaf86a730d9a916733236",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.23,
+    "sha256": "a0d606584e6dc47ec2c524574a428c4cddac4687c9b42e5e2c2d3c05425db1f9",
+    "source": "lean/Letters/PackingLaw.lean",
+    "status": "ok"
+  },
+  "Letters.PackingTests": {
+    "dependencies": [
+      "Letters.PackingDensity",
+      "Letters.PackingLLN"
+    ],
+    "key": "64a1a5420536960b89c3c072f63347d4e1f26a84c4952ef115e77ab855847abc",
+    "object_sha256": "eb2ba23cf4400821e582cfb02a180c11db8458865f6b2d2a13b919dc16f94c7c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.54,
+    "sha256": "85b0033891ec6c3919dad7ad8b0622994ad0459a6695aa8adff9fa2cb1aa7acf",
+    "source": "lean/Letters/PackingTests.lean",
+    "status": "ok"
+  },
+  "Letters.Phases": {
+    "dependencies": [],
+    "key": "8668b57a8aab50074552b68aee7b76984abdf845f8c96c3ed287c46b0ae5f2c2",
+    "object_sha256": "3670cb530c4c6a83c05e62ffd5dc0e9c58bfa0ac08917614203302bfe57b10a4",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.59,
+    "sha256": "4b90829012b51fa1f8f26823ab6c93f28de295e2c53a428bba5d74df85b51170",
+    "source": "lean/Letters/Phases.lean",
+    "status": "ok"
+  },
+  "Letters.Posterior": {
+    "dependencies": [],
+    "key": "cdb6d6495b4c303a21f6a2f51fc22f03c201967f4d07cd7e5bd1877d724e3424",
+    "object_sha256": "31e154440ca00a3b19086af9ac17aa14bdfd4a2cfe1362b102db4796754a7e3c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.89,
+    "sha256": "208f039f552b90e3081573c46ef5d8085dc0347d6682002a64e9813300c156ca",
+    "source": "lean/Letters/Posterior.lean",
+    "status": "ok"
+  },
+  "Letters.Price": {
+    "dependencies": [],
+    "key": "b18af6f0615d44a2ede50ecf56add54365f71c07610a9935a989f55c886f85e9",
+    "object_sha256": "8a5944875b7902a6095571f37d4af65c83dc7cf4e989e82888871e9f458355cd",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.52,
+    "sha256": "7d76cd0eb4099969d5c8d359ee49cfc43680a59e51df3dad8522c29364dd4318",
+    "source": "lean/Letters/Price.lean",
+    "status": "ok"
+  },
+  "Letters.PrivateComparison": {
+    "dependencies": [
+      "Letters.GaussianBlock",
+      "Letters.LabelBalance",
+      "Letters.TargetUpper"
+    ],
+    "key": "013d1cc4333f2df62ecb2e9d55375013fdac73639fc8409386ab33a8749770d8",
+    "object_sha256": "e3fed423f22c55d6cf3a5fcd026ac02b89ad621ac46440cbf59af5ccda01b337",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.2,
+    "sha256": "75377c1cb466f8199a869cc091faba06597dc9c860167f28cef7f33438381827",
+    "source": "lean/Letters/PrivateComparison.lean",
+    "status": "ok"
+  },
+  "Letters.PrivateLabels": {
+    "dependencies": [
+      "Letters.FiniteChannel",
+      "Letters.OutputDivergence",
+      "Letters.PrivateComparison"
+    ],
+    "key": "8bdef011ef34fbae1dfb878ae5451c9f67690c935ab39f79df9d8d8ab7f33ceb",
+    "object_sha256": "64d11db2ea05dab14fae8ef9bcea1ee058a4bf7856275a81a3c1845e3fd4e28a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.17,
+    "sha256": "afd6b0eb06bd888694a2fd852ac3936fc1cdf757b160d376325e8ad4eede15e3",
+    "source": "lean/Letters/PrivateLabels.lean",
+    "status": "ok"
+  },
+  "Letters.ProjectedShift": {
+    "dependencies": [
+      "Letters.Hellinger",
+      "Letters.MixtureFisher",
+      "Letters.ShiftCentral",
+      "Letters.ShiftCompare",
+      "Letters.ShiftIncrement",
+      "Letters.ShiftTail",
+      "Letters.WeakSignal"
+    ],
+    "key": "380506024af80a99e61e0e9481731607d767c8e7682a170b579b016ea0abf59d",
+    "object_sha256": "6e0bcd93cf9e39a582e803f1d4a1bf67e528fc271275d8905678cf83e9082543",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.78,
+    "sha256": "171942b11cf310c54a753007db8c067030aed1932a274631e78e82a93a84cc33",
+    "source": "lean/Letters/ProjectedShift.lean",
+    "status": "ok"
+  },
+  "Letters.Projection": {
+    "dependencies": [],
+    "key": "37e8d62f1756449a62839f77b12065a7a85e04ece908c2b5d5e73a067651cf93",
+    "object_sha256": "57cb0725f1850aed392f4fb9c7e0885940fea694161d99769fa54f14245bc7c2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.4,
+    "sha256": "b5df39d1fcdabc072cd573d2a3ce2a36e7f806f50ca78bbe24425d7badda3f75",
+    "source": "lean/Letters/Projection.lean",
+    "status": "ok"
+  },
+  "Letters.Quantize": {
+    "dependencies": [],
+    "key": "ccd38677a3526ca62cc59d3c91e171b4cf80f0a15b612e389a02578d3068bfb8",
+    "object_sha256": "f5fafa33c64f772d692ffc4d22bd3d97cf59ded018e1c1cdd0f00e0aeec4f50e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 15.08,
+    "sha256": "8a375982a96a84c43acb5b3e29771598824c52f0c76faf5f386f376d5da3ca91",
+    "source": "lean/Letters/Quantize.lean",
+    "status": "ok"
+  },
+  "Letters.Radial": {
+    "dependencies": [],
+    "key": "e53f6cc8273dd437c56e965ab209a2a0d4dddf71f963eebd4aed613bf29f3f0e",
+    "object_sha256": "950565bad5d3aa004ddad57f8d0f185c667d6eb567b33b26dd452d7aeb29d1cd",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.16,
+    "sha256": "4594fa269b4fcbdf0c32fee7879cdde27f43944aa30171a6ce255d38cd338925",
+    "source": "lean/Letters/Radial.lean",
+    "status": "ok"
+  },
+  "Letters.RadialMoment": {
+    "dependencies": [
+      "Letters.GaussianMoments",
+      "Letters.Projection",
+      "Letters.Radial"
+    ],
+    "key": "57cfb0f4c573ff116b08a981cfed7060d985e2a9bbc29f3ba5f5967bee669b27",
+    "object_sha256": "c55fb8f1cdad8b1a9c338e0b481e6703fffa94c169dccf3691ef34cda2bc8c50",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 8.71,
+    "sha256": "6eb8587c4ce3c8bb216b62103dc9320cdaebdbc80a10608f85e28e5fe5b6f0c0",
+    "source": "lean/Letters/RadialMoment.lean",
+    "status": "ok"
+  },
+  "Letters.RandomTree": {
+    "dependencies": [
+      "Letters.Sender"
+    ],
+    "key": "dc932af5306c336e9363710860aa75e154c1ba525d839df34cd2d30230e32715",
+    "object_sha256": "6f496e3eb7547d63419c7a0b3b84a79ec77da8c72bd007f48cbef130db4c072c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 15.1,
+    "sha256": "69e512f20734e2a5d60957af33d0c22a1efe2ee755ce40179016f73ee457237b",
+    "source": "lean/Letters/RandomTree.lean",
+    "status": "ok"
+  },
+  "Letters.RestoreCost": {
+    "dependencies": [
+      "Letters.ProjectedShift"
+    ],
+    "key": "05fa62c056a72e7c0724ff76c8bec72ff45266e85cd05af2d8be1370ffda78b0",
+    "object_sha256": "0b7dfe12cc199c81f3e6226dfc33e6fa160aee4175a15338ed007be4a83dccd3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.06,
+    "sha256": "76b438fd83909128bc562df08713bfbff609f6f775970b46be471a2333a09281",
+    "source": "lean/Letters/RestoreCost.lean",
+    "status": "ok"
+  },
+  "Letters.RestoreShift": {
+    "dependencies": [
+      "Letters.WideNoise",
+      "Letters.ChangeRows",
+      "Letters.RestoreCost",
+      "Letters.AtomCost"
+    ],
+    "key": "d3dab08433c73d33b4ac859bd0b3f94e37a039c0e5694e7fd49242d190b56f39",
+    "object_sha256": "053cfe0d9ace3906aa0f05855668ffbf7d7d6647fffba9b400c1eb99bef1d29c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.31,
+    "sha256": "394d1a150d930df9f32fa11df926077cb52225b07beb9d7f0ac144ad4ff5653f",
+    "source": "lean/Letters/RestoreShift.lean",
+    "status": "ok"
+  },
+  "Letters.Rows": {
+    "dependencies": [],
+    "key": "2feff5d593ddb37b836dcd7064f52d4141ca52d3864adb73a3d5a8d0587f8467",
+    "object_sha256": "a9c80d46cac4143223efd9f1e490829141bbf8e4361715d031c05561318d67a6",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.95,
+    "sha256": "8bf2f9f3da36b8d33fcb5c6a26beb14d463a889b0689468f90b483b481ed5248",
+    "source": "lean/Letters/Rows.lean",
+    "status": "ok"
+  },
+  "Letters.ScalarMoments": {
+    "dependencies": [
+      "Letters.MomentRecovery"
+    ],
+    "key": "5ef77d6a99af4d41a9b232ffd70e06dfc26a613b55e2f81c282ba48e074b7b63",
+    "object_sha256": "e2a3d40344d4a7be6a6c83a6cf7fdfbe813451339aa4311eb7cf294f177ec5fa",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.92,
+    "sha256": "b4039c6cf280732eb7a324a52522b096887260b214430d2692f053d2cc294fd3",
+    "source": "lean/Letters/ScalarMoments.lean",
+    "status": "ok"
+  },
+  "Letters.Scaling": {
+    "dependencies": [
+      "Letters.Detection",
+      "Letters.Separation"
+    ],
+    "key": "7319320259a30495d07bb355495586091260617d7dd472168e327774cb35940f",
+    "object_sha256": "c357f0a330853f312404aa83f8b70e26e11cdc57eb057995eb38eb48dbfd0b40",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.12,
+    "sha256": "cf1a9abf2a9cfcc96a704712da87392b4a0fdfb319c38adf293c769dc61b9a70",
+    "source": "lean/Letters/Scaling.lean",
+    "status": "ok"
+  },
+  "Letters.Schedule": {
+    "dependencies": [
+      "Letters.FiniteChannel"
+    ],
+    "key": "b34088f8a421e51412c5e743adea5d6618abd1d6384e93121ba5b680120c024a",
+    "object_sha256": "c96aad9ac5179e527dda02ae8fead8ffefa3a3aceceb35eceaf136cfb2167563",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.89,
+    "sha256": "bec02a58dd84549d29fee55e1366f586a6ddfe3a965cb7523a90dd3645ba796d",
+    "source": "lean/Letters/Schedule.lean",
+    "status": "ok"
+  },
+  "Letters.Score": {
+    "dependencies": [],
+    "key": "0c23c56ddd8827d17d3725ca88ba2412bb3d644cf2f0173a3bac91759bbcea49",
+    "object_sha256": "4becda2605cd1fad9ede0e8d0e9e9e258297bd97bfbff359697b16a29c25cf85",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.07,
+    "sha256": "00aa9cc67f4b28e468df4bba30a84178fa8d54c30b308a1f1e42f53e9375734e",
+    "source": "lean/Letters/Score.lean",
+    "status": "ok"
+  },
+  "Letters.ScoreTest": {
+    "dependencies": [],
+    "key": "0a111eaa9253baea25c31a4ff5ef035cbe1669f38fdfac9743769bb6b4e59081",
+    "object_sha256": "31606d88b5fa1f3fe29b7db75a799b2610a69b99e88546e7dede6913310c86df",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.56,
+    "sha256": "ee0bf18b7b7edd62ea2b39f7fec3ca60e08ffa38a212fa383c232600e591694d",
+    "source": "lean/Letters/ScoreTest.lean",
+    "status": "ok"
+  },
+  "Letters.Sender": {
+    "dependencies": [
+      "Letters.ConditionalShift",
+      "Letters.InformationDerivative",
+      "Letters.Channel"
+    ],
+    "key": "6a1050ebe745a57406ec8ac4cc336b16637e45402bcd91f545cff637f623305a",
+    "object_sha256": "5bad1e553435902540a7281c37fa295a061bc2dedeaad7fa68d8c0850d6d679d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.82,
+    "sha256": "99466d601e649abec9352191583e938548722b33a9ecb363d0b4f44cf56a69dc",
+    "source": "lean/Letters/Sender.lean",
+    "status": "ok"
+  },
+  "Letters.SenderChannel": {
+    "dependencies": [
+      "Letters.SenderGain",
+      "Letters.PrivateLabels",
+      "Letters.ChannelResidual"
+    ],
+    "key": "505b35eb711825c37ac3d2b670697936e242d12628b54c457b052cb904f28d32",
+    "object_sha256": "e9f8820afb944303ab408b686fa222402511b4932c4e5458070ab78788f70f0a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.79,
+    "sha256": "5d01a57dede2c3360c264c41f72bfd260c9d75c6bd4bacdf86c2d305f8799478",
+    "source": "lean/Letters/SenderChannel.lean",
+    "status": "ok"
+  },
+  "Letters.SenderGain": {
+    "dependencies": [
+      "Letters.Sender",
+      "Letters.PrivateComparison"
+    ],
+    "key": "dec353f55c2281e708d3c6fba90f6ad3cd04ff8d1a927b10717f3f9f04c74f29",
+    "object_sha256": "4c68018ede3d5f4f308b90dd35290d8967451ada9f3366f40a0bb7e4e3bb1912",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.79,
+    "sha256": "fb484345821ed0132f03655f8afb2fa4ce2a63232e86f34d2f78cdd3d2ddcd9c",
+    "source": "lean/Letters/SenderGain.lean",
+    "status": "ok"
+  },
+  "Letters.Separation": {
+    "dependencies": [
+      "Letters.Averaging",
+      "Letters.Comparison",
+      "Letters.Construction"
+    ],
+    "key": "3f17620cce30ce8e503da31c3ff27aed2fddb952eabe7bb808698cc41ce240e9",
+    "object_sha256": "0c76819815841ce1f60d873fe6cec3eca87101b5c1329dbb889531325994ed6e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.73,
+    "sha256": "185cc918c4e18047b1bdafa27f98b1cbfb91cfd6c65d78ed4d158437a6bd484b",
+    "source": "lean/Letters/Separation.lean",
+    "status": "ok"
+  },
+  "Letters.Sharp": {
+    "dependencies": [
+      "Letters.Price",
+      "Letters.Phases"
+    ],
+    "key": "b8e5535e6c5d6ef442c2d9af11834322fd929085576490f26aed31607a46213c",
+    "object_sha256": "2eff00d76915a630a4a17557b0d0fc47b4837269863881004a640000f5cad19a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 8.11,
+    "sha256": "94549571ace7a5f2077c73b4acaea50de2ff5d95bf3ddfcc4e5fcb0345cb85c2",
+    "source": "lean/Letters/Sharp.lean",
+    "status": "ok"
+  },
+  "Letters.ShiftCentral": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "2b3d93cf236d89119317a640a5a8396b526fdef415243981fdef9d6713080327",
+    "object_sha256": "44ed03ecb3b42e47c786e0eb8fa3c8011bde7c594ac0210939d89810d79c4843",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.17,
+    "sha256": "17d4a3dbd4a840c08c516ad2773cafedfc74541d7575ef705b3eaa8d4203971b",
+    "source": "lean/Letters/ShiftCentral.lean",
+    "status": "ok"
+  },
+  "Letters.ShiftCompare": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "0300754d1ddfc2969aabd2241b4de2bece06be613cfc1e0a9c6ed1e2ddf78aba",
+    "object_sha256": "2e480465e10fcc5071c036d9b0ca41d69093ab9f17a2a368d85b2db932f03c5f",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.37,
+    "sha256": "5a249bc8dc218196bcb95f8b0d2618f6d1341f37ce45ee02b19cc4c5a6d1c0fd",
+    "source": "lean/Letters/ShiftCompare.lean",
+    "status": "ok"
+  },
+  "Letters.ShiftIncrement": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "0be0c3b63b6b1855fb9d67819462672d07b8ac08e28eb46bba611610d9337e69",
+    "object_sha256": "b8371faf028262ba5f85cab80858b0db9705e49a604b148ceeabd91ba44978bc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.12,
+    "sha256": "bbf9f5d2bf4bac6f391ed41d2cba3916113e50ce8cc0caf9bd3152e526d9882d",
+    "source": "lean/Letters/ShiftIncrement.lean",
+    "status": "ok"
+  },
+  "Letters.ShiftLaw": {
+    "dependencies": [
+      "Letters.Entropy"
+    ],
+    "key": "9b85e085ae51678e2750fa56d3217bb93e3d98fa505eea807fbb85fc3a59deac",
+    "object_sha256": "f292d4fb9d2dadc1a818bb1d6a1ba65074b58ec5d943d7fcf5044465c5411785",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.48,
+    "sha256": "a75d27d2031b38044aa4a2dca2ca1c8bf58c93a01660c478c0fcc54992d01802",
+    "source": "lean/Letters/ShiftLaw.lean",
+    "status": "ok"
+  },
+  "Letters.ShiftTail": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "84b0aba0c3390a3379694a8a90fc4f7a2d176fb45572bb246bceaf3c32ca1f66",
+    "object_sha256": "d4c0dc9d59819f0344a918240c072d4698d43db0b2ea61f7add3254dbfec5e90",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.92,
+    "sha256": "b4a324376ab24983884314203f81d9e1620270acf994efc82aaafe3748041ccb",
+    "source": "lean/Letters/ShiftTail.lean",
+    "status": "ok"
+  },
+  "Letters.Smoothed": {
+    "dependencies": [
+      "Letters.Entropy",
+      "Letters.Standard",
+      "Letters.Quantize"
+    ],
+    "key": "b17f21828d5475fc66b8765e537fc4bbc4ec77fe240802021af16f01d03da24f",
+    "object_sha256": "308f783464d101c8b2501839466ce14b7c8ce8acbb2a85200fb8d23eea6c2f6b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.15,
+    "sha256": "3bc229f521ec391bca8716f889bf14deee49492f335dba10bc8f6bb4ecec33ad",
+    "source": "lean/Letters/Smoothed.lean",
+    "status": "ok"
+  },
+  "Letters.Standard": {
+    "dependencies": [
+      "Letters.GaussianList"
+    ],
+    "key": "900f5733661f38f74ab9f819d1e189c50c490e0475af910c3b9ab3efbe8ba894",
+    "object_sha256": "7f0ed2e8caa6acb46eb54ec88600a72a0d6211a7ecd320400804a99b2d5e1388",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.8,
+    "sha256": "82456ff9b12bcc7f30bf4f5f842f77836485008278b05bd78c7ab572eada2111",
+    "source": "lean/Letters/Standard.lean",
+    "status": "ok"
+  },
+  "Letters.StrictRates": {
+    "dependencies": [
+      "Letters.Schedule",
+      "Letters.Approximation",
+      "Letters.MessageCounts",
+      "Letters.SenderChannel"
+    ],
+    "key": "e5eda27789bfe6cbae18972eb56a190d3f08fedcda02da9577531712ef15142b",
+    "object_sha256": "8859f3d3175082936866b4fef0b890d8d333abefd9aac2e9bb6eba29e77b0a8d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.05,
+    "sha256": "f80fe0d5c7ad5ee3b73a1be26368318286f826937417bc8b5ad5f67cd8a639b9",
+    "source": "lean/Letters/StrictRates.lean",
+    "status": "ok"
+  },
+  "Letters.TargetUpper": {
+    "dependencies": [
+      "Letters.GaussianBlock",
+      "Letters.GaussianChannel"
+    ],
+    "key": "5624da7d7c4837cea0dc51c954ec42212d63c32dea5a9ae9ae6634cdd84ab92f",
+    "object_sha256": "0164f2044f7183be30b68f78a4c778512e0bfe6933628771aa58d1c071e26bda",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.33,
+    "sha256": "30cafc81cdaf3b6c0ca59592dc82522487287c94ac11a8dc00eac7b8323af437",
+    "source": "lean/Letters/TargetUpper.lean",
+    "status": "ok"
+  },
+  "Letters.TreeLaw": {
+    "dependencies": [
+      "Letters.RandomTree",
+      "Letters.PackingLaw"
+    ],
+    "key": "25a93bbd7fdc3279d0865bd183fb2afec2119cad0ea68fd8068bd65923413dfe",
+    "object_sha256": "ca0db27dd5ac825b92c0775acf2734ac9468a7c6bbe5eca1576717c69bea5b46",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 14.77,
+    "sha256": "d1e2d6c038d46e18a838e018c0a0dcd279d898cacadf73ebc0807a191a1f0d9e",
+    "source": "lean/Letters/TreeLaw.lean",
+    "status": "ok"
+  },
+  "Letters.TrialBlocks": {
+    "dependencies": [
+      "Letters.TrialBooks",
+      "Letters.TreeLaw"
+    ],
+    "key": "83941b59ef26e92f6a58bbf4017965ae3add886ac68e5d25973e03614062afa7",
+    "object_sha256": "2ba82afa20dc70224f1a723beac9fada8b7c93b4351261f85034740d946c3a01",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.41,
+    "sha256": "e29d87768031ec0567e7770740684835b2336d77636af3718718df685fa3916e",
+    "source": "lean/Letters/TrialBlocks.lean",
+    "status": "ok"
+  },
+  "Letters.TrialBooks": {
+    "dependencies": [
+      "Letters.PackingLLN",
+      "Letters.RandomTree"
+    ],
+    "key": "3f2f1e1acf451352c13482e30accaa7d659edc728050cf03a847db376734020b",
+    "object_sha256": "b31adad518d72b9d5bacbdcf9b3a10d899686df8e0a9b143d6fc369473449d56",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.94,
+    "sha256": "f538c3a79144a03194eb797c3c1538910a29023c8a4cde6a8d95fe3e4e975aae",
+    "source": "lean/Letters/TrialBooks.lean",
+    "status": "ok"
+  },
+  "Letters.Truncation": {
+    "dependencies": [],
+    "key": "2516bd99c5f28db25aafca7921d648111741e9dbace646a75450b1aa0ebd31ae",
+    "object_sha256": "16d2e26d6b06b7d16a9ad1ff196a0d34deb5e9071670f2dc8fa7e6dd14dd3af9",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.92,
+    "sha256": "3e688c4d6d3a64cc0f07ef5763cebc49706b838f13c02859a4cc0426b7432a01",
+    "source": "lean/Letters/Truncation.lean",
+    "status": "ok"
+  },
+  "Letters.TwoObservations": {
+    "dependencies": [
+      "Letters.Posterior",
+      "Letters.Price"
+    ],
+    "key": "ffdfc614b24109f3888d6732f6c91573f538bb79592836722faebb8627b049c0",
+    "object_sha256": "031b32911ced837d76a14197faad4f20e3def6be2c47c6f1f71e89535ab95bac",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.12,
+    "sha256": "fbeedfb01e0fe9684a814ea50102f55a9d8c255024bc463d7d04b33a59d3bce7",
+    "source": "lean/Letters/TwoObservations.lean",
+    "status": "ok"
+  },
+  "Letters.WeakScale": {
+    "dependencies": [
+      "Letters.GaussianMoments"
+    ],
+    "key": "b4fe79b9da3f56578511a83f394fbfbf6d723713e7a485e5c0f3ab2a8b16aa44",
+    "object_sha256": "a2fd40c76969e3200772ee9211cf8882009e235f7a7200ada7a7fb3ed14642d4",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.8,
+    "sha256": "0b927961e175ef825cbb13f2a3f49b6961effe8a2c177596820214a6302fb224",
+    "source": "lean/Letters/WeakScale.lean",
+    "status": "ok"
+  },
+  "Letters.WeakSignal": {
+    "dependencies": [
+      "Letters.WeakScale",
+      "Letters.OutputMoments",
+      "Letters.RadialMoment"
+    ],
+    "key": "ca17041266153d4dcbc8f343af2e1e929930ee7d22fecb5a8e32e9bbe5b1c1a7",
+    "object_sha256": "6853fbe6f27fa8ae27d798a87bfa3f28d34f3c61131c86402d21ff1ea8991ae8",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.04,
+    "sha256": "b416f39a7486317d229c9a309feeb86b666ee59bc6ac87c073149f2847b4f46c",
+    "source": "lean/Letters/WeakSignal.lean",
+    "status": "ok"
+  },
+  "Letters.WideNoise": {
+    "dependencies": [
+      "Letters.ShiftLaw"
+    ],
+    "key": "eef1abdb20dcce7fc68dc4ade44669572497a0e4e2cefc7f1e7e40e766a09cab",
+    "object_sha256": "4f3a5d520f40ccde26499f968b2947dd47e3ebbd84c787ec803e6d39d6d84223",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.19,
+    "sha256": "9e44528e39821c081648078693314d4fa25db6ce3a7aa3afd27fee9a7af7fff8",
+    "source": "lean/Letters/WideNoise.lean",
+    "status": "ok"
+  },
+  "Networks": {
+    "dependencies": [
+      "Networks.AWGN",
+      "Networks.AWGNRestrict",
+      "Networks.Accounting",
+      "Networks.AccountingCut",
+      "Networks.AccountingKL",
+      "Networks.Binary",
+      "Networks.BlockSpace",
+      "Networks.BookAPI",
+      "Networks.Cell",
+      "Networks.Clipping",
+      "Networks.Combined",
+      "Networks.CoreKL",
+      "Networks.CoreLower",
+      "Networks.CoreModel",
+      "Networks.CoreScore",
+      "Networks.Degree",
+      "Networks.Digital",
+      "Networks.Digits",
+      "Networks.Expansion",
+      "Networks.Gram",
+      "Networks.IdealError",
+      "Networks.Inverse",
+      "Networks.LocalBooks",
+      "Networks.Lower",
+      "Networks.Maximal",
+      "Networks.Packed",
+      "Networks.PairBooks",
+      "Networks.Parity",
+      "Networks.Payload",
+      "Networks.Posterior",
+      "Networks.ProjectedAWGN",
+      "Networks.ProjectionBasis",
+      "Networks.Readout",
+      "Networks.Region",
+      "Networks.RegionVector",
+      "Networks.Register",
+      "Networks.RelayBridge",
+      "Networks.RelayCuts",
+      "Networks.RelayFinite",
+      "Networks.RelayFresh",
+      "Networks.RelayModel",
+      "Networks.RelayObs",
+      "Networks.RelayPower",
+      "Networks.RelayTheorem",
+      "Networks.Restriction",
+      "Networks.Slope",
+      "Networks.Stack",
+      "Networks.Topology",
+      "Networks.Vector",
+      "Networks.Window"
+    ],
+    "object_sha256": "be380a23ce8fc69db1c15b222815683a87160dac7509e78f2b3c4f2282cb7c54",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.5,
+    "sha256": "a62d65c1f360dc23cf9d6af8c9e9f2b4fc33763483923ef461bdafe23062676e",
+    "source": "Networks.lean",
+    "status": "ok"
+  },
+  "Networks.AWGN": {
+    "dependencies": [
+      "Networks.AWGNRestrict",
+      "Letters.PackingCode",
+      "Letters.GaussianInputs",
+      "Letters.FiniteChannel"
+    ],
+    "key": "35ac7f9404b31fb3364638a81cfd8b7fd32349cbe8c91bffb468ad52a4ebacbe",
+    "object_sha256": "1406757a161f933e0edd14f8a8e972694c438f81c11d65a2c691929045dfa0c5",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.99,
+    "sha256": "b33a4c7cb45a7e245ee7b11cc498005566c5c0df52d4309d03171fcbe823da92",
+    "source": "networks/lean/Networks/AWGN.lean",
+    "status": "ok"
+  },
+  "Networks.AWGNRestrict": {
+    "dependencies": [
+      "Letters.Operational"
+    ],
+    "key": "9b9750b2af52d53e81581b82a6e9d539a7582bd30b984f8a1e75ba0220349392",
+    "object_sha256": "b4a2e411b1ddefa1cd82bbdb9a7d854089e83d38585ba73e4c854ee0fb71e18e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.59,
+    "sha256": "61315cdf0582162f75949e9b89af3bb1b89920af9fd561285e94c4d9abfcdbbe",
+    "source": "networks/lean/Networks/AWGNRestrict.lean",
+    "status": "ok"
+  },
+  "Networks.Accounting": {
+    "dependencies": [],
+    "key": "8fa430364c96f5fe6e5deb386d714392bd8a7f16e4679545d45ecee4ebc88a75",
+    "object_sha256": "1615542ec270e14fd24a7d575ea43bd09457b154effdd4f6b909470adf25b618",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.81,
+    "sha256": "b451e4524c7bf3cb5d75762bf0e7adcfdab5af8c68239ce310c4843791dd2565",
+    "source": "networks/lean/Networks/Accounting.lean",
+    "status": "ok"
+  },
+  "Networks.AccountingCut": {
+    "dependencies": [
+      "Networks.AccountingKL"
+    ],
+    "key": "d6a48c15297aa02c0009f57546664789a4b4ecc7fa14a027bb2c841dcfac1528",
+    "object_sha256": "dc709ab0b476807fe496f3496e7291fcc7e10576906505f63b4fef1ce9bb0a53",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.44,
+    "sha256": "a2430ee68cc3453f49bfb32fd7b1c2562d58dc15b7befdfeb89371d04f48e133",
+    "source": "networks/lean/Networks/AccountingCut.lean",
+    "status": "ok"
+  },
+  "Networks.AccountingKL": {
+    "dependencies": [
+      "Networks.Accounting",
+      "Letters.ListIndex",
+      "Letters.ScoreTest"
+    ],
+    "key": "bf8f5d1b424cde347d754f876dc9e164bd2912de7ce42785c0dca393ab9fd577",
+    "object_sha256": "f0a50f88dc296d10beed6276a5ec794bfdc5941fdce97fcde2ed9dcfea180bdc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.34,
+    "sha256": "77f2eade11081bf58c7070a54d295852f319709aa7ebcd20f2f4874046710d08",
+    "source": "networks/lean/Networks/AccountingKL.lean",
+    "status": "ok"
+  },
+  "Networks.Binary": {
+    "dependencies": [],
+    "key": "8b7adb28490866164812ff08628bfc24942eae1ac3efb7effa690048781ba3dd",
+    "object_sha256": "8327872f04fee2acd3111fdfc77133645b9f503d4a915eab73cba9f13787313e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.66,
+    "sha256": "4ac03406f92e793031735944f02dab5f3569c42919771683ad195a1d4b0d3070",
+    "source": "networks/lean/Networks/Binary.lean",
+    "status": "ok"
+  },
+  "Networks.BlockSpace": {
+    "dependencies": [
+      "Letters.Flatten",
+      "Letters.Fano"
+    ],
+    "key": "f14a2a853454572ac10bc42e3f6537e38e685bf8b609fe13bfea8ab8861808ee",
+    "object_sha256": "d12b6ce28736dca15912bf17dfd1c2844cbfdcfd357d0ca5fea16dd6264cae73",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.11,
+    "sha256": "66fc50ec41e657407c54719e49cd5e630f813f90c4b6fa8b5d6db0d9af1aa865",
+    "source": "networks/lean/Networks/BlockSpace.lean",
+    "status": "ok"
+  },
+  "Networks.BookAPI": {
+    "dependencies": [
+      "Networks.Lower"
+    ],
+    "key": "790f56741754a509b4566bd5ce3168fba6624a95e102d707dcb0ff5425106664",
+    "object_sha256": "56548bf2789b5a75620eaac2ca4ea0e5a5d03e58920da39ec318343580659a3f",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.13,
+    "sha256": "caab0af2509a5610bae506b71c2bd8f76daf4c39d6dff9f0b0baef25a6829b00",
+    "source": "networks/lean/Networks/BookAPI.lean",
+    "status": "ok"
+  },
+  "Networks.Cell": {
+    "dependencies": [
+      "Letters.ChannelInfo",
+      "Letters.OutputDivergence",
+      "Letters.ScoreTest"
+    ],
+    "key": "f01265cd40f08f8a993d31de65c632c45ab4516ad140ff8ab1b677702e27d5e1",
+    "object_sha256": "8ad2d74dbc1cf0b1c9f3a757532b220d722e111fe4203d50c77ba1d0c59342ba",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.7,
+    "sha256": "a6b6dcff276436ed94857eb6c05120b992afd9f334c616863661580c2891e5c0",
+    "source": "networks/lean/Networks/Cell.lean",
+    "status": "ok"
+  },
+  "Networks.Clipping": {
+    "dependencies": [
+      "Networks.Topology"
+    ],
+    "key": "b30780ffa337c0f63cbc3b1a5dd50116411ef8e1457b8ec6f7ebd1c61df66926",
+    "object_sha256": "119ac3b180f4be6fd301799491cd09f929b9db6f372bb5204fd2daef573ffc9b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.79,
+    "sha256": "fc7aae134c7284136ca500d0db70c6e6bcd5189978288339a0734fef8708eb9d",
+    "source": "networks/lean/Networks/Clipping.lean",
+    "status": "ok"
+  },
+  "Networks.Combined": {
+    "dependencies": [
+      "Networks.ProjectedAWGN",
+      "Networks.Maximal",
+      "Networks.LocalBooks",
+      "Networks.RelayTheorem"
+    ],
+    "key": "70063556490d1d95fd2689ad852f383be1d850ff884dc5c9b627125a313de1d4",
+    "object_sha256": "d0bf5aab2ea778973253d1025239019cb6ee71b2ed915f619c956ec945c542a6",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.69,
+    "sha256": "53c4ad5f21826096a31c7762469cb508a98bc79f5ca336ee187467c9a8ed2e1d",
+    "source": "networks/lean/Networks/Combined.lean",
+    "status": "ok"
+  },
+  "Networks.CoreKL": {
+    "dependencies": [
+      "Networks.CoreModel"
+    ],
+    "key": "9b4a8accc14eaf2d61543b8b3f2777014c344c1df0096268f26f114ca2728238",
+    "object_sha256": "9fe32b2369e19d0a193e2a31233a226095c3ee77a298bb18d68390328a54176d",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.97,
+    "sha256": "cb5a4ea93f0c81f757f1aacea32452dff4a6648acacd28aed07d93b8c81f3688",
+    "source": "networks/lean/Networks/CoreKL.lean",
+    "status": "ok"
+  },
+  "Networks.CoreLower": {
+    "dependencies": [
+      "Networks.CoreScore"
+    ],
+    "key": "caacf140db09bfadcadfd25a76061e184274d13ad30dcd26fc4456c6a2587866",
+    "object_sha256": "b024e42201238db9b6aa7da20e1c83804af1333f25ae993a66c931ce98abdf90",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.17,
+    "sha256": "d09f5493ee6ca325fec9c3a4aeb57180aef1d226fef90d9b9a7a1990e320ad74",
+    "source": "networks/lean/Networks/CoreLower.lean",
+    "status": "ok"
+  },
+  "Networks.CoreModel": {
+    "dependencies": [
+      "Letters.OperationalFano"
+    ],
+    "key": "be753eb6cbd9df2630d82730dc5b55c699aebe062d94b87215054bec70704a7a",
+    "object_sha256": "792ddd0f9b1b8476bf819a612340d173555aea16edd92bb1bcdfcdaf762903d4",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.71,
+    "sha256": "8b17937281a1e222a65bb8961fb0cb90e6cfabbae9708e011f3315fdf93b5372",
+    "source": "networks/lean/Networks/CoreModel.lean",
+    "status": "ok"
+  },
+  "Networks.CoreScore": {
+    "dependencies": [
+      "Networks.CoreKL",
+      "Networks.Expansion",
+      "Networks.Readout"
+    ],
+    "key": "0cc410d375994331571e098637598188109ac67f3cc5b0c59f628fd8a73c3260",
+    "object_sha256": "76960bf89dd4cb4a719970299674efbce0f6c9e260de5bb59f9d1d996334fa08",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.73,
+    "sha256": "921d6d7956f1ace5630e990d0fcbfcdb48c57672ef58070eb24cb78086152662",
+    "source": "networks/lean/Networks/CoreScore.lean",
+    "status": "ok"
+  },
+  "Networks.Degree": {
+    "dependencies": [
+      "Networks.Digits"
+    ],
+    "key": "bab975b16940bb12865686d9a1ddb2623ffa1d15f7057e258e8ddaf81da00167",
+    "object_sha256": "621fdda5c4e46a99342a001091b83ce626b477c9b30fb4a74d2dc5bb076e7ddc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.14,
+    "sha256": "d17d975d3904d8be29459a4b328ecfda8815efe8e964ced6e83e0a76a99aa504",
+    "source": "networks/lean/Networks/Degree.lean",
+    "status": "ok"
+  },
+  "Networks.Digital": {
+    "dependencies": [
+      "Networks.BookAPI"
+    ],
+    "key": "784a088c14245dd0cc3a6f29b84f767de61563adc84eaa0a561240c8261c1141",
+    "object_sha256": "ca3911f5fc78aed6c7e5f8406d604d8069e549813ceafd37d471fded78e86691",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.31,
+    "sha256": "fd7300a2c9d63612db006205449cd317ce95265a0c76c9095d602f944948ac4f",
+    "source": "networks/lean/Networks/Digital.lean",
+    "status": "ok"
+  },
+  "Networks.Digits": {
+    "dependencies": [
+      "Capacity.Halting"
+    ],
+    "key": "1e072040ac78f4711ecbb9d420b810569212a0414f82e4512daa242eeded4acc",
+    "object_sha256": "371d206b0055217cebf589c177fd755617442729993234f7db356d18c4ae5f3a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.28,
+    "sha256": "913cda238b34d342ddfa7b25e0ec14d8910046023f63de761ea4040e0e53d61b",
+    "source": "networks/lean/Networks/Digits.lean",
+    "status": "ok"
+  },
+  "Networks.Expansion": {
+    "dependencies": [
+      "Capacity.Edges"
+    ],
+    "key": "d48794e3d3a63665011f92006e8ccac2889b03f0ef36eda7327e748e8ba84d03",
+    "object_sha256": "2c79867321330d79d702d416f1229db501ef794769380f59a55c2ccdbe4ac345",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.75,
+    "sha256": "967372224e2305108ecfcf92d346664616a4dfc2f879a63a4b49d8e8e9961783",
+    "source": "networks/lean/Networks/Expansion.lean",
+    "status": "ok"
+  },
+  "Networks.Gram": {
+    "dependencies": [],
+    "key": "ddee976052cc13a3fabe9b872daffad5569af2cbcd092c7987cb0a9082b919ab",
+    "object_sha256": "71dc5d64fe65b45171f440f7d402220f581b65c82035e44a85518f76d4788c3c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.99,
+    "sha256": "e65355d62cb6b3afc24b07f2d7d9bfc7ea362101988cf9d7bacd4537d8c83335",
+    "source": "networks/lean/Networks/Gram.lean",
+    "status": "ok"
+  },
+  "Networks.IdealError": {
+    "dependencies": [
+      "Networks.BlockSpace",
+      "Networks.CoreModel",
+      "Networks.Payload"
+    ],
+    "key": "c298e1b799d30080afa1f1659630c11f6659ee06d006168bd477770eff0edf61",
+    "object_sha256": "20850e4927fe00b056bb12626eca07468cf301520ce16b0f5b43bb0cbe0fbc0b",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.58,
+    "sha256": "a5c756e8d4564b9cce3df943c5cade2f280ee807fafdc7b2ccbdb2b377023e0c",
+    "source": "networks/lean/Networks/IdealError.lean",
+    "status": "ok"
+  },
+  "Networks.Inverse": {
+    "dependencies": [
+      "Networks.Digits",
+      "Networks.Parity"
+    ],
+    "key": "54db5850e214f32e974b30595429cb11a1a1f5e1faaf3597766f4ec5f884eb30",
+    "object_sha256": "9c5b77dc8cdecd0db0abf0bd9cdc5d9f8be88c85f6c48525aec16fddb8521155",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.26,
+    "sha256": "b2fa58969b0c6e9869df8e1afb5d0548bf3eb49b71edcb80dafeedb3220ee8fc",
+    "source": "networks/lean/Networks/Inverse.lean",
+    "status": "ok"
+  },
+  "Networks.LocalBooks": {
+    "dependencies": [
+      "Networks.BookAPI",
+      "Networks.IdealError",
+      "Networks.Digital",
+      "Networks.PairBooks"
+    ],
+    "key": "b2c28f96dad99c13ff3bde03d52f403a9b1c1f642e40127de622e32a4963a5a6",
+    "object_sha256": "0132e4f55339adc45114bc7d14bdd1a30a0c62d515e4da347661e83b21dd6876",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.03,
+    "sha256": "5055437678a3de8cc4cbc3331fda25a5782247e5eb0728f432f7641f2e105c5b",
+    "source": "networks/lean/Networks/LocalBooks.lean",
+    "status": "ok"
+  },
+  "Networks.Lower": {
+    "dependencies": [
+      "Networks.Topology",
+      "Networks.Payload",
+      "Networks.Parity",
+      "Networks.BlockSpace",
+      "Networks.Restriction"
+    ],
+    "key": "908c571b35f90c7dc65114a7030f5844bc1350dc9a8a77d767cc2daa74bededa",
+    "object_sha256": "9ddfad96171c182222b875d2d937ee1685e51db29560b81eea81bf9323ef7bde",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.46,
+    "sha256": "59d0a42c859bca4f56b365d6dc266e6b8271e7e0b0bee285c2c281cd260161cc",
+    "source": "networks/lean/Networks/Lower.lean",
+    "status": "ok"
+  },
+  "Networks.Maximal": {
+    "dependencies": [
+      "Networks.RelayModel"
+    ],
+    "key": "3df484d57a056b182cd37787586fef05ae70ec8a734aa6caf5239f7d0031efa1",
+    "object_sha256": "bae83653319cc9411f4530379cc4b675f728ae431a6d298d3b9a43fde7b96f8a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.0,
+    "sha256": "d1a11b7d69e616cde69b2910c628e8af210fa99cc9d0073b72d8bf1408dce664",
+    "source": "networks/lean/Networks/Maximal.lean",
+    "status": "ok"
+  },
+  "Networks.Packed": {
+    "dependencies": [
+      "Networks.Window",
+      "Capacity.GameFamily"
+    ],
+    "key": "4a73fb95ef567adb2b7e900ec977c2cb0bca519d2576b8a5a59248e491afa0d5",
+    "object_sha256": "a3a5ec94a50d056bbb754cd4c92dee9655f30f374ec515f6a76d226613ae6eeb",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.81,
+    "sha256": "5668d176f87964b1737081ba3576b9da5a74dd25f672f18f669e3407547f8907",
+    "source": "networks/lean/Networks/Packed.lean",
+    "status": "ok"
+  },
+  "Networks.PairBooks": {
+    "dependencies": [
+      "Networks.AWGN",
+      "Networks.Clipping",
+      "Networks.Parity"
+    ],
+    "key": "822a3638ac15e26f361c9860609912e8427019dc2d1aa4f355efae83e0314787",
+    "object_sha256": "5d3f86f23bcd39209280a18c830ef568f2442fc94fc4ac65bfdcd39ab198b7ac",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.14,
+    "sha256": "f3ff8f09f7d84bd6bbd24d5d51f386ecb0eff8db36b7b930572c52aefdb611e7",
+    "source": "networks/lean/Networks/PairBooks.lean",
+    "status": "ok"
+  },
+  "Networks.Parity": {
+    "dependencies": [],
+    "key": "09f7dd0063e4f3a765f959d1b38e1c4bbd54a22c16f23b2a0476ae5b62956380",
+    "object_sha256": "aa38668d99b0786e9312922a6bd4a1e74c5996a3baa8c619b2b7bc7afeb17f1a",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.29,
+    "sha256": "2cb535d8256890b4b53663a612fd178f37864c60f495ceb4d661ff8bce595fc9",
+    "source": "networks/lean/Networks/Parity.lean",
+    "status": "ok"
+  },
+  "Networks.Payload": {
+    "dependencies": [],
+    "key": "c13b0e68b241cf13b3a216c6a09a015add849c73873ae682aa9cab69bf1ab66e",
+    "object_sha256": "c2d53616fca101ec25032334275ad3105740a12a967738f1b3965488a9bd432e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.84,
+    "sha256": "31b87e5404208c222dc375b89c194b012f59f44c9f71e13d95045098ebacd2d3",
+    "source": "networks/lean/Networks/Payload.lean",
+    "status": "ok"
+  },
+  "Networks.Posterior": {
+    "dependencies": [],
+    "key": "acb61e7b1c70d691338c22badee3e8ef0181e5b5118cc38cde9559bc1097c461",
+    "object_sha256": "608e8e56f118e045c4ecd58804bd813c0073aa66ac5b34ac909e097bd72d29b8",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.64,
+    "sha256": "0452939f522e48a07aef8e71c9b08eb16be4db56708ebcc712c6c9f10aba6115",
+    "source": "networks/lean/Networks/Posterior.lean",
+    "status": "ok"
+  },
+  "Networks.ProjectedAWGN": {
+    "dependencies": [
+      "Networks.AWGN",
+      "Networks.ProjectionBasis"
+    ],
+    "key": "c7a5eaf5ba450142bbc510c44ea32e64e5f9bcd1e8666cf254c401724476fcd1",
+    "object_sha256": "81266c3c444d69c6f363fc5c155f8adb470f7756e878a9dea575df564353b078",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.79,
+    "sha256": "b1d54143f2590f23e6c2bdf2a7f64584e9d71c85403c8288fad6ce5bd57ca9b5",
+    "source": "networks/lean/Networks/ProjectedAWGN.lean",
+    "status": "ok"
+  },
+  "Networks.ProjectionBasis": {
+    "dependencies": [
+      "Networks.CoreLower"
+    ],
+    "key": "774c813533d8c7ba31e2ac3572a542cc4652a4b0817c947b3ae70f313f2188a0",
+    "object_sha256": "aa3e0afba0f6eb548e7ddaf01b1d2c23f2a04fad3781bf2db0c89799194a78bc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.4,
+    "sha256": "700e31bac8fd80915a0c17d0f34721277c096ff9daaf05d92cad1c0fd2a8dcc6",
+    "source": "networks/lean/Networks/ProjectionBasis.lean",
+    "status": "ok"
+  },
+  "Networks.Readout": {
+    "dependencies": [
+      "Networks.Inverse",
+      "Networks.Slope"
+    ],
+    "key": "e49484a88187ddebc29c08fd54613b7447ee1b2a8930786bf8324497152d6e08",
+    "object_sha256": "4e1c41ebfb59bab3b5f66e6266691825d9df2406263a988a02634c471a794494",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.43,
+    "sha256": "066035bf88771e53b67d5ec2707ec264ebed47ec00c48afe21359837b761b9ff",
+    "source": "networks/lean/Networks/Readout.lean",
+    "status": "ok"
+  },
+  "Networks.Region": {
+    "dependencies": [
+      "Networks.Digits"
+    ],
+    "key": "5b007bf1adf10e23f448667b923ac20b1098ef7ea520e036613b2bbed2e46d4a",
+    "object_sha256": "ed2fb8e318e8513bfe2999fd8ead1177ff950c8aebac26d78ee512202be761b9",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.94,
+    "sha256": "63dd4ea2d7cc4658202768cc75faf22fffb53bd3c805744c7a0a997a8c36ae72",
+    "source": "networks/lean/Networks/Region.lean",
+    "status": "ok"
+  },
+  "Networks.RegionVector": {
+    "dependencies": [
+      "Networks.Region",
+      "Networks.Vector"
+    ],
+    "key": "17c91ac0c71990ddc023c665b1689a5c74cd66e7034eb5ed58c8f8fe38e281e1",
+    "object_sha256": "920086515d3ebedd47a8ed10dd386bc115c3621700a522e7544a608fcb109663",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.21,
+    "sha256": "eb366e3d36c181a74079f569e685bd43f1c18c386f62673dd3730a35eff3cfb5",
+    "source": "networks/lean/Networks/RegionVector.lean",
+    "status": "ok"
+  },
+  "Networks.Register": {
+    "dependencies": [
+      "Networks.Degree"
+    ],
+    "key": "0bf138e25f3a36f7eb1264d4246da1f77657858faa6cd710aa2f46fd0e9c36fc",
+    "object_sha256": "45bbb25bd07757e0bb7d46255ccc6916c48a5d0b78545e6570c04470d1f893cc",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.98,
+    "sha256": "3e488b64ed77c26c37b000ebdec9e611e79e5bfbca682264210d6e958e8cfdd7",
+    "source": "networks/lean/Networks/Register.lean",
+    "status": "ok"
+  },
+  "Networks.RelayBridge": {
+    "dependencies": [
+      "Networks.RelayModel"
+    ],
+    "key": "cc2a1ae670c8a1328da106372d517b6111a82725689da02c3aa7b29b23328d0b",
+    "object_sha256": "6cac626905272f99f0150fdc1a84615a85f2750e4933b674fd9a2de94cea1b9e",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.77,
+    "sha256": "5f854b27a9309da2ff6cd64f7d69f9692303f7b3ab5c4f782a25128b29e0c88e",
+    "source": "networks/lean/Networks/RelayBridge.lean",
+    "status": "ok"
+  },
+  "Networks.RelayCuts": {
+    "dependencies": [
+      "Networks.Topology",
+      "Networks.RelayBridge"
+    ],
+    "key": "5d4611e665d481e306a0e006ccf5928f2e207076172fe8c69f56612179f493be",
+    "object_sha256": "b2e08cbc9ad2002438c4a2bc668d5a5fa667c3089c377e31657d89d97afa1da8",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 6.06,
+    "sha256": "0902208db2cb527d70d972c283bc95c2e6b6f9fe41857a9f7cd79e05cd28f3a1",
+    "source": "networks/lean/Networks/RelayCuts.lean",
+    "status": "ok"
+  },
+  "Networks.RelayFinite": {
+    "dependencies": [
+      "Networks.RelayFresh",
+      "Networks.RelayPower"
+    ],
+    "key": "260ea8806025c7bde46f3c93a2e25a93bc8ea76267b458d48b05f9b9f7184df5",
+    "object_sha256": "c5188d2fd074996517df1c8f08581ba67053a9151c5028ca71597deedc5e3ec3",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 11.89,
+    "sha256": "eb3164b6561ee316e02d84e0c20213b85c53baa9f072b89b9c0a914f4976d38d",
+    "source": "networks/lean/Networks/RelayFinite.lean",
+    "status": "ok"
+  },
+  "Networks.RelayFresh": {
+    "dependencies": [
+      "Networks.RelayObs",
+      "Networks.RelayCuts",
+      "Networks.AccountingCut"
+    ],
+    "key": "5a254ace5b2e1f8f74664e752c0155e64ebd5f4ce89346d1cbbee61363ba4855",
+    "object_sha256": "75319e2ee19da7e85b0a28d58eec542cd69847f6f4a0957012f10e7b65b38ecd",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 8.42,
+    "sha256": "3465574dec44e1ac5c935077a53fcbda0427f04dde693f9c4169641579314936",
+    "source": "networks/lean/Networks/RelayFresh.lean",
+    "status": "ok"
+  },
+  "Networks.RelayModel": {
+    "dependencies": [
+      "Letters.OperationalFano"
+    ],
+    "key": "db14efb34f84518cf2ccee44d37cdbe16e2bd542b67dafff458cb0c3336d58e1",
+    "object_sha256": "6092f65b5b392330c417e5d8b1fab6cfb66ffbf5299ab0dc38f5afeb58de35e2",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.83,
+    "sha256": "5f1f1769b2bb865ba43cf7c18c58fd71534cda2385b49b0452fa2614503dc47f",
+    "source": "networks/lean/Networks/RelayModel.lean",
+    "status": "ok"
+  },
+  "Networks.RelayObs": {
+    "dependencies": [
+      "Networks.Topology",
+      "Networks.Accounting",
+      "Networks.RelayBridge",
+      "Networks.AccountingKL"
+    ],
+    "key": "0f9f1b701c143a0324d4911a35363bda9d11a54a273d52644a2bd6b02a7bdf17",
+    "object_sha256": "dfcd0ef318d020e4c1c9e5253d51b49c8f7179423b22d5dd0ecf4a26fc21bcae",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.83,
+    "sha256": "632d051f1c32e5e378af8ff317dc411a44f1c61c8572034a19fe4f24d1d27bb5",
+    "source": "networks/lean/Networks/RelayObs.lean",
+    "status": "ok"
+  },
+  "Networks.RelayPower": {
+    "dependencies": [
+      "Networks.RelayObs",
+      "Networks.RelayCuts",
+      "Networks.Cell",
+      "Networks.Parity"
+    ],
+    "key": "5b6de6fccbddd3d21d0eddaf13b1a2c4086acd82047742c40c426d4c74bc4f75",
+    "object_sha256": "01da8fe741722e3cc208548509a87dcb9a500b60c016f563890d53beaf66b8df",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 10.26,
+    "sha256": "1429fb3d555d0f9ae32bb4a1ccb039fcb93cca3be5e6cfb9e49d452db021bf30",
+    "source": "networks/lean/Networks/RelayPower.lean",
+    "status": "ok"
+  },
+  "Networks.RelayTheorem": {
+    "dependencies": [
+      "Networks.Inverse",
+      "Networks.Lower",
+      "Networks.RelayFinite"
+    ],
+    "key": "65d2cfadc87ad52e9c2104933d1b00805a6a07bc26829392a5ce4b3712b28d45",
+    "object_sha256": "7fa39f191af6391f57348a6b53afa4de9f279d3e72d8b4a4de4eb2ac56534acb",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 8.0,
+    "sha256": "e662240981777cdf743de7b6789fc74695b63fa2dfb4af120d590aebf16e00a3",
+    "source": "networks/lean/Networks/RelayTheorem.lean",
+    "status": "ok"
+  },
+  "Networks.Restriction": {
+    "dependencies": [
+      "Networks.CoreModel",
+      "Networks.Payload"
+    ],
+    "key": "5691dd3f070150a27f78a2a5a433881da23b0c719858a385573b94853eb3508e",
+    "object_sha256": "90d8abf5163e2b46471e61adc0fa1431da42f9fb31e2b4c0e73f34146dc3099c",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 3.95,
+    "sha256": "b075e6510ae167ef0239c0c82e3b3990f1037ee36b3f13428602674bf8f8e4f8",
+    "source": "networks/lean/Networks/Restriction.lean",
+    "status": "ok"
+  },
+  "Networks.Slope": {
+    "dependencies": [],
+    "key": "ed5b82f42a46dd27dc107bdefbb7f55a3117fec08640748ae2a111020c9016be",
+    "object_sha256": "c320977ad734e9b3b5c89942763bd20142abe88b2c10c335df6e3ac99a096254",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 18.2,
+    "sha256": "c200e4b3d13eabcfd62ae1f6a7e3652c3b70216a2cacc3a7f33aa60fcb8c2959",
+    "source": "networks/lean/Networks/Slope.lean",
+    "status": "ok"
+  },
+  "Networks.Stack": {
+    "dependencies": [],
+    "key": "ca1046c14aa8355ee322d74d4421b27c4575046aba179faeb7c01b161d16cb3e",
+    "object_sha256": "61de6ef8ff4af455ddadca5a275e4ad9551753b2d0d2ce639d3b75ede6eae966",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.35,
+    "sha256": "c5d849b660f5c9345b05a0d96fab3fcba1834d25365250f4c0a9549630e5b572",
+    "source": "networks/lean/Networks/Stack.lean",
+    "status": "ok"
+  },
+  "Networks.Topology": {
+    "dependencies": [
+      "Networks.RelayModel",
+      "Networks.CoreModel"
+    ],
+    "key": "39ffe26b2db5c2c52b065193f9c5cd80c89d5d9d290b12ef01fa952021a7fb91",
+    "object_sha256": "b147e05fcffef8d94020a745eb8cd185447f594962d5a75af42d4558f301d7af",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.99,
+    "sha256": "567959742bc2492ab55705943739b9d2a1d97a592bcc96de8f90695b90f4c0d4",
+    "source": "networks/lean/Networks/Topology.lean",
+    "status": "ok"
+  },
+  "Networks.Vector": {
+    "dependencies": [
+      "Capacity.Operational",
+      "Capacity.GaussianEntropy",
+      "Capacity.Approx",
+      "Capacity.Extract",
+      "Capacity.Gaussian",
+      "Letters.PackingCode"
+    ],
+    "key": "060094eafd46e321f02e26b149e7d334a6c9412d3c70cd98ac4b462f06d8a53a",
+    "object_sha256": "e250939ece75d950a8c4a5796c5e5e4b234f9312d913542ad6e06bb231289d81",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 12.48,
+    "sha256": "7c3b28f0fa073dfedeb7dcbfbb541a7886b7ab829cbad6d84e810cf4ca07c812",
+    "source": "networks/lean/Networks/Vector.lean",
+    "status": "ok"
+  },
+  "Networks.Window": {
+    "dependencies": [
+      "Capacity.PortAssign"
+    ],
+    "key": "5ebc3f4dea273a595d82ca7cd65b7c04328a33898945b0b34e2c920dcf5218bd",
+    "object_sha256": "4d163d483bb59e33a55303ee39982a0808e543b0e54daae79219ad8bc7338c81",
+    "options": [
+      "-Dpp.unicode.fun=true",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 4.48,
+    "sha256": "c1130b84e6c6e9cd96e82ae4191c59b8ac365194f5ddef6521bcc8292e612fd5",
+    "source": "networks/lean/Networks/Window.lean",
+    "status": "ok"
+  }
+}

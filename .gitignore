@@ -1,0 +1,3 @@
+networks/*.zip
+**/.lake/
+**/__pycache__/

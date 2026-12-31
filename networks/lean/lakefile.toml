@@ -1,0 +1,14 @@
+name = "Networks"
+version = "0.1.0"
+defaultTargets = ["Networks"]
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Capacity"
+path = "../../computability/lean"
+
+[[lean_lib]]
+name = "Networks"

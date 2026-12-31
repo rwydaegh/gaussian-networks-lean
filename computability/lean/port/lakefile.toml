@@ -1,0 +1,16 @@
+name = "LinGap"
+version = "0.1.0"
+srcDir = "source"
+moreLeanArgs = ["-s65536"]
+
+[leanOptions]
+maxHeartbeats = 1000000
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "LinGap"
+roots = ["LinearTest", "Advance", "Recovery", "UniformProof"]

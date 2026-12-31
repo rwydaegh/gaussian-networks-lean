@@ -1,0 +1,998 @@
+{
+  "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+  "included_modules": 50,
+  "local_inventory": true,
+  "local_replay": true,
+  "matched_source_tree_at_publication": true,
+  "modules": {
+    "Networks.AWGN": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 4,
+      "dependencies": [
+        "Networks.AWGNRestrict",
+        "Letters.PackingCode",
+        "Letters.GaussianInputs",
+        "Letters.FiniteChannel"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "35ac7f9404b31fb3364638a81cfd8b7fd32349cbe8c91bffb468ad52a4ebacbe",
+      "replay": "passed",
+      "sha256": "b33a4c7cb45a7e245ee7b11cc498005566c5c0df52d4309d03171fcbe823da92",
+      "theorems": 4
+    },
+    "Networks.AWGNRestrict": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 7,
+      "dependencies": [
+        "Letters.Operational"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "9b9750b2af52d53e81581b82a6e9d539a7582bd30b984f8a1e75ba0220349392",
+      "replay": "passed",
+      "sha256": "61315cdf0582162f75949e9b89af3bb1b89920af9fd561285e94c4d9abfcdbbe",
+      "theorems": 5
+    },
+    "Networks.Accounting": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "passed",
+      "compiler_helpers": 1,
+      "declarations": 237,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "8fa430364c96f5fe6e5deb386d714392bd8a7f16e4679545d45ecee4ebc88a75",
+      "replay": "passed",
+      "sha256": "b451e4524c7bf3cb5d75762bf0e7adcfdab5af8c68239ce310c4843791dd2565",
+      "theorems": 159
+    },
+    "Networks.AccountingCut": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 8,
+      "dependencies": [
+        "Networks.AccountingKL"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "d6a48c15297aa02c0009f57546664789a4b4ecc7fa14a027bb2c841dcfac1528",
+      "replay": "passed",
+      "sha256": "a2430ee68cc3453f49bfb32fd7b1c2562d58dc15b7befdfeb89371d04f48e133",
+      "theorems": 8
+    },
+    "Networks.AccountingKL": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 32,
+      "dependencies": [
+        "Networks.Accounting",
+        "Letters.ListIndex",
+        "Letters.ScoreTest"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "bf8f5d1b424cde347d754f876dc9e164bd2912de7ce42785c0dca393ab9fd577",
+      "replay": "passed",
+      "sha256": "77f2eade11081bf58c7070a54d295852f319709aa7ebcd20f2f4874046710d08",
+      "theorems": 27
+    },
+    "Networks.Binary": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 34,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "8b7adb28490866164812ff08628bfc24942eae1ac3efb7effa690048781ba3dd",
+      "replay": "passed",
+      "sha256": "4ac03406f92e793031735944f02dab5f3569c42919771683ad195a1d4b0d3070",
+      "theorems": 27
+    },
+    "Networks.BlockSpace": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 17,
+      "dependencies": [
+        "Letters.Flatten",
+        "Letters.Fano"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "f14a2a853454572ac10bc42e3f6537e38e685bf8b609fe13bfea8ab8861808ee",
+      "replay": "passed",
+      "sha256": "66fc50ec41e657407c54719e49cd5e630f813f90c4b6fa8b5d6db0d9af1aa865",
+      "theorems": 15
+    },
+    "Networks.BookAPI": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 70,
+      "dependencies": [
+        "Networks.Lower"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "790f56741754a509b4566bd5ce3168fba6624a95e102d707dcb0ff5425106664",
+      "replay": "passed",
+      "sha256": "caab0af2509a5610bae506b71c2bd8f76daf4c39d6dff9f0b0baef25a6829b00",
+      "theorems": 17
+    },
+    "Networks.Cell": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 33,
+      "dependencies": [
+        "Letters.ChannelInfo",
+        "Letters.OutputDivergence",
+        "Letters.ScoreTest"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "f01265cd40f08f8a993d31de65c632c45ab4516ad140ff8ab1b677702e27d5e1",
+      "replay": "passed",
+      "sha256": "a6b6dcff276436ed94857eb6c05120b992afd9f334c616863661580c2891e5c0",
+      "theorems": 27
+    },
+    "Networks.Clipping": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 37,
+      "dependencies": [
+        "Networks.Topology"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "b30780ffa337c0f63cbc3b1a5dd50116411ef8e1457b8ec6f7ebd1c61df66926",
+      "replay": "passed",
+      "sha256": "fc7aae134c7284136ca500d0db70c6e6bcd5189978288339a0734fef8708eb9d",
+      "theorems": 31
+    },
+    "Networks.Combined": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 11,
+      "dependencies": [
+        "Networks.ProjectedAWGN",
+        "Networks.Maximal",
+        "Networks.LocalBooks",
+        "Networks.RelayTheorem"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "70063556490d1d95fd2689ad852f383be1d850ff884dc5c9b627125a313de1d4",
+      "replay": "passed",
+      "sha256": "53c4ad5f21826096a31c7762469cb508a98bc79f5ca336ee187467c9a8ed2e1d",
+      "theorems": 9
+    },
+    "Networks.CoreKL": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 33,
+      "dependencies": [
+        "Networks.CoreModel"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "9b4a8accc14eaf2d61543b8b3f2777014c344c1df0096268f26f114ca2728238",
+      "replay": "passed",
+      "sha256": "cb5a4ea93f0c81f757f1aacea32452dff4a6648acacd28aed07d93b8c81f3688",
+      "theorems": 27
+    },
+    "Networks.CoreLower": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 45,
+      "dependencies": [
+        "Networks.CoreScore"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "caacf140db09bfadcadfd25a76061e184274d13ad30dcd26fc4456c6a2587866",
+      "replay": "passed",
+      "sha256": "d09f5493ee6ca325fec9c3a4aeb57180aef1d226fef90d9b9a7a1990e320ad74",
+      "theorems": 34
+    },
+    "Networks.CoreModel": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 52,
+      "dependencies": [
+        "Letters.OperationalFano"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "be753eb6cbd9df2630d82730dc5b55c699aebe062d94b87215054bec70704a7a",
+      "replay": "passed",
+      "sha256": "8b17937281a1e222a65bb8961fb0cb90e6cfabbae9708e011f3315fdf93b5372",
+      "theorems": 22
+    },
+    "Networks.CoreScore": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 139,
+      "dependencies": [
+        "Networks.CoreKL",
+        "Networks.Expansion",
+        "Networks.Readout"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "0cc410d375994331571e098637598188109ac67f3cc5b0c59f628fd8a73c3260",
+      "replay": "passed",
+      "sha256": "921d6d7956f1ace5630e990d0fcbfcdb48c57672ef58070eb24cb78086152662",
+      "theorems": 57
+    },
+    "Networks.Degree": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 54,
+      "dependencies": [
+        "Networks.Digits"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "bab975b16940bb12865686d9a1ddb2623ffa1d15f7057e258e8ddaf81da00167",
+      "replay": "passed",
+      "sha256": "d17d975d3904d8be29459a4b328ecfda8815efe8e964ced6e83e0a76a99aa504",
+      "theorems": 44
+    },
+    "Networks.Digital": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 98,
+      "dependencies": [
+        "Networks.BookAPI"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "784a088c14245dd0cc3a6f29b84f767de61563adc84eaa0a561240c8261c1141",
+      "replay": "passed",
+      "sha256": "fd7300a2c9d63612db006205449cd317ce95265a0c76c9095d602f944948ac4f",
+      "theorems": 48
+    },
+    "Networks.Digits": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "passed",
+      "compiler_helpers": 0,
+      "declarations": 29,
+      "dependencies": [
+        "Capacity.Halting"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "1e072040ac78f4711ecbb9d420b810569212a0414f82e4512daa242eeded4acc",
+      "replay": "passed",
+      "sha256": "913cda238b34d342ddfa7b25e0ec14d8910046023f63de761ea4040e0e53d61b",
+      "theorems": 21
+    },
+    "Networks.Expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 66,
+      "dependencies": [
+        "Capacity.Edges"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "d48794e3d3a63665011f92006e8ccac2889b03f0ef36eda7327e748e8ba84d03",
+      "replay": "passed",
+      "sha256": "967372224e2305108ecfcf92d346664616a4dfc2f879a63a4b49d8e8e9961783",
+      "theorems": 51
+    },
+    "Networks.Gram": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 16,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "ddee976052cc13a3fabe9b872daffad5569af2cbcd092c7987cb0a9082b919ab",
+      "replay": "passed",
+      "sha256": "e65355d62cb6b3afc24b07f2d7d9bfc7ea362101988cf9d7bacd4537d8c83335",
+      "theorems": 16
+    },
+    "Networks.IdealError": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 9,
+      "dependencies": [
+        "Networks.BlockSpace",
+        "Networks.CoreModel",
+        "Networks.Payload"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "c298e1b799d30080afa1f1659630c11f6659ee06d006168bd477770eff0edf61",
+      "replay": "passed",
+      "sha256": "a5c756e8d4564b9cce3df943c5cade2f280ee807fafdc7b2ccbdb2b377023e0c",
+      "theorems": 9
+    },
+    "Networks.Inverse": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 2,
+      "declarations": 47,
+      "dependencies": [
+        "Networks.Digits",
+        "Networks.Parity"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "54db5850e214f32e974b30595429cb11a1a1f5e1faaf3597766f4ec5f884eb30",
+      "replay": "passed",
+      "sha256": "b2fa58969b0c6e9869df8e1afb5d0548bf3eb49b71edcb80dafeedb3220ee8fc",
+      "theorems": 40
+    },
+    "Networks.LocalBooks": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 140,
+      "dependencies": [
+        "Networks.BookAPI",
+        "Networks.IdealError",
+        "Networks.Digital",
+        "Networks.PairBooks"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "b2c28f96dad99c13ff3bde03d52f403a9b1c1f642e40127de622e32a4963a5a6",
+      "replay": "passed",
+      "sha256": "5055437678a3de8cc4cbc3331fda25a5782247e5eb0728f432f7641f2e105c5b",
+      "theorems": 86
+    },
+    "Networks.Lower": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 90,
+      "dependencies": [
+        "Networks.Topology",
+        "Networks.Payload",
+        "Networks.Parity",
+        "Networks.BlockSpace",
+        "Networks.Restriction"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "908c571b35f90c7dc65114a7030f5844bc1350dc9a8a77d767cc2daa74bededa",
+      "replay": "passed",
+      "sha256": "59d0a42c859bca4f56b365d6dc266e6b8271e7e0b0bee285c2c281cd260161cc",
+      "theorems": 50
+    },
+    "Networks.Maximal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 35,
+      "dependencies": [
+        "Networks.RelayModel"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "3df484d57a056b182cd37787586fef05ae70ec8a734aa6caf5239f7d0031efa1",
+      "replay": "passed",
+      "sha256": "d1a11b7d69e616cde69b2910c628e8af210fa99cc9d0073b72d8bf1408dce664",
+      "theorems": 28
+    },
+    "Networks.Packed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 14,
+      "dependencies": [
+        "Networks.Window",
+        "Capacity.GameFamily"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "4a73fb95ef567adb2b7e900ec977c2cb0bca519d2576b8a5a59248e491afa0d5",
+      "replay": "passed",
+      "sha256": "5668d176f87964b1737081ba3576b9da5a74dd25f672f18f669e3407547f8907",
+      "theorems": 12
+    },
+    "Networks.PairBooks": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 5,
+      "dependencies": [
+        "Networks.AWGN",
+        "Networks.Clipping",
+        "Networks.Parity"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "822a3638ac15e26f361c9860609912e8427019dc2d1aa4f355efae83e0314787",
+      "replay": "passed",
+      "sha256": "f3ff8f09f7d84bd6bbd24d5d51f386ecb0eff8db36b7b930572c52aefdb611e7",
+      "theorems": 5
+    },
+    "Networks.Parity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 39,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "09f7dd0063e4f3a765f959d1b38e1c4bbd54a22c16f23b2a0476ae5b62956380",
+      "replay": "passed",
+      "sha256": "2cb535d8256890b4b53663a612fd178f37864c60f495ceb4d661ff8bce595fc9",
+      "theorems": 27
+    },
+    "Networks.Payload": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 43,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "c13b0e68b241cf13b3a216c6a09a015add849c73873ae682aa9cab69bf1ab66e",
+      "replay": "passed",
+      "sha256": "31b87e5404208c222dc375b89c194b012f59f44c9f71e13d95045098ebacd2d3",
+      "theorems": 26
+    },
+    "Networks.Posterior": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 24,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "acb61e7b1c70d691338c22badee3e8ef0181e5b5118cc38cde9559bc1097c461",
+      "replay": "passed",
+      "sha256": "0452939f522e48a07aef8e71c9b08eb16be4db56708ebcc712c6c9f10aba6115",
+      "theorems": 14
+    },
+    "Networks.ProjectedAWGN": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 18,
+      "dependencies": [
+        "Networks.AWGN",
+        "Networks.ProjectionBasis"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "c7a5eaf5ba450142bbc510c44ea32e64e5f9bcd1e8666cf254c401724476fcd1",
+      "replay": "passed",
+      "sha256": "b1d54143f2590f23e6c2bdf2a7f64584e9d71c85403c8288fad6ce5bd57ca9b5",
+      "theorems": 17
+    },
+    "Networks.ProjectionBasis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 13,
+      "dependencies": [
+        "Networks.CoreLower"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "774c813533d8c7ba31e2ac3572a542cc4652a4b0817c947b3ae70f313f2188a0",
+      "replay": "passed",
+      "sha256": "700e31bac8fd80915a0c17d0f34721277c096ff9daaf05d92cad1c0fd2a8dcc6",
+      "theorems": 12
+    },
+    "Networks.Readout": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 1,
+      "declarations": 60,
+      "dependencies": [
+        "Networks.Inverse",
+        "Networks.Slope"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "e49484a88187ddebc29c08fd54613b7447ee1b2a8930786bf8324497152d6e08",
+      "replay": "passed",
+      "sha256": "066035bf88771e53b67d5ec2707ec264ebed47ec00c48afe21359837b761b9ff",
+      "theorems": 45
+    },
+    "Networks.Region": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 55,
+      "dependencies": [
+        "Networks.Digits"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "5b007bf1adf10e23f448667b923ac20b1098ef7ea520e036613b2bbed2e46d4a",
+      "replay": "passed",
+      "sha256": "63dd4ea2d7cc4658202768cc75faf22fffb53bd3c805744c7a0a997a8c36ae72",
+      "theorems": 41
+    },
+    "Networks.RegionVector": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 2,
+      "dependencies": [
+        "Networks.Region",
+        "Networks.Vector"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "17c91ac0c71990ddc023c665b1689a5c74cd66e7034eb5ed58c8f8fe38e281e1",
+      "replay": "passed",
+      "sha256": "eb366e3d36c181a74079f569e685bd43f1c18c386f62673dd3730a35eff3cfb5",
+      "theorems": 2
+    },
+    "Networks.Register": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 63,
+      "dependencies": [
+        "Networks.Degree"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "0bf138e25f3a36f7eb1264d4246da1f77657858faa6cd710aa2f46fd0e9c36fc",
+      "replay": "passed",
+      "sha256": "3e488b64ed77c26c37b000ebdec9e611e79e5bfbca682264210d6e958e8cfdd7",
+      "theorems": 43
+    },
+    "Networks.RelayBridge": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 43,
+      "dependencies": [
+        "Networks.RelayModel"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "cc2a1ae670c8a1328da106372d517b6111a82725689da02c3aa7b29b23328d0b",
+      "replay": "passed",
+      "sha256": "5f854b27a9309da2ff6cd64f7d69f9692303f7b3ab5c4f782a25128b29e0c88e",
+      "theorems": 31
+    },
+    "Networks.RelayCuts": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 36,
+      "dependencies": [
+        "Networks.Topology",
+        "Networks.RelayBridge"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "5d4611e665d481e306a0e006ccf5928f2e207076172fe8c69f56612179f493be",
+      "replay": "passed",
+      "sha256": "0902208db2cb527d70d972c283bc95c2e6b6f9fe41857a9f7cd79e05cd28f3a1",
+      "theorems": 31
+    },
+    "Networks.RelayFinite": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 54,
+      "dependencies": [
+        "Networks.RelayFresh",
+        "Networks.RelayPower"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "260ea8806025c7bde46f3c93a2e25a93bc8ea76267b458d48b05f9b9f7184df5",
+      "replay": "passed",
+      "sha256": "eb3164b6561ee316e02d84e0c20213b85c53baa9f072b89b9c0a914f4976d38d",
+      "theorems": 40
+    },
+    "Networks.RelayFresh": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 42,
+      "dependencies": [
+        "Networks.RelayObs",
+        "Networks.RelayCuts",
+        "Networks.AccountingCut"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "5a254ace5b2e1f8f74664e752c0155e64ebd5f4ce89346d1cbbee61363ba4855",
+      "replay": "passed",
+      "sha256": "3465574dec44e1ac5c935077a53fcbda0427f04dde693f9c4169641579314936",
+      "theorems": 36
+    },
+    "Networks.RelayModel": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 1,
+      "declarations": 114,
+      "dependencies": [
+        "Letters.OperationalFano"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "db14efb34f84518cf2ccee44d37cdbe16e2bd542b67dafff458cb0c3336d58e1",
+      "replay": "passed",
+      "sha256": "5f1f1769b2bb865ba43cf7c18c58fd71534cda2385b49b0452fa2614503dc47f",
+      "theorems": 57
+    },
+    "Networks.RelayObs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 22,
+      "dependencies": [
+        "Networks.Topology",
+        "Networks.Accounting",
+        "Networks.RelayBridge",
+        "Networks.AccountingKL"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "0f9f1b701c143a0324d4911a35363bda9d11a54a273d52644a2bd6b02a7bdf17",
+      "replay": "passed",
+      "sha256": "632d051f1c32e5e378af8ff317dc411a44f1c61c8572034a19fe4f24d1d27bb5",
+      "theorems": 9
+    },
+    "Networks.RelayPower": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 71,
+      "dependencies": [
+        "Networks.RelayObs",
+        "Networks.RelayCuts",
+        "Networks.Cell",
+        "Networks.Parity"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "5b6de6fccbddd3d21d0eddaf13b1a2c4086acd82047742c40c426d4c74bc4f75",
+      "replay": "passed",
+      "sha256": "1429fb3d555d0f9ae32bb4a1ccb039fcb93cca3be5e6cfb9e49d452db021bf30",
+      "theorems": 52
+    },
+    "Networks.RelayTheorem": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 69,
+      "dependencies": [
+        "Networks.Inverse",
+        "Networks.Lower",
+        "Networks.RelayFinite"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "65d2cfadc87ad52e9c2104933d1b00805a6a07bc26829392a5ce4b3712b28d45",
+      "replay": "passed",
+      "sha256": "e662240981777cdf743de7b6789fc74695b63fa2dfb4af120d590aebf16e00a3",
+      "theorems": 58
+    },
+    "Networks.Restriction": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 16,
+      "dependencies": [
+        "Networks.CoreModel",
+        "Networks.Payload"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "5691dd3f070150a27f78a2a5a433881da23b0c719858a385573b94853eb3508e",
+      "replay": "passed",
+      "sha256": "b075e6510ae167ef0239c0c82e3b3990f1037ee36b3f13428602674bf8f8e4f8",
+      "theorems": 13
+    },
+    "Networks.Slope": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 16,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "ed5b82f42a46dd27dc107bdefbb7f55a3117fec08640748ae2a111020c9016be",
+      "replay": "passed",
+      "sha256": "c200e4b3d13eabcfd62ae1f6a7e3652c3b70216a2cacc3a7f33aa60fcb8c2959",
+      "theorems": 14
+    },
+    "Networks.Stack": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 1,
+      "declarations": 75,
+      "dependencies": [],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "ca1046c14aa8355ee322d74d4421b27c4575046aba179faeb7c01b161d16cb3e",
+      "replay": "passed",
+      "sha256": "c5d849b660f5c9345b05a0d96fab3fcba1834d25365250f4c0a9549630e5b572",
+      "theorems": 45
+    },
+    "Networks.Topology": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 1,
+      "declarations": 286,
+      "dependencies": [
+        "Networks.RelayModel",
+        "Networks.CoreModel"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "39ffe26b2db5c2c52b065193f9c5cd80c89d5d9d290b12ef01fa952021a7fb91",
+      "replay": "passed",
+      "sha256": "567959742bc2492ab55705943739b9d2a1d97a592bcc96de8f90695b90f4c0d4",
+      "theorems": 177
+    },
+    "Networks.Vector": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 133,
+      "dependencies": [
+        "Capacity.Operational",
+        "Capacity.GaussianEntropy",
+        "Capacity.Approx",
+        "Capacity.Extract",
+        "Capacity.Gaussian",
+        "Letters.PackingCode"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "060094eafd46e321f02e26b149e7d334a6c9412d3c70cd98ac4b462f06d8a53a",
+      "replay": "passed",
+      "sha256": "7c3b28f0fa073dfedeb7dcbfbb541a7886b7ab829cbad6d84e810cf4ca07c812",
+      "theorems": 113
+    },
+    "Networks.Window": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "build": "pending",
+      "compiler_helpers": 0,
+      "declarations": 16,
+      "dependencies": [
+        "Capacity.PortAssign"
+      ],
+      "export_sha256": "328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491",
+      "remote_build": "ok",
+      "remote_dependency_key": "5ebc3f4dea273a595d82ca7cd65b7c04328a33898945b0b34e2c920dcf5218bd",
+      "replay": "passed",
+      "sha256": "c1130b84e6c6e9cd96e82ae4191c59b8ac365194f5ddef6521bcc8292e612fd5",
+      "theorems": 16
+    }
+  },
+  "origin": "remote",
+  "published_utc": "2026-12-31T16:28:38Z",
+  "remote_replay": "passed",
+  "requested_modules": 50,
+  "stage": "frozen snapshot",
+  "subset": false,
+  "updated_utc": "2026-12-31T17:05:28Z"
+}

@@ -1,0 +1,23 @@
+name = "Capacity"
+version = "0.1.0"
+defaultTargets = ["Capacity"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Letters"
+path = "../../lean"
+
+[[require]]
+name = "Six"
+path = "../../six/lean"
+
+[[require]]
+name = "LinGap"
+path = "port"
+
+[[lean_lib]]
+name = "Capacity"
