@@ -1,0 +1,20 @@
+[
+  {
+    "compiled_after_freeze": 198,
+    "final_source_manifest_sha256": "226b44dec25e0b7d14cd49fb350745dcc84ad599f77f1d5b32e847f04de7209f",
+    "independent_preparation": "prereqW2",
+    "preparation_manifest_sha256": "0a4459e1ea58ea86fc520956b7c39bc05e3c2a9839ee0f931a09a39db442db75",
+    "prepared_from_source": 1354,
+    "reused_after_revalidation": 1354,
+    "run": "runW2"
+  },
+  {
+    "compiled_after_freeze": 198,
+    "final_source_manifest_sha256": "226b44dec25e0b7d14cd49fb350745dcc84ad599f77f1d5b32e847f04de7209f",
+    "independent_preparation": "prereqW2b",
+    "preparation_manifest_sha256": "0a4459e1ea58ea86fc520956b7c39bc05e3c2a9839ee0f931a09a39db442db75",
+    "prepared_from_source": 1354,
+    "reused_after_revalidation": 1354,
+    "run": "runW2b"
+  }
+]

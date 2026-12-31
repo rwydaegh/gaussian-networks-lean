@@ -1,15 +1,17 @@
 # Gaussian networks in Lean
 
-[Verified results](networks/README.md) · [Theorem map](networks/THEOREMS.md) · [Combined proof](networks/lean/Networks/Combined.lean) · [Rebuild and replay](networks/ops/verify/README.md)
+This repository verifies selected results from *Noncomputable capacities of Gaussian networks*. **Both headline theorems remain partially formalized.**
 
-The 50-module checkpoint proves the signed scalar relay transfer, the reduction from three explicit graph and Gaussian hypotheses, and supporting results. It does not prove the full manuscript or the existence of the required hard core.
+[Scope and assumptions](networks/PAPER.md) · [Verification results](networks/README.md) · [Theorem statements](networks/lean/Networks/Paper.lean) · [Build guide](networks/ops/verify/README.md)
 
-Two clean builds produced identical exports. Lean4Lean checked 68,482 declarations. The Lean reference kernel accepted the same export. Both checks ran again locally on the downloaded proof. See the [rebuild comparison](networks/receipts/replay/snapshot/rebuild.json) and [local audit](networks/receipts/replay/snapshot/local-summary.json).
+[Networks.Combined.transfer](networks/lean/Networks/Combined.lean) proves an operational reduction for a related scalar relay network with gains of both signs. It assumes unit power, achievable rates of at most half a bit each and a bound on the benefit of dependence. The number of copies can depend on that bound.
 
-To rebuild, start at the repository root with the dependencies in the [verification guide](networks/README.md).
+The 197-module snapshot includes conditional results for fixed positive wiring, computability degrees and approximation error. Two clean builds on the same host gave [identical exports](networks/receipts/wave2/snapshot/rebuild.json). [Lean4Lean](networks/receipts/wave2/snapshot/lean4lean.txt) checked 106,475 declarations including dependencies. The [Lean reference kernel](networks/receipts/wave2/snapshot/paranoid.txt) accepted the same export. These checks ran on the build host.
+
+Run the following commands at the repository root with the prerequisites in the build guide.
 
 ```sh
-sha256sum -c --quiet SHA256SUMS
+sha256sum --quiet -c SHA256SUMS
 cd networks/lean
-./verify.sh --private --expect 328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491
+./verify.sh --private --expect e5a5883aaa8d7258e97e1996e092b5e3510ec91e950d2fddb7c6dcc1e3978688
 ```

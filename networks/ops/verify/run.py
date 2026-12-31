@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 
 from build import BASE, LEAN, PROJECTS, PORT, Build, digest, save
@@ -14,6 +15,7 @@ from replay import replay
 
 HERE = Path(__file__).resolve().parent
 RECEIPTS = LEAN.parent / "receipts/replay"
+LOCAL_RECEIPTS = LEAN.parent / "receipts/local"
 CONFIG = ("lean-toolchain", "lakefile.toml", "lake-manifest.json")
 
 
@@ -55,9 +57,23 @@ def timestamp():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def prepare_port(archive=None):
+    """Materialize the pinned port only for a project that imports it."""
+    prepare = PORT.parent / "prepare.py"
+    if not prepare.is_file():
+        raise ValueError(f"Missing pinned LIN port preparation script {prepare}")
+    expected = json.loads((PORT.parent/"changes.json").read_text())
+    if not all((PORT/p).is_file() for p in expected):
+        options = ["--archive", archive] if archive else []
+        subprocess.run([sys.executable, prepare, *options], check=True)
+    subprocess.run([sys.executable, prepare, "--verify"], check=True)
+
+
 def inputs():
     paths = [LEAN/p for p in ("verify.sh", "replay.sh", "audit.py", "Check.lean")]
     paths.extend(HERE/p for p in ("run.py", "build.py", "replay.py"))
+    if (PORT.parent/"prepare.py").is_file():
+        paths.extend(PORT.parent/p for p in ("prepare.py","changes.json"))
     for package in set(PROJECTS.values()):
         root = package.parent if package == PORT else package
         paths.extend(root/p for p in CONFIG)
@@ -72,6 +88,9 @@ def verify(work, opts):
         (LEAN/"Networks.lean").write_text(umbrella(modules))
     if (LEAN/"Networks.lean").read_text() != umbrella(modules):
         raise ValueError("Networks.lean does not import exactly the source tree. Run ./verify.sh --refresh")
+    if opts.lin_archive or (LEAN.parent/"receipts/wave2/snapshot/sources.json").is_file() or any(
+            "import Capacity.LIN" in p.read_text() for p in modules.values()):
+        prepare_port(opts.lin_archive)
     control = inputs()
     tools = Path(subprocess.check_output(["lean", "--print-prefix"], cwd=LEAN, text=True).strip())/"bin"
     version = subprocess.check_output([tools/"lean", "--version"], text=True).strip()
@@ -82,7 +101,7 @@ def verify(work, opts):
     state = {"stage": "building", "origin": "local", "started_utc": timestamp(), "modules": {
         n: dict(sha256=digest(p), build="pending", replay="pending") for n, p in modules.items()}}
     result = state["modules"]
-    report = RECEIPTS if not opts.private else work/"receipts"
+    report = LOCAL_RECEIPTS if not opts.private else work/"receipts"
     report.mkdir(parents=True, exist_ok=True)
     (report/"PASS").unlink(missing_ok=True)
 
@@ -167,6 +186,7 @@ def main():
     parser.add_argument("--refresh", action="store_true", help="Regenerate all-module Networks.lean")
     parser.add_argument("--resume", type=Path, help="Reuse hash-checked outputs of a private local build")
     parser.add_argument("--private", action="store_true", help="Keep receipts in the private directory")
+    parser.add_argument("--lin-archive", type=Path, help="Local archive of the pinned LIN-MIP-RE sources")
     parser.add_argument("--expect", help="Require a specific export SHA256, e.g. from another build")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--build-only", action="store_true")
@@ -178,11 +198,11 @@ def main():
     if not work.is_dir() or work.stat().st_uid != os.getuid() or work.stat().st_mode & 0o077:
         raise ValueError("A private user-owned build directory is required")
     print(f"Private build at {work}", flush=True)
-    RECEIPTS.mkdir(parents=True, exist_ok=True)
+    LOCAL_RECEIPTS.mkdir(parents=True, exist_ok=True)
     with (work/"lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if not args.private:
-            handle = os.open(RECEIPTS, os.O_DIRECTORY)
+            handle = os.open(LOCAL_RECEIPTS, os.O_DIRECTORY)
             fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
         verify(work, args)
 

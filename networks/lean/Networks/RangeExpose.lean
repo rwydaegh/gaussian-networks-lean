@@ -1,0 +1,183 @@
+import Networks.RangeGrid
+import Mathlib.Analysis.Convex.Hull
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Tactic
+
+/-!
+# Supporting directions for the range grid
+
+A quadratic base gives a uniform margin against the other grid segments.
+The linear halfspace bound persists under convex hull and closure.
+-/
+
+noncomputable section
+
+open scoped BigOperators
+
+namespace Networks.Range
+
+abbrev GridAmbient := (Fin 8 → ℝ) × ℝ
+
+/-- The linear functional with horizontal coefficients `a` and vertical
+coefficient one. -/
+def gridFunctional (a : Fin 8 → ℝ) (p : GridAmbient) : ℝ :=
+  (∑ i, a i * p.1 i) + p.2
+
+private def paraboloidBase (x : Fin 8 → ℝ) : ℝ :=
+  3 / 4 - (∑ i, (x i) ^ 2) / 32
+
+private theorem gridFunctional_sub (a x y : Fin 8 → ℝ) (u v : ℝ) :
+    gridFunctional a (x, paraboloidBase x + u) -
+        gridFunctional a (y, paraboloidBase y + v) =
+      (∑ i, (x i - y i) ^ 2) / 32 - (∑ i, (a i - x i / 16) * (y i - x i)) +
+        u - v := by
+  have hsum : (∑ i, a i * x i) - (∑ i, a i * y i) -
+      ((∑ i, (x i) ^ 2) - (∑ i, (y i) ^ 2)) / 32 =
+      (∑ i, (x i - y i) ^ 2) / 32 - (∑ i, (a i - x i / 16) * (y i - x i)) := by
+    simp only [div_eq_mul_inv, Finset.sum_mul, ← Finset.sum_sub_distrib]
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  simp only [gridFunctional, paraboloidBase]
+  linarith only [hsum]
+
+private theorem gridPerturbation_le (a x y : Fin 8 → ℝ)
+    (ha : (∑ i, (a i - x i / 16) ^ 2) ≤ (∑ i, (x i - y i) ^ 2) / 4096) :
+    (∑ i, (a i - x i / 16) * (y i - x i)) ≤ (∑ i, (x i - y i) ^ 2) / 64 := by
+  have hsum : (∑ i, (a i - x i / 16) * (y i - x i)) ≤
+      ∑ i, (32 * (a i - x i / 16) ^ 2 + (x i - y i) ^ 2 / 128) := by
+    apply Finset.sum_le_sum
+    intro i _
+    nlinarith only [sq_nonneg (8 * (a i - x i / 16) - (y i - x i) / 8)]
+  have hdiv : (∑ i, (x i - y i) ^ 2) / 128 = ∑ i, (x i - y i) ^ 2 / 128 := by
+    simp only [div_eq_mul_inv, Finset.sum_mul]
+  rw [Finset.sum_add_distrib, ← Finset.mul_sum, ← hdiv] at hsum
+  linarith only [hsum, ha]
+
+private theorem gridFunctional_add_smul (a : Fin 8 → ℝ) (x y : GridAmbient)
+    (s t : ℝ) :
+    gridFunctional a (s • x + t • y) = s * gridFunctional a x + t * gridFunctional a y := by
+  have hsum : (∑ i, a i * (s * x.1 i + t * y.1 i)) =
+      s * (∑ i, a i * x.1 i) + t * (∑ i, a i * y.1 i) := by
+    rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  change (∑ i, a i * (s * x.1 i + t * y.1 i)) + (s * x.2 + t * y.2) =
+    s * ((∑ i, a i * x.1 i) + x.2) + t * ((∑ i, a i * y.1 i) + y.2)
+  rw [hsum]
+  ring
+
+private theorem gridFunctional_le_on_closedConvexHull (a : Fin 8 → ℝ)
+    {s : Set GridAmbient} {b : ℝ} (hs : ∀ p ∈ s, gridFunctional a p ≤ b)
+    {p : GridAmbient} (hp : p ∈ closure (convexHull ℝ s)) : gridFunctional a p ≤ b := by
+  let halfspace : Set GridAmbient := {p | gridFunctional a p ≤ b}
+  have hcont : Continuous (gridFunctional a) := by
+    unfold gridFunctional
+    fun_prop
+  have hclosed : IsClosed halfspace := isClosed_le hcont continuous_const
+  have hconvex : Convex ℝ halfspace := by
+    intro x hx y hy s t hs ht hst
+    change gridFunctional a x ≤ b at hx
+    change gridFunctional a y ≤ b at hy
+    change gridFunctional a (s • x + t • y) ≤ b
+    rw [gridFunctional_add_smul]
+    calc
+      _ ≤ s * b + t * b := add_le_add (mul_le_mul_of_nonneg_left hx hs)
+        (mul_le_mul_of_nonneg_left hy ht)
+      _ = b := by rw [← add_mul, hst, one_mul]
+  have hsub : s ⊆ halfspace := by
+    intro p hp
+    exact hs p hp
+  exact closure_minimal (convexHull_min hsub hconvex) hclosed hp
+
+/-- Grid sites starting at the first level used in the construction. -/
+abbrev GridIndex := {q : Sigma GridDigits // 16 ≤ q.1}
+
+/-- The scale of the vertical segment at level `h`. -/
+def gridEpsilon (h : ℕ) : ℝ := gridMu h ^ 5
+
+theorem gridEpsilon_pos (h : ℕ) : 0 < gridEpsilon h :=
+  pow_pos (gridMu_pos h) _
+
+private theorem gridEpsilon_le_delta_sq (h : ℕ) (hh : 16 ≤ h) :
+    gridEpsilon h ≤ gridDelta h ^ 2 / 64 := by
+  have hμ : gridMu h ≤ 1 / 1024 := by
+    have hbound := gridMu_antitone (show 10 ≤ h by omega)
+    norm_num [gridMu] at hbound ⊢
+    exact hbound
+  calc
+    gridEpsilon h = gridMu h ^ 4 * gridMu h := by rw [gridEpsilon, pow_succ]
+    _ ≤ gridMu h ^ 4 * (1 / 1024) :=
+      mul_le_mul_of_nonneg_left hμ (pow_nonneg (gridMu_pos h).le _)
+    _ = gridDelta h ^ 2 / 64 := by unfold gridDelta; ring
+
+/-- The horizontal coordinates associated with a grid index. -/
+def gridIndexPoint (q : GridIndex) : Fin 8 → ℝ :=
+  gridPoint q.1.1 q.1.2
+
+/-- The point with parameter `z` on the segment at `q`. -/
+def gridSegmentPoint (q : GridIndex) (z : ℝ) : GridAmbient :=
+  (gridIndexPoint q, paraboloidBase (gridIndexPoint q) + gridEpsilon q.1.1 * z)
+
+/-- The union of the segments truncated at the chosen heights. -/
+def gridSegments (zTop : GridIndex → ℝ) : Set GridAmbient :=
+  {p | ∃ q z, z ∈ Set.Icc 0 (zTop q) ∧ p = gridSegmentPoint q z}
+
+/-- The closed convex body generated by the grid segments. -/
+def gridBody (zTop : GridIndex → ℝ) : Set GridAmbient :=
+  closure (convexHull ℝ (gridSegments zTop))
+
+theorem gridSegmentPoint_mem_body (zTop : GridIndex → ℝ) (q : GridIndex)
+    {z : ℝ} (hz : z ∈ Set.Icc 0 (zTop q)) : gridSegmentPoint q z ∈ gridBody zTop :=
+  subset_closure (subset_convexHull ℝ (gridSegments zTop) ⟨q, z, hz, rfl⟩)
+
+private theorem gridSegment_le (zTop : GridIndex → ℝ)
+    (hzTop : ∀ q, zTop q ∈ Set.Icc 0 1) (q q' : GridIndex) (a : Fin 8 → ℝ)
+    (ha : gridDistSq a (fun i => gridIndexPoint q i / 16) ≤ (gridDelta q.1.1 / 64) ^ 2)
+    {z : ℝ} (hz : z ∈ Set.Icc 0 (zTop q')) :
+    gridFunctional a (gridSegmentPoint q' z) ≤
+      gridFunctional a (gridSegmentPoint q (zTop q)) := by
+  by_cases hqq : q = q'
+  · subst q'
+    have hv := mul_le_mul_of_nonneg_left hz.2 (gridEpsilon_pos q.1.1).le
+    simpa only [gridFunctional, gridSegmentPoint, add_le_add_iff_left] using hv
+  let dSq := gridDistSq (gridIndexPoint q) (gridIndexPoint q')
+  let H := min q.1.1 q'.1.1
+  have hsep : gridDelta H ^ 2 ≤ dSq :=
+    gridDistSq_lower _ _ _ _ q.2 q'.2 (fun h => hqq (Subtype.ext h))
+  have hδ_le {k : ℕ} (hk : H ≤ k) : gridDelta k ^ 2 ≤ dSq :=
+    (pow_le_pow_left₀ (gridDelta_pos k).le (gridDelta_antitone hk) 2).trans hsep
+  have hdir : gridDistSq a (fun i => gridIndexPoint q i / 16) ≤ dSq / 4096 := calc
+    _ ≤ (gridDelta q.1.1 / 64) ^ 2 := ha
+    _ = gridDelta q.1.1 ^ 2 / 4096 := by ring
+    _ ≤ _ := div_le_div_of_nonneg_right (hδ_le (min_le_left _ _)) (by norm_num)
+  have hp : (∑ i, (a i - gridIndexPoint q i / 16) *
+      (gridIndexPoint q' i - gridIndexPoint q i)) ≤ dSq / 64 :=
+    gridPerturbation_le a (gridIndexPoint q) (gridIndexPoint q') hdir
+  have hu : 0 ≤ gridEpsilon q.1.1 * zTop q :=
+    mul_nonneg (gridEpsilon_pos q.1.1).le (hzTop q).1
+  have hv : gridEpsilon q'.1.1 * z ≤ dSq / 64 := calc
+    _ ≤ gridEpsilon q'.1.1 :=
+      mul_le_of_le_one_right (gridEpsilon_pos q'.1.1).le (hz.2.trans (hzTop q').2)
+    _ ≤ gridDelta q'.1.1 ^ 2 / 64 := gridEpsilon_le_delta_sq _ q'.2
+    _ ≤ _ := div_le_div_of_nonneg_right (hδ_le (min_le_right _ _)) (by norm_num)
+  have hd := gridFunctional_sub a (gridIndexPoint q) (gridIndexPoint q')
+    (gridEpsilon q.1.1 * zTop q) (gridEpsilon q'.1.1 * z)
+  change gridFunctional a (gridSegmentPoint q (zTop q)) -
+      gridFunctional a (gridSegmentPoint q' z) =
+    dSq / 32 - _ + _ - _ at hd
+  linarith only [hd, hp, hu, hv]
+
+/-- Every direction in the stated Euclidean neighborhood supports the body
+at the top of the selected segment. -/
+theorem gridBody_support (zTop : GridIndex → ℝ)
+    (hzTop : ∀ q, zTop q ∈ Set.Icc 0 1) (q : GridIndex) (a : Fin 8 → ℝ)
+    (ha : gridDistSq a (fun i => gridIndexPoint q i / 16) ≤ (gridDelta q.1.1 / 64) ^ 2)
+    {p : GridAmbient} (hp : p ∈ gridBody zTop) :
+    gridFunctional a p ≤ gridFunctional a (gridSegmentPoint q (zTop q)) := by
+  refine gridFunctional_le_on_closedConvexHull a ?_ hp
+  rintro _ ⟨q', z, hz, rfl⟩
+  exact gridSegment_le zTop hzTop q q' a ha hz
+
+end Networks.Range

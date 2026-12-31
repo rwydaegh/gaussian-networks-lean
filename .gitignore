@@ -1,3 +1,5 @@
 networks/*.zip
 **/.lake/
 **/__pycache__/
+computability/lean/port/source/
+networks/receipts/local/

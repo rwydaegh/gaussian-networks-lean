@@ -1,36 +1,35 @@
-# Noncomputable Capacities of Gaussian Networks
+# Noncomputable capacities of Gaussian networks
 
-Private Lean checkpoint, 31 December 2026. **The existence of a single hard network remains open in this formalization.** The strongest operational theorem here is [Networks.Combined.transfer](lean/Networks/Combined.lean). It gives an exact reduction from an interference channel to a single-message relay network.
+This is a partial Lean formalization of the manuscript. **Both headline results still have open hypotheses.** The proof of the operational transfer for the related signed network is complete under its stated interference-channel assumptions.
 
-## What the proof establishes
+[Manuscript correspondence](PAPER.md) · [Earlier signed construction](THEOREMS.md) · [Printed statements and axioms](STATEMENTS.md) · [Formal conclusions](lean/Networks/Paper.lean) · [Verification guide](ops/verify/README.md)
 
-Start with any finite rational scalar interference channel with unit powers. Core achievability uses independent messages, per-codeword block power and average joint decoding error. Suppose one achievable rate vector has coordinates at most half a bit, and the sum of the information rates for arbitrary dependent labels under the individual expected block power limits is bounded by the sum of these rates plus a finite multiple of the total correlation per use. These are explicit hypotheses. Lean proves that this sum is the independent-message sum capacity and constructs a fixed, finite, single-source, single-destination network of strictly causal scalar relays. Its capacity is computable if and only if the original sum is computable.
+## Reading the results
 
-Write C for the core sum in nats, k for the number of users and d for log(2)/2. The proof chooses a finite integer m at least 2, k and the dependence coefficient. With p = (exp(2(kd − C)) − 1)/4ᵏ, the relay capacity is
+* [Combined.transfer](lean/Networks/Combined.lean) starts with a unit-power interference channel, an achievable vector with each coordinate at most half a bit, and a bound on the benefit of dependence. It constructs a fixed rational scalar relay network, proves its exact capacity and proves equivalence of computability. The wiring may depend on the dependence price.
+* [Range.nominal_range](lean/Networks/RangeTransfer.lean) derives the positive fixed-wiring conclusion from two inputs, a family of interference channels and physical receiver lemmas. [Paper](lean/Networks/Paper.lean) identifies the additional assumption needed for the converse.
+* [GapCore.no_direct_linear_eligible_tables](lean/Networks/GapEligible.lean) gives a conditional obstruction to a linear-error algorithm on explicitly serialized networks. The gain-dependent result requires further steps.
 
-    2mkd + log(1 + (1 − p)/16)/2.
+## Checks
 
-No gain uses C. The signed construction uses rational gains, independent standard white Gaussian noise, deterministic Borel relay operations and simultaneous transmission and reception. The source and sink are scalar. Each relay can use only earlier observations. The upper bound allows unit expected block power per transmitter. The lower bound caps every word on every trajectory. The maximal-message-error theorem for the latter model uses expurgation.
+Two separately built source trees produced byte-identical exports. Both used the same compiler host and pinned third-party package cache. The verification covered 197 Networks modules with 9,289 logical roots, including 5,971 theorem constants. These counts include generated and private declarations. Lean4Lean checked 106,475 declarations including dependencies. Lean's reference kernel accepted the same export. The published counts refer to the two builds and replays on the same host. An extra local replay is separate.
 
-[Networks.Combined.fixed_pair](lean/Networks/Combined.lean) connects this proof to a proposed noncomputable rank value. It still requires a common graph satisfying two projection properties and a Gaussian comparison on finite input laws. [The proof map](THEOREMS.md) details these obligations and the scope of each other result.
+The only transitive axioms in the export were `propext`, `Classical.choice` and `Quot.sound`. Mathematical hypotheses appear in theorem types. A short axiom list does not discharge those hypotheses.
 
-## Suggested abstract wording
+[Declaration inventory](receipts/wave2/snapshot/inventory.txt) · [Build comparison](receipts/wave2/snapshot/rebuild.json) · [Audit](receipts/wave2/snapshot/summary.json) · [Module status](receipts/wave2/snapshot/status.json)
 
-> We formalized in Lean the reduction from a scalar interference channel satisfying a dependence bound to a single-message Gaussian relay network. The formal proof establishes the exact capacity formula and preservation of computability. The construction of a noncomputable core satisfying the required bounds remains outside the verified result.
+## Rebuild
 
-## Reproduce the checks
-
-Use Linux, Python 3, Git and Elan with Lean 4.36.0. The Lean distribution must include leanexport, lean4lean and leanchecker-paranoid. The archive preserves relative package paths. From its extraction directory run
+Use Linux with Elan, Lean 4.36.0, Git, Python 3 and GNU time. The Lean distribution must include leanexport, lean4lean and leanchecker-paranoid. From the repository root run
 
 ```sh
-sha256sum -c SHA256SUMS
+sha256sum --quiet -c SHA256SUMS
 cd networks/lean
-./verify.sh --private --expect 328764b548b89db68fccbd2d096952a67092e3827970c061cbc7e820142bf491
+./verify.sh --private --expect e5a5883aaa8d7258e97e1996e092b5e3510ec91e950d2fddb7c6dcc1e3978688
 ```
 
-The script uses a private build tree. It builds the local import closure from source, inventories the logical roots, checks the axioms, exports the proof and runs both checkers. See [verification instructions](ops/verify/README.md) and [the receipt index](receipts/replay/snapshot/status.json). The archive includes the required local Lean sources and configuration, without previously built objects, credential files, rented-host tools or the large generated export. External packages are pinned in the Lake manifests.
+Local imports are rebuilt from source. The tool fetches the pinned LIN-MIP-RE dependency, applies the recorded changes and verifies the hashes of 1,174 generated files. The archive excludes the upstream source distribution, binary caches and generated proof export. See [the guide](ops/verify/README.md) for the offline archive option.
 
-## Evidence and limits
+For the build comparison, [wave_build.py](ops/verify/wave_build.py) was staged as `clean-build.py`. Each build used its own [prerequisite compilation](receipts/wave2/snapshot/preparation.json). The [separate replay script](ops/verify/imported.py) and [isolation wrapper](ops/verify/isolated.py) document how the transported proof is checked on Linux. For a fresh verification use the command above. It needs no rental account or previous export.
 
-The final tree has 50 Networks modules. Both fresh builds used the same rented host and pinned third-party cache. They produced byte-identical proof exports. The export contains 2,672 distinct project logical roots. Of these, 1,798 are theorem constants including private and generated declarations. Seven nonlogical compiler helpers appear separately in the inventory. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`. The two independent replay procedures check logical soundness. The declaration types and hypotheses determine the scientific claim. A replay of an export alone cannot authenticate its correspondence to locally held sources.
-
+The [earlier signed checkpoint](https://github.com/rwydaegh/gaussian-networks-lean/tree/45e2318311091048cf990cd19ab446392cb25727) has its own manifest and replay receipts.
