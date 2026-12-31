@@ -1,4 +1,4 @@
-# Noncomputable capacities of Gaussian networks
+# A Gaussian relay network with uncomputable capacity
 
 This is a partial Lean formalization of the manuscript. **Both headline results still have open hypotheses.** The proof of the operational transfer for the related signed network is complete under its stated interference-channel assumptions.
 

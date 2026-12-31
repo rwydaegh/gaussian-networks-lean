@@ -1,6 +1,6 @@
 # Which claims have been checked?
 
-This map follows the manuscript *Noncomputable capacities of Gaussian networks*. The formalization is partial. In particular, **neither main theorem is established without additional mathematical hypotheses**. All names below start with `Networks.`. Clicking a module opens the actual Lean statements.
+This map follows the manuscript *A Gaussian relay network with uncomputable capacity*. The formalization is partial. In particular, **neither main theorem is established without additional mathematical hypotheses**. All names below start with `Networks.`. Clicking a module opens the actual Lean statements.
 
 ## Operational model
 
