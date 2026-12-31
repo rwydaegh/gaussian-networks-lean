@@ -1,6 +1,6 @@
 # Gaussian networks in Lean
 
-This repository verifies selected results from *A Gaussian relay network with uncomputable capacity*. **Both headline theorems remain partially formalized.**
+This repository verifies selected results from *The uncomputability of Gaussian network capacity*. **Both headline theorems remain partially formalized.**
 
 [Scope and assumptions](networks/PAPER.md) · [Verification results](networks/README.md) · [Theorem statements](networks/lean/Networks/Paper.lean) · [Build guide](networks/ops/verify/README.md)
 
