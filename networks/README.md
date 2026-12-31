@@ -12,7 +12,7 @@ This is a partial Lean formalization of the manuscript. **Both headline results 
 
 ## Checks
 
-Two separately built source trees produced byte-identical exports. Both used the same compiler host and pinned third-party package cache. The verification covered 197 Networks modules with 9,289 logical roots, including 5,971 theorem constants. These counts include generated and private declarations. Lean4Lean checked 106,475 declarations including dependencies. Lean's reference kernel accepted the same export. The published counts refer to the two builds and replays on the same host. An extra local replay is separate.
+Two separately built source trees produced byte-identical exports. Both used the same compiler host and pinned third-party package cache. The verification covered 197 Networks modules with 9,289 logical roots, including 5,971 theorem constants. These counts include generated and private declarations. Lean4Lean checked 106,475 declarations including dependencies. Lean's reference kernel accepted the same export. An additional replay on a separate local machine accepted this same export.
 
 The only transitive axioms in the export were `propext`, `Classical.choice` and `Quot.sound`. Mathematical hypotheses appear in theorem types. A short axiom list does not discharge those hypotheses.
 
