@@ -1,5 +1,6 @@
-networks/*.zip
 **/.lake/
 **/__pycache__/
 computability/lean/port/source/
-networks/receipts/local/
+networks-v2/vendor/
+networks-v2/receipts/local/
+networks-v2/*.zip

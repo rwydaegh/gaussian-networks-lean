@@ -1,0 +1,20 @@
+[
+  {
+    "compiled_after_freeze": 997,
+    "final_source_manifest_sha256": "5ce21278119f90d9d03f8e6c164d15fa09943681a52f331cee08479555173870",
+    "independent_preparation": "v2prepA",
+    "preparation_manifest_sha256": "7b370e2ab13f27a28ed264b75b8ee8cf8f7b66c28cef07ce15196c2871e0c302",
+    "prepared_from_source": 4397,
+    "reused_after_revalidation": 4397,
+    "run": "v2A"
+  },
+  {
+    "compiled_after_freeze": 997,
+    "final_source_manifest_sha256": "5ce21278119f90d9d03f8e6c164d15fa09943681a52f331cee08479555173870",
+    "independent_preparation": "v2prepB",
+    "preparation_manifest_sha256": "7b370e2ab13f27a28ed264b75b8ee8cf8f7b66c28cef07ce15196c2871e0c302",
+    "prepared_from_source": 4397,
+    "reused_after_revalidation": 4397,
+    "run": "v2B"
+  }
+]

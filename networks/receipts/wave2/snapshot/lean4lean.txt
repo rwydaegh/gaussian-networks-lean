@@ -1,7 +1,0 @@
-[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1675
-[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1212
-[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3754
-[anonymous]:thmDecl LinearTest.Kazhdan.aux_test._proof_1_1: lean4lean took 5194
-[anonymous]:thmDecl LinearTest.Kazhdan.ref_test._proof_1_1: lean4lean took 1230
-[anonymous]:thmDecl LinearTest.Kazhdan.verified._proof_1_1: lean4lean took 4388
-checked 106475 declarations

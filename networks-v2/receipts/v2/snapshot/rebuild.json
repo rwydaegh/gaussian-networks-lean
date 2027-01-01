@@ -1,0 +1,73 @@
+{
+  "export_bytes": 1960078268,
+  "export_sha256": "b181bdbc91a293a8f89887e95d66c680c2316f47b92a0834f605b311bcd88ec2",
+  "identical_reported_objects": true,
+  "independent_source_builds": 2,
+  "inventory_sha256": "457c5e584aad56805c693d62ebfcef16d66008c689a1e8f031a36d9c4eaf8693",
+  "lean4lean_retries": [
+    {
+      "increased_fuel": {
+        "etaExpand": 100000000,
+        "inductiveFuel": 100000000,
+        "lazyDelta": 100000000,
+        "recDepth": 100000000,
+        "whnf": 100000000,
+        "whnfEager": 100000000
+      },
+      "original_error": "uncaught exception: at HaltingLCS.NativeQuadraticFiveEmission.prepared_polytime: (kernel) deterministic timeout",
+      "original_log_sha256": "ba44b503d0217df23973eeadbc7097a0e19aca86e317eb62959b37ffe1c9218f",
+      "original_reference": "Lean default kernel accepts the solution",
+      "original_replay_sha256": "6e0e8b5602e5f1bf5a4e426db8859012f46f3296eb003ff93171da1420f03ea4",
+      "original_time": "elapsed_seconds=1986.19 exit_status=1",
+      "retry_script_sha256": "c3a72734eacb696209c1e225b1479c5147ce9f85d8ff986fc7d815a274f5d82b"
+    },
+    {
+      "increased_fuel": {
+        "etaExpand": 100000000,
+        "inductiveFuel": 100000000,
+        "lazyDelta": 100000000,
+        "recDepth": 100000000,
+        "whnf": 100000000,
+        "whnfEager": 100000000
+      },
+      "original_error": "uncaught exception: at HaltingLCS.NativeQuadraticFiveEmission.prepared_polytime: (kernel) deterministic timeout",
+      "original_log_sha256": "2ee1e46c72060328f1590b05ef5db5e6c18efdc04ca3f0b8f265ca568170c890",
+      "original_reference": "Lean default kernel accepts the solution",
+      "original_replay_sha256": "6e0e8b5602e5f1bf5a4e426db8859012f46f3296eb003ff93171da1420f03ea4",
+      "original_time": "elapsed_seconds=1991.32 exit_status=1",
+      "retry_script_sha256": "c3a72734eacb696209c1e225b1479c5147ce9f85d8ff986fc7d815a274f5d82b"
+    }
+  ],
+  "reported_object_manifests": [
+    {
+      "additional_files": 8400,
+      "rows": 5394,
+      "sha256": "4d77d9bc95f13d67975c30df2506329e7f0659680fb91a7af8f538f5dc2e8ac8"
+    },
+    {
+      "additional_files": 8400,
+      "rows": 5394,
+      "sha256": "4d77d9bc95f13d67975c30df2506329e7f0659680fb91a7af8f538f5dc2e8ac8"
+    }
+  ],
+  "runs": [
+    {
+      "replay/export.time": "elapsed_seconds=137.04 exit_status=0",
+      "replay/lean4lean.time": "elapsed_seconds=2233.22 exit_status=0",
+      "replay/paranoid.time": "elapsed_seconds=1659.68 exit_status=0"
+    },
+    {
+      "replay/export.time": "elapsed_seconds=135.97 exit_status=0",
+      "replay/lean4lean.time": "elapsed_seconds=2235.81 exit_status=0",
+      "replay/paranoid.time": "elapsed_seconds=1664.10 exit_status=0"
+    }
+  ],
+  "same_host": true,
+  "source_manifest_sha256": "5ce21278119f90d9d03f8e6c164d15fa09943681a52f331cee08479555173870",
+  "verifier_files": {
+    "clean-build.py": "8742a2ae22741281f300a1dce4e7dc9d7762f872acb1a35ad5cfc2b1d8d5736c",
+    "replay/audit.py": "2c7426aaec62020397189ad5d744144df0dc804caffa5efc7188e3691108c726",
+    "replay/replay.py": "28a5772deeb8d025f1478afad37a940a7082dcc5067a8a31aad18fdabd97f9e3",
+    "src/Check.lean": "967ae5f959eb1db7448b22f0f09f878c4b428453d70b3c060b158b7cb161efd3"
+  }
+}

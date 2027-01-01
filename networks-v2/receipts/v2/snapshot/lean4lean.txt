@@ -1,0 +1,26 @@
+[anonymous]:thmDecl _private.CslibFrontier.Computability.Machines.Turing.MultiTape.Internal.FoldCompiler.0.Turing.MultiTapeTM.Internal.FoldCompiler.foldl._proof_1_13: lean4lean took 1622
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1920
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1385
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 92287
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3903
+[anonymous]:thmDecl LinearTest.Kazhdan.aux_test._proof_1_1: lean4lean took 5443
+[anonymous]:thmDecl LinearTest.Kazhdan.ref_test._proof_1_1: lean4lean took 1333
+[anonymous]:thmDecl LinearTest.Kazhdan.verified._proof_1_1: lean4lean took 4635
+[anonymous]:thmDecl HaltingLCS.NativeCVYConcreteCodes.ordinaryCodes_symm_val: lean4lean took 660142
+[anonymous]:thmDecl HaltingLCS.NativeKernelDrawSemantics.line_index_exact: lean4lean took 504760
+[anonymous]:thmDecl Capacity.SOSChecks.col_good._proof_1_1: lean4lean took 3342
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block3._proof_1_1: lean4lean took 15077
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block7._proof_1_1: lean4lean took 11541
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block0._proof_1_1: lean4lean took 16433
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block2._proof_1_1: lean4lean took 15015
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block5._proof_1_1: lean4lean took 12902
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block1._proof_1_1: lean4lean took 16442
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block6._proof_1_1: lean4lean took 11906
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block8._proof_1_1: lean4lean took 11294
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block9._proof_1_1: lean4lean took 10532
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block10._proof_1_1: lean4lean took 9217
+[anonymous]:thmDecl _private.Capacity.SOSChecks.0.Capacity.SOSChecks.block4._proof_1_1: lean4lean took 15024
+[anonymous]:thmDecl HaltingLCS.NativeQuadraticFiveEmission.prepared_polytime: lean4lean took 47369
+[anonymous]:thmDecl _private.Capacity.SOSRaw.0.Capacity.SOSRaw.rawInv_check: lean4lean took 2884
+[anonymous]:thmDecl _private.Capacity.SOSRaw.0.Capacity.SOSRaw.raw_check: lean4lean took 2886
+checked 158128 declarations

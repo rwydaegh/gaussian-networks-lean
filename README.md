@@ -1,17 +1,21 @@
-# Gaussian networks in Lean
+# The uncomputability of Gaussian network capacity
 
-This repository verifies selected results from *The uncomputability of Gaussian network capacity*. **Both headline theorems remain partially formalized.**
+Lean 4 proofs for [the paper by Robin Wydaeghe](https://doi.org/10.5281/zenodo.25844181). [Networks.Manuscript.main](networks-v2/lean/Networks/Final.lean) proves both main theorem statements and the scalar interference corollary without additional mathematical assumptions.
 
-[Scope and assumptions](networks/PAPER.md) · [Verification results](networks/README.md) · [Theorem statements](networks/lean/Networks/Paper.lean) · [Build guide](networks/ops/verify/README.md)
+* [Theorem 1](networks-v2/lean/Networks/TheoremOne.lean) characterizes the attainable capacities. One fixed graph with positive dyadic gains realizes every positive lower semicomputable real. One network has capacity of halting degree. A fixed number of scalar interference users suffices for the same range of sum capacities.
+* [Theorem 2](networks-v2/lean/Networks/TheoremTwo.lean) proves the optimal order of the uniform additive error. It includes a computable upper bound and the obstruction for algorithms given the cut-set value.
 
-[Networks.Combined.transfer](networks/lean/Networks/Combined.lean) proves an operational reduction for a related scalar relay network with gains of both signs. It assumes unit power, achievable rates of at most half a bit each and a bound on the benefit of dependence. The number of copies can depend on that bound.
+The [theorem map](networks-v2/PAPER.md) describes the model and explains where the formal proofs differ from the text. The [printed statements](networks-v2/STATEMENTS.md) include their axiom dependencies. The [original release](https://github.com/rwydaegh/gaussian-networks-lean/tree/ae58f05ca0d2fa861b2e5a3a55de53859f364725) accompanies the first version of the paper and verifies selected reductions.
 
-The 197-module snapshot includes conditional results for fixed positive wiring, computability degrees and approximation error. Two clean builds on the same host gave [identical exports](networks/receipts/wave2/snapshot/rebuild.json). [Lean4Lean](networks/receipts/wave2/snapshot/lean4lean.txt) checked 106,475 declarations including dependencies. The [Lean reference kernel](networks/receipts/wave2/snapshot/paranoid.txt) accepted the same export. Both checks also passed on a second machine.
+## Verification
 
-Run the following commands at the repository root with the prerequisites in the build guide.
+Two clean builds on the same host gave [identical proof exports](networks-v2/receipts/v2/snapshot/rebuild.json). Lean4Lean and Lean’s reference kernel accepted the export on two machines. Lean4Lean checked 158,128 declarations including dependencies. It required [higher computation limits](networks-v2/receipts/v2/snapshot/checker-attempts.json) on the stock binary. The [verification record](networks-v2/README.md) includes the counts, scope and links to the receipts.
+
+To repeat the verification, install the prerequisites in the [build guide](networks-v2/ops/verify/README.md) and run these commands from the repository root.
 
 ```sh
 sha256sum --quiet -c SHA256SUMS
-cd networks/lean
-./verify.sh --private --expect e5a5883aaa8d7258e97e1996e092b5e3510ec91e950d2fddb7c6dcc1e3978688
+cd networks-v2/lean
+python3 -B ../ops/verify/prepare_bcs.py
+./verify.sh --private --expect b181bdbc91a293a8f89887e95d66c680c2316f47b92a0834f605b311bcd88ec2
 ```

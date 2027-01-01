@@ -1,0 +1,43 @@
+{
+  "roots": 24694,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "constants": 162980,
+  "kinds": {
+    "types": 2054,
+    "ctors": 2793,
+    "recs": 2056,
+    "quot": 4,
+    "def": 35731,
+    "thm": 120333,
+    "axiom": 3,
+    "opaque": 6
+  },
+  "metadata": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    }
+  },
+  "sha256": "b181bdbc91a293a8f89887e95d66c680c2316f47b92a0834f605b311bcd88ec2",
+  "compiler_helpers": 115,
+  "lean4lean_declarations": 158128,
+  "lean4lean_fuel": {
+    "etaExpand": 100000000,
+    "inductiveFuel": 100000000,
+    "lazyDelta": 100000000,
+    "recDepth": 100000000,
+    "whnf": 100000000,
+    "whnfEager": 100000000
+  }
+}

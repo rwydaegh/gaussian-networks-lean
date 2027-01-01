@@ -1,0 +1,42 @@
+{
+  "default_invocation": [
+    "lean4lean",
+    "--import",
+    "proof.ndjson"
+  ],
+  "original_attempts": [
+    {
+      "default_error": "uncaught exception: at HaltingLCS.NativeQuadraticFiveEmission.prepared_polytime: (kernel) deterministic timeout",
+      "default_replay_sha256": "6e0e8b5602e5f1bf5a4e426db8859012f46f3296eb003ff93171da1420f03ea4",
+      "default_time": "elapsed_seconds=1986.19 exit_status=1",
+      "export_sha256": "b181bdbc91a293a8f89887e95d66c680c2316f47b92a0834f605b311bcd88ec2",
+      "reference_result": "Lean default kernel accepts the solution",
+      "reference_time": "elapsed_seconds=1659.68 exit_status=0",
+      "retry_sha256": "c3a72734eacb696209c1e225b1479c5147ce9f85d8ff986fc7d815a274f5d82b",
+      "run": "v2A",
+      "stock_lean4lean_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97"
+    },
+    {
+      "default_error": "uncaught exception: at HaltingLCS.NativeQuadraticFiveEmission.prepared_polytime: (kernel) deterministic timeout",
+      "default_replay_sha256": "6e0e8b5602e5f1bf5a4e426db8859012f46f3296eb003ff93171da1420f03ea4",
+      "default_time": "elapsed_seconds=1991.32 exit_status=1",
+      "export_sha256": "b181bdbc91a293a8f89887e95d66c680c2316f47b92a0834f605b311bcd88ec2",
+      "reference_result": "Lean default kernel accepts the solution",
+      "reference_time": "elapsed_seconds=1664.10 exit_status=0",
+      "retry_sha256": "c3a72734eacb696209c1e225b1479c5147ce9f85d8ff986fc7d815a274f5d82b",
+      "run": "v2B",
+      "stock_lean4lean_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97"
+    }
+  ],
+  "retry_invocation": [
+    "lean4lean",
+    "--config:etaExpand=100000000",
+    "--config:inductiveFuel=100000000",
+    "--config:lazyDelta=100000000",
+    "--config:recDepth=100000000",
+    "--config:whnf=100000000",
+    "--config:whnfEager=100000000",
+    "--import",
+    "proof.ndjson"
+  ]
+}

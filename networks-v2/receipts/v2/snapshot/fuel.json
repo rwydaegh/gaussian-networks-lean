@@ -1,0 +1,8 @@
+{
+  "etaExpand": 100000000,
+  "inductiveFuel": 100000000,
+  "lazyDelta": 100000000,
+  "recDepth": 100000000,
+  "whnf": 100000000,
+  "whnfEager": 100000000
+}

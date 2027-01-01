@@ -1,0 +1,33 @@
+{
+  "baseline_export_sha256": "e5a5883aaa8d7258e97e1996e092b5e3510ec91e950d2fddb7c6dcc1e3978688",
+  "baseline_sha256": {
+    "inventory.txt": "34d76549699e0443de27ea3a2b126bfb42da978a386008e9b5e0ac3da3564a9a",
+    "sources.json": "226b44dec25e0b7d14cd49fb350745dcc84ad599f77f1d5b32e847f04de7209f",
+    "summary.json": "c003081343ee307abef93d779a1e191bfecc377e1a526bb5b926ced2e45c161a"
+  },
+  "interface": {
+    "additional_declarations": 15478,
+    "compared_declarations": 24809,
+    "drift": {},
+    "exact_record_match": false,
+    "inherited_declarations": 9331,
+    "inherited_interface_match": true,
+    "inherited_printed_types": 3495,
+    "inventory_sha256": "457c5e584aad56805c693d62ebfcef16d66008c689a1e8f031a36d9c4eaf8693",
+    "mode": "snapshot",
+    "modules": 995
+  },
+  "matched": true,
+  "sources": {
+    "graph_drift": [],
+    "inherited_dependencies": 1354,
+    "inherited_modules": 197,
+    "missing_modules": [],
+    "new_modules": 798,
+    "source_drift": {},
+    "umbrella_matches_baseline": false,
+    "umbrella_matches_live": true
+  },
+  "stage": "incremental comparison",
+  "utc": "2027-01-01T00:32:09Z"
+}
