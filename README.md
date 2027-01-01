@@ -1,11 +1,15 @@
 # The uncomputability of Gaussian network capacity
 
-Lean 4 proofs for [the paper by Robin Wydaeghe](https://doi.org/10.5281/zenodo.25844181). [Networks.Manuscript.main](networks-v2/lean/Networks/Final.lean) proves both main theorem statements and the scalar interference corollary without additional mathematical assumptions.
+**Theorems 1 and 2 and the scalar interference corollary are now fully formalized in Lean 4.** [Networks.Manuscript.main](networks-v2/lean/Networks/Final.lean) proves all three without additional mathematical assumptions.
+
+> **Update for readers of the paper.** The “Formal verification” section of [the first version of Robin Wydaeghe’s paper](https://doi.org/10.5281/zenodo.25844181) says that Theorems 1 and 2 were still incomplete in Lean. That was the status of the [original release](https://github.com/rwydaegh/gaussian-networks-lean/tree/ae58f05ca0d2fa861b2e5a3a55de53859f364725). The proofs were completed after publication. Some intermediate arguments differ from those in the paper. The [theorem map](networks-v2/PAPER.md) explains the differences.
+
+## What Lean proves
 
 * [Theorem 1](networks-v2/lean/Networks/TheoremOne.lean) characterizes the attainable capacities. One fixed graph with positive dyadic gains realizes every positive lower semicomputable real. One network has capacity of halting degree. A fixed number of scalar interference users suffices for the same range of sum capacities.
 * [Theorem 2](networks-v2/lean/Networks/TheoremTwo.lean) proves the optimal order of the uniform additive error. It includes a computable upper bound and the obstruction for algorithms given the cut-set value.
 
-The [theorem map](networks-v2/PAPER.md) describes the model and explains where the formal proofs differ from the text. The [printed statements](networks-v2/STATEMENTS.md) include their axiom dependencies. The [original release](https://github.com/rwydaegh/gaussian-networks-lean/tree/ae58f05ca0d2fa861b2e5a3a55de53859f364725) accompanies the first version of the paper and verifies selected reductions.
+The [printed theorem statements](networks-v2/STATEMENTS.md) list the axioms used by each proof.
 
 ## Verification
 
